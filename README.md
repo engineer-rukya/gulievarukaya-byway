@@ -2,4 +2,4 @@
 
 **Stack:** React, TypeScript, Storybook, Redux
 
-_Developed by @???_
+_Developed by @gulievarukaya_
