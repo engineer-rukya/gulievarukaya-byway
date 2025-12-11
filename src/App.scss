@@ -14,11 +14,19 @@
 div{
     background-color: white;
     margin: 10px;
+    text-align: center;
 }
-p{
-  font-size: 24px;
-  text-align: left;
+.title{
+    color: gray;
+   font-size: 24px;
+
+//   text-align: left;
 //   font-weight: bold;
+}
+.name{
+    font-size: 24px;
+    color: #007C65FA;
+    // text-decoration: none;
 }
 .b{
     color: grey;
