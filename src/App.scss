@@ -2,44 +2,125 @@
     margin: 0;
     padding: 0;
 }
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-//   background-color: white;
+a{
+    text-decoration: none;
+    color: lightgray;
 }
+main{
+    background: rgb(0, 0, 0);
+
+}
+// .page{
+//     --header-height:64px;
+//     --footer-height:316px;
+
+// }
+
+// .main{
+//     height: calc(100vh - var(--header-height) - var(--footer-height));
+//     min-height: 100px;
+//     padding: 12px 80px;
+// }
+// .footer{
+//     height: var(--footer-height);
+//     background-color: #1c2024;
+//     color: white;
+// }
+// .container {
+//     width: 20%;
+//     height: 120px; 
+//     border-radius: 24px;
+//     display: inline-flex;
+//     justify-content: space-around;
+//     align-items: center;
+//     background-color: white;
+// }
+
+// .background {
+//     background-color: #007f98; 
+//     width: 72px; 
+//     height: 72px; 
+//     border-radius: 24px; 
+//     display: inline-flex;
+//     justify-content: center;
+//     align-items: center;
+// }
+
+// .icon {
+//     width: 24px; height: 24px;
+// }
+// .info {
+//     display: inline-flex;
+//     flex-direction: column; 
+//     box-sizing: border-box;
+//     justify-content: space-evenly;
+//     height: 61px;
+// }
+
+// .name{
+//     box-sizing: border-box;
+//     height: 29px; font-size: 1.5rem;
+//     color: #1c2024; opacity: 92%;
+// }
+// .numberCourses {
+//     box-sizing: border-box;
+//     height: 24px; 
+//     font-size: 1.25rem;
+//     color: #1c2024;
+//     opacity: 54%;
+// }
+// .container {
+//     margin-left: 2.5rem;
+// }
 
 
-div{
-    background-color: white;
-    margin: 10px;
-    text-align: center;
-}
-.title{
-    color: gray;
-   font-size: 24px;
 
-//   text-align: left;
-//   font-weight: bold;
-}
-.name{
-    font-size: 24px;
-    color: #007C65FA;
-    // text-decoration: none;
-}
-.b{
-    color: grey;
-}
-.a{
-    color: black;
-}
-.c{
-    color:#4958C6F5;
-}
-.d{
-    color: grey;
-}
+
+
+
+
+
+
+
+
+// #root {
+//   max-width: 1280px;
+//   margin: 0 auto;
+//   padding: 2rem;
+//   text-align: center;
+// //   background-color: white;
+// }
+
+
+// div{
+//     background-color: white;
+//     margin: 10px;
+//     text-align: center;
+// }
+// .title{
+//     color: gray;
+//    font-size: 24px;
+
+// //   text-align: left;
+// //   font-weight: bold;
+// }
+// .name{
+//     font-size: 24px;
+//     color: #007C65FA;
+//     // text-decoration: none;
+// }
+// .b{
+//     color: grey;
+// }
+// .a{
+//     color: black;
+// }
+// .c{
+//     color:#4958C6F5;
+// }
+// .d{
+//     color: grey;
+// }
 
 // .logo {
 //   height: 6em;
