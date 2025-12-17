@@ -3,9 +3,6 @@ import headerGroupIconsc from '../../assets/header-group.svg'
 import byway from '../../assets/Byway.svg'
 
 
-
-
-
 export const Footer = () => {
     return (
         // второй вариант с login без аватара
