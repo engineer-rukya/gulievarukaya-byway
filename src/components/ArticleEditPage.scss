@@ -1,9 +1,0 @@
-.page{
-    --header-height:64px;
-    --footer-height:316px;
-}
-
-.main{
-    height: calc(100vh - var(--header-height) - var(--footer-height));
-    padding: 12px 80px;
-}

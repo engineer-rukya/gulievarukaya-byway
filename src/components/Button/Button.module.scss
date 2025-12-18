@@ -1,5 +1,9 @@
-button{
+.button{
     background-color: black;
     color: white;
-    padding: 9px;
+    padding: 4px 9px;
+    align-items: center;
+    display: flex;
+    border-radius: 26px;
+    margin-top: 10px;
 }

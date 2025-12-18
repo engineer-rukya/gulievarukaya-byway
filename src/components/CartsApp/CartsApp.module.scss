@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.root{
+    background-color: white;
+    margin: 15px;
+    text-align: center;
+    width: 270px;
+    border-radius: 16px;
+    height: 333px;
+    display: grid;
+    justify-content: center;
+    padding: 10px;
+    
+}
+.img{
+    margin: 14px;
+}
+.title{
+   color: gray;
+   font-size: 24px;
+   margin: 10px;
+}
+
+.name{
+    font-size: 24px;
+    color: #007C65FA;
+
+}

@@ -5,7 +5,6 @@ import byway from '../../assets/Byway.svg'
 
 export const Footer = () => {
     return (
-        // второй вариант с login без аватара
         <footer className={styles.root}>
             <div className={styles.blokc1}>
                 <div className={styles.image}>
@@ -45,4 +44,4 @@ export const Footer = () => {
         </footer>
     )
 }
-export default Footer
+
