@@ -133,10 +133,10 @@ function ArticleEditPage() {
    <FunCartsApp/>
    <FunCartsApp/> 
    </div>
-   </div>
-   <FunBlockr/>
+    <FunBlockr/>
    <FunBlockr2 />
    <Footer />
+   </div>
    </main>
   )
 }
