@@ -1,6 +1,6 @@
 import styles from './Footer.module.scss'
-import headerGroupIconsc from '../../assets/header-group.svg'
-import byway from '../../assets/Byway.svg'
+import headerGroupIconsc from '../../assets/icon/header-group.svg'
+import byway from '../../assets/icon/Byway.svg'
 
 
 export const Footer = () => {

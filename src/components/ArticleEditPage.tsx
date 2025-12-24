@@ -7,15 +7,17 @@ import { Stats } from "./Stats/Stats"
 import { Posters } from "./Poster/Posters"
 import { Block } from "./Block/Block"
 import { Block2 } from "./Block2/Block2"
-import man from "../assets/man.png"
-import sta_1 from "../assets/student-avatar-frame_1.png"
-import sta_2 from '../assets/student-avatar-frame_2.png'
-import sta_3 from '../assets/student-avatar-frame_3.png'
-import stats from '../assets/stats-container.png'
-import criclelogo from '../assets/circle.svg'
-import coverlogo from '../assets/cover.jpg'
-import avatar from '../assets/avatar.jpg'
-import photo from '../assets/photo.png'
+
+import man from "../assets/img/man.png"
+import sta_1 from "../assets/img/student-avatar-frame_1.png"
+import sta_2 from '../assets/img/student-avatar-frame_2.png'
+import sta_3 from '../assets/img/student-avatar-frame_3.png'
+import stats from '../assets/img/stats-container.png'
+import criclelogo from '../assets/icon/circle.svg'
+import coverlogo from '../assets/img/cover.jpg'
+import avatar from '../assets/img/avatar.jpg'
+import photo from '../assets/img/photo.png'
+
 import styles from './ArticleEditPage.module.scss'
 
 

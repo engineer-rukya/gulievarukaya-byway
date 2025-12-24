@@ -1,5 +1,5 @@
 import styles from './Button.module.scss'
-import buttom from '../../assets/chevron-right.svg' 
+import buttom from '../../assets/icon/chevron-right.svg' 
 
 type Props = {
   title: string;
@@ -12,5 +12,3 @@ export function Button({title }: Props) {
     </button>
   )
 }
-
-

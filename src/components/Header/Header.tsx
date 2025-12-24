@@ -1,7 +1,7 @@
 import styles from './Header.module.scss'
-import iconIconsc from '../../assets/icons.svg'
-import headerGroupIconsc from '../../assets/header-group.svg'
-import vectorIconsc from '../../assets/Vector.svg'
+import iconIconsc from '../../assets/icon/icons.svg'
+import headerGroupIconsc from '../../assets/icon/header-group.svg'
+import vectorIconsc from '../../assets/icon/Vector.svg'
 
 
 export const Header = () => {
