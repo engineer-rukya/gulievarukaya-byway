@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
 }
+
 .root{
     background-color: white;
     margin: 15px;
@@ -13,19 +14,19 @@
     align-items: center;
     
 }
+
 .text{
     width: 620px;
     justify-content: space-between;
-    // display: grid;
 }
+
 .img{
     margin: 0px 100px;
     height:400px;
     margin: 10px 100px;
-    // width: 400px;
     display:flex;
-    // justify-content:right;
 }
+
 .title{
    font-weight: 500px;;
    color: black;
@@ -36,5 +37,4 @@
 .textblock{
     font-size: 20px;
     color:#1C2024B8;
-
 }

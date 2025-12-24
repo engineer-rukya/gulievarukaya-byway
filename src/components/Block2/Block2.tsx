@@ -7,7 +7,6 @@ type Props = {
 };
 
 
-
 export function Block2({ title, textblock, img}: Props) {
   return (
     <div className={styles.root}>
@@ -19,5 +18,6 @@ export function Block2({ title, textblock, img}: Props) {
           <div className={styles.img}><img src={img} />
     </div>
     </div>
-  )
+  
+)
 }

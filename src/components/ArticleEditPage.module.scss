@@ -1,24 +1,25 @@
-.page{
-    --header-height:64px;
-    --footer-height:316px;
+.page {
+    --header-height: 64px;
+    --footer-height: 316px;
 }
 
-.content{
+.content {
     display: grid;
-    justify-content:center;
+    justify-content: center;
     height: calc(100vh - var(--header-height) - var(--footer-height));
-    // padding: 12px 80px;
 }
 
-.categories, .courses, .cartsApp, .stats, .posters{
+.categories,
+.courses,
+.cartsApp,
+.stats,
+.posters {
     display: flex;
     justify-content: center;
 }
 
-.blokname{
+.blokname {
     margin-left: 160px;
     font-weight: 500;
     font-size: 40px;
-    
-
 }

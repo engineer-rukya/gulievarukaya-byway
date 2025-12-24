@@ -4,22 +4,24 @@
     display: flex;
     align-items: baseline;
     color: lightgray;
-
 }
 
-.left, 
+.left,
 .right,
-.root{
+.root {
     background: rgb(0, 0, 0);
     height: var(--header-height);
     display: flex;
     align-items: center;
     gap: 24px;
 }
-.right{
+
+
+.right {
     height: 100%;
 }
-.search{
+
+.search {
     background: #212225;
     border-radius: 5rem;
     width: 1000px;
@@ -32,9 +34,10 @@
 
 }
 
-.sign, .login{
+.sign,
+.login {
     font-size: 14px;
-    border-radius:  24px;
+    border-radius: 24px;
     width: 70px;
     padding: 6px;
     height: 24px;
@@ -42,11 +45,12 @@
     align-items: center;
     justify-content: center;
     color: white;
-
 }
-.sign{
+
+.sign {
     border: #46c8ef solid 2px;
 }
-.login{
-    border:rgb(144, 69, 214) solid 2px;
+
+.login {
+    border: rgb(144, 69, 214) solid 2px;
 }

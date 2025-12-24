@@ -1,5 +1,5 @@
-.root{
-    display:flex;
+.root {
+    display: flex;
     align-items: center;
     padding: 10px;
     background-color: white;
@@ -8,24 +8,29 @@
     border-radius: 21px;
     margin: 15px;
 }
-.img{
+
+.img {
     width: 24px;
     height: 24px;
 }
-.herf{
+
+.herf {
     color: gray;
-    
+
 }
-.text{
+
+.text {
     display: grid;
     margin: 20px;
 }
-.title{
+
+.title {
     margin: 2px;
     color: black;
     font-size: 24px;
 }
-.kolvo{
+
+.kolvo {
     margin: 2px;
     color: gray;
     font-size: 20px;

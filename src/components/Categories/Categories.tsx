@@ -10,13 +10,13 @@ type Props = {
 export function Categories({ img, href, title, kolvo }: Props) {
   return (
     <div className={styles.root}>
-        <a href={href} target="_blank">
-            <img  src={img} alt="logo" />
-        </a>
+      <a href={href} target="_blank">
+        <img src={img} alt="logo" />
+      </a>
       <div className={styles.text}>
-      <p className={styles.title}>{title}</p>
-     <p className={styles.kolvo}>{kolvo}</p>
-     </div>
+        <p className={styles.title}>{title}</p>
+        <p className={styles.kolvo}>{kolvo}</p>
+      </div>
     </div>
   );
 

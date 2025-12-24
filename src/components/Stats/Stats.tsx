@@ -5,10 +5,10 @@ type Props = {
   kolvo: string
 };
 
-export function Stats({title, kolvo }: Props) {
+export function Stats({ title, kolvo }: Props) {
   return (
     <div className={styles.root}>
-        <p className={styles.kolvo}>{kolvo}</p>
+      <p className={styles.kolvo}>{kolvo}</p>
       <p className={styles.title}>{title}</p>
     </div>
   );
