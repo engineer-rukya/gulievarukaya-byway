@@ -9,55 +9,6 @@ import { Block } from "./Block/Block"
 
 import styles from './ArticleEditPage.module.scss'
 
-
-
-// export function FunHeader() {
-//   return (
-//     <Header />
-//   )
-// }
-
-// export function FunFooter() {
-//   return (
-//     <Footer />
-//   )
-// }
-
-// export function FunPosters() {
-//   return (
-//     <Posters />
-//   )
-// }
-
-// export function FunStats() {
-//   return (
-//     <Stats />
-//   )
-// }
-// export function FunBlockr() {
-//   return (
-//     <Block />
-//   )
-// }
-
-// export function FunCategories() {
-//   return (
-//     <CategoriesList />
-//   )
-// }
-// export function FunUserCard() {
-//   return (
-//     <UserCard />
-//   )
-// }
-// export function FunCourses() {
-//   return (
-//     <CoursesList />
-//   )
-// }
-
-
-
 function ArticleEditPage() {
 
   return (
