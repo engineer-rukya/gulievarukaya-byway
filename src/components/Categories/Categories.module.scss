@@ -35,3 +35,9 @@
     color: gray;
     font-size: 20px;
 }
+.categories-list{
+    display: flex;        
+    gap: 20px;
+    padding: 20px;
+    overflow-x: auto;
+}

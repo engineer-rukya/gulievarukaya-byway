@@ -11,6 +11,12 @@
     width: 100%;
     border-radius: 16px 16px 0px 0px;
 }
+.courses-list {
+  display: flex;        
+  gap: 20px;
+  padding: 20px;
+  overflow-x: auto;
+}
 
 .title {
     color: gray;
