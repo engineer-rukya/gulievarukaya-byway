@@ -1,19 +1,18 @@
-.root{
-    background-color: white;
-    width: 100%;
-    margin: 15px;
-    border-radius: 16px;
-    height: 1140;
-    display:flex;
-    justify-content:space-between;
-    padding: 10px;
-    align-items: center;
+.root {
+  background-color: white;
+  width: 100%;
+  margin: 15px;
+  border-radius: 16px;
+  height: 1140;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  align-items: center;
 }
 
 .text {
   max-width: 470px;
   margin: 16px 50px 34px;
-  
 }
 
 .title {
@@ -28,8 +27,7 @@
 .img {
   display: grid;
   grid-template-columns: repeat(2, 1fr); // 2 в ряд
-  grid-template-rows: repeat(2, auto);   // 2 ряда
-
+  grid-template-rows: repeat(2, auto); // 2 ряда
 }
 
 .img1,

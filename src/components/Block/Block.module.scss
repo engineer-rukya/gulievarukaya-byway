@@ -1,13 +1,13 @@
-.root{
-    background-color: white;
-    margin: 25px;
-    border-radius: 16px;
-    height: 1140;
-    display:flex;
-    justify-content:center;
-    padding: 10px;
-    align-items: center;
-    gap: 38px;    
+.root {
+  background-color: white;
+  margin: 25px;
+  border-radius: 16px;
+  height: 1140;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  align-items: center;
+  gap: 38px;
 }
 .reverse {
   flex-direction: row-reverse;

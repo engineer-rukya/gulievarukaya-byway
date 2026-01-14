@@ -1,40 +1,39 @@
 .root {
-    display: grid;
-    background-color: white;
-    width: 290px;
-    margin: 15px;
-    border-radius: 16px 16px 0px 0px;
+  display: grid;
+  background-color: white;
+  width: 290px;
+  margin: 15px;
+  border-radius: 16px 16px 0px 0px;
 }
 
 .img {
-    height: 139px;
-    width: 100%;
-    border-radius: 16px 16px 0px 0px;
+  height: 139px;
+  width: 100%;
+  border-radius: 16px 16px 0px 0px;
 }
 .courses-list {
-  display: flex;        
+  display: flex;
   gap: 20px;
   padding: 20px;
   overflow-x: auto;
 }
 
 .title {
-    color: gray;
-    font-size: 20px;
+  color: gray;
+  font-size: 20px;
 }
 
 .discription {
-    font-size: 24px;
-    color: #4958C6F5;
-
+  font-size: 24px;
+  color: #4958c6f5;
 }
 
 .price {
-    color: #4958C6F5;
-    font-size: 20px;
+  color: #4958c6f5;
+  font-size: 20px;
 }
 
 .text {
-    height: 120px;
-    padding: 24px;
+  height: 120px;
+  padding: 24px;
 }

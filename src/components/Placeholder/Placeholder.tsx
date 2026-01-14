@@ -1,9 +1,5 @@
-import styles from './Placeholder.module.scss'
-
+import styles from "./Placeholder.module.scss";
 
 export const Placeholder = () => {
-  return (
-    <div className={styles.placeholder}>placeholder</div>
-  )
-}
-
+  return <div className={styles.placeholder}>placeholder</div>;
+};

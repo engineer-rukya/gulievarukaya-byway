@@ -1,12 +1,12 @@
 .page {
-    --header-height: 64px;
-    --footer-height: 316px;
+  --header-height: 64px;
+  --footer-height: 316px;
 }
 
 .content {
-    display: grid;
-    justify-content: center;
-    height: calc(100vh - var(--header-height) - var(--footer-height));
+  display: grid;
+  justify-content: center;
+  height: calc(100vh - var(--header-height) - var(--footer-height));
 }
 
 .categories,
@@ -14,12 +14,12 @@
 .cartsApp,
 .stats,
 .posters {
-    display: flex;
-    justify-content: center;
+  display: flex;
+  justify-content: center;
 }
 
 .blokname {
-    margin-left: 160px;
-    font-weight: 500;
-    font-size: 40px;
+  margin-left: 160px;
+  font-weight: 500;
+  font-size: 40px;
 }

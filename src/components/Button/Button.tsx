@@ -1,6 +1,6 @@
-import React from 'react';
-import styles from './Button.module.scss';
-import buttonIcon from '../../assets/icon/chevron-right.svg';
+import React from "react";
+import styles from "./Button.module.scss";
+import buttonIcon from "../../assets/icon/chevron-right.svg";
 
 type ButtonProps = {
   title: string;
@@ -9,7 +9,12 @@ type ButtonProps = {
   disabled?: boolean;
 };
 
-export function Button({ title, onClick, type = "button", disabled }: ButtonProps) {
+export function Button({
+  title,
+  onClick,
+  type = "button",
+  disabled,
+}: ButtonProps) {
   return (
     <button
       className={styles.button}

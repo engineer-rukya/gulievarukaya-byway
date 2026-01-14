@@ -1,7 +1,7 @@
-import styles from './Footer.module.scss';
+import styles from "./Footer.module.scss";
 
-import logoImg from '../../assets/icon/header-group.svg';
-import bywayImg from '../../assets/icon/Byway.svg';
+import logoImg from "../../assets/icon/header-group.svg";
+import bywayImg from "../../assets/icon/Byway.svg";
 
 type FooterLink = {
   id: number;
@@ -19,40 +19,40 @@ type FooterBlock = {
 const footerBlocks: FooterBlock[] = [
   {
     id: 1,
-    title: '',
+    title: "",
     content: [
-      'Empowering learners through accessible and engaging online education.',
-      'Byway is an online learning platform dedicated to providing high-',
-      'quality, flexible, and affordable educational experiences.',
+      "Empowering learners through accessible and engaging online education.",
+      "Byway is an online learning platform dedicated to providing high-",
+      "quality, flexible, and affordable educational experiences.",
     ],
   },
   {
     id: 2,
-    title: 'Get Help',
+    title: "Get Help",
     links: [
-      { id: 1, label: 'Contact Us', href: '#' },
-      { id: 2, label: 'Latest Articles', href: '#' },
-      { id: 3, label: 'FAQ', href: '#' },
+      { id: 1, label: "Contact Us", href: "#" },
+      { id: 2, label: "Latest Articles", href: "#" },
+      { id: 3, label: "FAQ", href: "#" },
     ],
   },
   {
     id: 3,
-    title: 'Programs',
+    title: "Programs",
     links: [
-      { id: 1, label: 'Art & Design', href: '#' },
-      { id: 2, label: 'Business', href: '#' },
-      { id: 3, label: 'IT & Software', href: '#' },
-      { id: 4, label: 'Languages', href: '#' },
-      { id: 5, label: 'Programming', href: '#' },
+      { id: 1, label: "Art & Design", href: "#" },
+      { id: 2, label: "Business", href: "#" },
+      { id: 3, label: "IT & Software", href: "#" },
+      { id: 4, label: "Languages", href: "#" },
+      { id: 5, label: "Programming", href: "#" },
     ],
   },
   {
     id: 4,
-    title: 'Contact Us',
+    title: "Contact Us",
     content: [
-      'Address: Saint-Petersburg, Kronverkskaya st., building 7',
-      'Tel: 8(800) 555-35-35',
-      'Mail: bywayedu@webkul.in',
+      "Address: Saint-Petersburg, Kronverkskaya st., building 7",
+      "Tel: 8(800) 555-35-35",
+      "Mail: bywayedu@webkul.in",
     ],
   },
 ];
@@ -60,7 +60,7 @@ const footerBlocks: FooterBlock[] = [
 export function Footer() {
   return (
     <footer className={styles.root}>
-      {footerBlocks.map(block => (
+      {footerBlocks.map((block) => (
         <div key={block.id} className={styles.block} data-block-id={block.id}>
           {block.id === 1 && (
             <div className={styles.image}>
@@ -73,7 +73,7 @@ export function Footer() {
 
           {block.links && (
             <ul>
-              {block.links.map(link => (
+              {block.links.map((link) => (
                 <li key={link.id}>
                   <a href={link.href}>{link.label}</a>
                 </li>
@@ -95,4 +95,3 @@ export function Footer() {
     </footer>
   );
 }
-

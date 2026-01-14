@@ -1,44 +1,43 @@
-import styles from './Block.module.scss';
-import { Button } from '../Button/Button';
-import blockImg1 from '../../assets/img/photo.png';
-import blockImg2 from '../../assets/img/man.png';
-
+import styles from "./Block.module.scss";
+import { Button } from "../Button/Button";
+import blockImg1 from "../../assets/img/photo.png";
+import blockImg2 from "../../assets/img/man.png";
 
 type BlockData = {
   id: number;
   title: string;
   textblock: string;
   img: string;
-  imagePosition?: 'left' | 'right';
+  imagePosition?: "left" | "right";
 };
 
 const blocks: BlockData[] = [
   {
     id: 1,
-    title: 'Become an instructor',
+    title: "Become an instructor",
     textblock:
-      'Share your knowledge, grow your audience and earn money by creating online courses.',
+      "Share your knowledge, grow your audience and earn money by creating online courses.",
     img: blockImg1,
-    imagePosition: 'left',
+    imagePosition: "left",
   },
   {
     id: 2,
-    title: 'Transform your life through education',
+    title: "Transform your life through education",
     textblock:
-      'ILearners around the world are launching new careers, advancing in their fields, and enriching their lives.',
+      "ILearners around the world are launching new careers, advancing in their fields, and enriching their lives.",
     img: blockImg2,
-    imagePosition: 'right',
+    imagePosition: "right",
   },
 ];
 
 export function Block() {
   return (
     <>
-      {blocks.map(block => (
+      {blocks.map((block) => (
         <div
           key={block.id}
           className={`${styles.root} ${
-            block.imagePosition === 'right' ? styles.reverse : ''
+            block.imagePosition === "right" ? styles.reverse : ""
           }`}
           data-block-id={block.id}
         >
@@ -56,8 +55,6 @@ export function Block() {
     </>
   );
 }
-
-
 
 // import styles from './Block.module.scss';
 // import { Button } from '../Button/Button';

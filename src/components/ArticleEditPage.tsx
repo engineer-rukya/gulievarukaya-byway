@@ -1,16 +1,15 @@
-import { Header } from "./Header/Header"
-import { Footer } from "./Footer/Footer"
-import { CategoriesList } from "./Categories/Categories"
-import { UserCard } from "./UserCard/UserCard"
-import { CoursesList } from "./Courses/Courses"
-import { Stats } from "./Stats/Stats"
-import { Posters } from "./Poster/Posters"
-import { Block } from "./Block/Block"
+import { Header } from "./Header/Header";
+import { Footer } from "./Footer/Footer";
+import { CategoriesList } from "./Categories/Categories";
+import { UserCard } from "./UserCard/UserCard";
+import { CoursesList } from "./Courses/Courses";
+import { Stats } from "./Stats/Stats";
+import { Posters } from "./Poster/Posters";
+import { Block } from "./Block/Block";
 
-import styles from './ArticleEditPage.module.scss'
+import styles from "./ArticleEditPage.module.scss";
 
 function ArticleEditPage() {
-
   return (
     <main className={styles.main}>
       <div className={styles.content}>
@@ -23,7 +22,7 @@ function ArticleEditPage() {
         </div>
         <p className={styles.blokname}>Top Categories</p>
         <div className={styles.categories}>
-          < CategoriesList />
+          <CategoriesList />
         </div>
         <p className={styles.blokname}>Top Courses</p>
         <div className={styles.courses}>
@@ -38,7 +37,7 @@ function ArticleEditPage() {
         <Footer />
       </div>
     </main>
-  )
+  );
 }
 
-export default ArticleEditPage
+export default ArticleEditPage;
