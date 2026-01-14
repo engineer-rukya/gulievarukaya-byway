@@ -1,8 +1,9 @@
 import styles from './Header.module.scss';
+import React, { useState } from 'react';
 
 import iconsImg from '../../assets/icon/icons.svg';
 import logoImg from '../../assets/icon/header-group.svg';
-import searchIcon from '../../assets/icon/Vector.svg';
+import { Search } from '../Search/Search';
 
 type NavAction = {
   id: number;
@@ -25,7 +26,11 @@ const headerIcons: HeaderIcon[] = [
   { id: 1, src: iconsImg, alt: 'icons' },
 ];
 
-export function Header() {
+export function Header() { 
+  const [searchText, setSearchText] = useState("");
+  const handleSearchChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setSearchText(e.target.value);
+  }
   return (
     <header className={styles.root}>
       <div className={styles.left}>
@@ -33,10 +38,11 @@ export function Header() {
           <img src={logoImg} alt="Logo" />
         </div>
 
-        <div className={styles.search}>
+      <Search value={searchText} onChange={handleSearchChange} />
+        {/* <div className={styles.search}>
           <span>Search...</span>
           <img src={searchIcon} alt="Search icon" />
-        </div>
+        </div> */}
       </div>
 
       <div className={styles.right}>

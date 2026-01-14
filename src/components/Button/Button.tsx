@@ -1,14 +1,24 @@
-import styles from './Button.module.scss'
-import buttom from '../../assets/icon/chevron-right.svg' 
+import React from 'react';
+import styles from './Button.module.scss';
+import buttonIcon from '../../assets/icon/chevron-right.svg';
 
-type Props = {
+type ButtonProps = {
   title: string;
+  onClick?: React.ButtonHTMLAttributes<HTMLButtonElement>["onClick"];
+  type?: React.ButtonHTMLAttributes<HTMLButtonElement>["type"];
+  disabled?: boolean;
 };
 
-export function Button({title }: Props) {
+export function Button({ title, onClick, type = "button", disabled }: ButtonProps) {
   return (
-    <button className={styles.button}>
-        {title} <img src={buttom} alt="" />
+    <button
+      className={styles.button}
+      onClick={onClick}
+      type={type}
+      disabled={disabled}
+    >
+      {title}
+      <img src={buttonIcon} alt="" />
     </button>
-  )
+  );
 }
