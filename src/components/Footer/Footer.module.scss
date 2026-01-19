@@ -1,55 +1,40 @@
-.blokc2,
-.blokc3,
-.blokc4 a {
-  margin-bottom: 20px;
-}
-
 .root {
   display: flex;
-  justify-content: space-between;
-  height: 100px;
-  background-color: #18191b;
-  color: #edeef0d1;
-  align-items: unsafe;
-  padding: 100px;
-  gap: 15px;
+  background-color: rgba(24, 25, 27, 1);
+  text-align: left;
+  gap: 100px;
+  padding: 83px;
+  color: rgba(237, 238, 240, 0.82);
+
 }
 
-.blokc1 {
-  width: 416;
-  height: 115;
-}
-
-.blokc2 {
-  width: 104;
-  height: 86;
-  display: grid;
-}
-
-.blokc3 {
-  width: 94;
-  height: 154;
-  display: grid;
-}
-
-.blokc4 {
-  width: 316;
-  height: 140;
-  display: grid;
-}
-
-.image {
-  margin-bottom: 20px;
-}
-
-.text {
-  margin-bottom: 10px;
-  color: white;
+.title {
+  font-family: Fira Sans Condensed;
+  font-weight: 500;
   font-size: 24px;
-  font-weight: bold;
+  color: rgba(237, 238, 240, 0.96);
+  margin-bottom: 5px;
+}
+
+.content,
+.links {
+  font-family: Fira Sans Condensed;
+  font-weight: 400;
+  font-size: 14px;
+  margin-top: 10px;
+
+}
+
+.content,
+.links {
+  color: rgba(237, 238, 240, 0.82);
 }
 
 li {
   list-style: none;
-  padding-bottom: 9px;
+}
+
+.block {
+  min-width: 100px;
+  max-width: 416px;
 }

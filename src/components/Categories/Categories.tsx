@@ -12,37 +12,37 @@ type Category = {
 const categories: Category[] = [
   {
     id: 1,
-    title: "Frontend",
+    title: "Astrology",
     href: "#",
-    kolvo: "12 курсов",
+    kolvo: "11 Courses",
     imgUrl: logo,
   },
   {
     id: 2,
-    title: "Backend",
+    title: "Development",
     href: "#",
-    kolvo: "8 курсов",
+    kolvo: "12 Courses",
     imgUrl: logo,
   },
   {
     id: 3,
-    title: "Design",
+    title: "Marketing",
     href: "#",
-    kolvo: "5 курсов",
+    kolvo: "12 Courses",
     imgUrl: logo,
   },
   {
     id: 4,
-    title: "Design",
+    title: "Physics",
     href: "#",
-    kolvo: "5 курсов",
+    kolvo: "14 Courses",
     imgUrl: logo,
   },
 ];
 
 export function CategoriesList() {
   return (
-    <div className={styles["categories-list"]}>
+    <div className={styles.categoriesList}>
       {categories.map((category) => (
         <div
           key={category.id}

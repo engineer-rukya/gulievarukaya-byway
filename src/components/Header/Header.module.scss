@@ -2,53 +2,55 @@
   padding: 12px 80px;
   height: var(--header-height);
   display: flex;
-  align-items: baseline;
-  color: lightgray;
+  align-items: center;
+  justify-content: start;
+  gap: 24px;
+  color: rgba(237, 238, 240, 0.96);
+  width: 100%;
 }
 
 .left,
 .right,
 .root {
-  background: rgb(0, 0, 0);
+  background: rgba(17, 17, 19, 1);
   height: var(--header-height);
   display: flex;
-  align-items: center;
   gap: 24px;
+  align-items: center;
+  justify-self: start;
 }
 
 .right {
   height: 100%;
 }
-
-.search {
-  background: #212225;
-  border-radius: 5rem;
-  width: 1000px;
-  height: 40px;
-  display: flex;
-  align-items: center;
-  padding: 0 16px;
-  justify-content: space-between;
-  margin-right: 20px;
-}
-
 .sign,
 .login {
   font-size: 14px;
   border-radius: 24px;
-  width: 70px;
-  padding: 6px;
-  height: 24px;
+  width: 65px;
+  padding: 10px 16px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
+  color: rgba(237, 238, 240, 0.96);
+  background-color: rgba(33, 34, 37, 1);
+
 }
 
 .sign {
-  border: #46c8ef solid 2px;
+  border: rgba(76, 204, 230, 0.72) solid 2px;
 }
 
 .login {
-  border: rgb(144, 69, 214) solid 2px;
+  border: rgba(158, 177, 255, 0.72) solid 2px;
+}
+.left{
+  gap: 36px;
+
+}
+
+.href{
+  list-style: 0;
+  margin: 0;
+  padding: 0;
 }

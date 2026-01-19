@@ -3,7 +3,7 @@ import styles from "./Button.module.scss";
 import buttonIcon from "../../assets/icon/chevron-right.svg";
 
 type ButtonProps = {
-  title: string;
+  title?: string | undefined;
   onClick?: React.ButtonHTMLAttributes<HTMLButtonElement>["onClick"];
   type?: React.ButtonHTMLAttributes<HTMLButtonElement>["type"];
   disabled?: boolean;
@@ -22,8 +22,7 @@ export function Button({
       type={type}
       disabled={disabled}
     >
-      {title}
-      <img src={buttonIcon} alt="" />
-    </button>
+      <div className={styles.title}>{title}</div>
+      <img className={styles.icon} src={buttonIcon} alt="" /></button>
   );
 }

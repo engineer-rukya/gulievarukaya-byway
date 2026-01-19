@@ -21,9 +21,7 @@ const footerBlocks: FooterBlock[] = [
     id: 1,
     title: "",
     content: [
-      "Empowering learners through accessible and engaging online education.",
-      "Byway is an online learning platform dedicated to providing high-",
-      "quality, flexible, and affordable educational experiences.",
+      "Empowering learners through accessible and engaging online education. Byway is an online learning platform dedicated to providing high-quality, flexible, and affordable educational experiences."
     ],
   },
   {
@@ -49,10 +47,10 @@ const footerBlocks: FooterBlock[] = [
   {
     id: 4,
     title: "Contact Us",
-    content: [
-      "Address: Saint-Petersburg, Kronverkskaya st., building 7",
-      "Tel: 8(800) 555-35-35",
-      "Mail: bywayedu@webkul.in",
+    links: [
+      { id: 1, label: "Address: Saint-Petersburg, Kronverkskaya st., building 7", href: "#" },
+      { id: 2, label: "Tel: 8(800) 555-35-35", href: "#" },
+      { id: 3, label: "Mail: bywayedu@webkul.in", href: "#" },
     ],
   },
 ];
@@ -68,24 +66,21 @@ export function Footer() {
               <img src={bywayImg} alt="Byway" />
             </div>
           )}
-
-          {block.title && <p className={styles.text}>{block.title}</p>}
-
-          {block.links && (
-            <ul>
-              {block.links.map((link) => (
-                <li key={link.id}>
-                  <a href={link.href}>{link.label}</a>
-                </li>
-              ))}
-            </ul>
-          )}
-
+            {block.title && <p className={styles.title}>{block.title}</p>}
+            {block.links && (
+              <ul>
+                {block.links.map((link) => (
+                  <li key={link.id}>
+                    <a className={styles.links} href={link.href}>{link.label}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
           {block.content && (
             <ul>
               {block.content.map((item, index) => (
                 <li key={index}>
-                  <p>{item}</p>
+                  <p className={styles.content}>{item}</p>
                 </li>
               ))}
             </ul>

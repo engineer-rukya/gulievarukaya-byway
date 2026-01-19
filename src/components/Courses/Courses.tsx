@@ -4,7 +4,7 @@ import avatar from "../../assets/img/cover.jpg";
 type Course = {
   id: number;
   title: string;
-  description: string;
+  discription: string;
   price: number;
   avatarUrl: string;
 };
@@ -13,28 +13,28 @@ const courses: Course[] = [
   {
     id: 1,
     title: "TypeScript Pro",
-    description: "Продвинутый курс по TypeScript",
+    discription: "Beginner’s Guide to Design",
     price: 3990,
     avatarUrl: avatar,
   },
   {
     id: 2,
     title: "React Mastery",
-    description: "Освой React с нуля до профи",
+    discription: "Освой React с нуля до профи",
     price: 4990,
     avatarUrl: avatar,
   },
   {
     id: 3,
     title: "Node.js Essentials",
-    description: "Backend для начинающих",
+    discription: "Backend для начинающих",
     price: 2990,
     avatarUrl: avatar,
   },
   {
     id: 4,
     title: "Node.js Essentials",
-    description: "Backend для начинающих",
+    discription: "Backend для начинающих",
     price: 2990,
     avatarUrl: avatar,
   },
@@ -42,7 +42,7 @@ const courses: Course[] = [
 
 export function CoursesList() {
   return (
-    <div className={styles["courses-list"]}>
+    <div className={styles.coursesList}>
       {courses.map((course) => (
         <div key={course.id} className={styles.root} data-course-id={course.id}>
           <img
@@ -51,7 +51,7 @@ export function CoursesList() {
             alt={`${course.title} cover`}
           />
           <div className={styles.text}>
-            <p className={styles.description}>{course.description}</p>
+            <p className={styles.discription}>{course.discription}</p>
             <p className={styles.title}>{course.title}</p>
             <p className={styles.price}>{course.price} ₽</p>
           </div>

@@ -10,9 +10,11 @@
 
 a {
   text-decoration: none;
-  color: lightgray;
-}
+  color: rgba(240, 240, 243, 1);
 
-body {
-  background-color: #f0f0f3;
+}
+.main {
+  background-color: rgba(240, 240, 243, 1);
+  justify-content:center;
+  display: flex;
 }

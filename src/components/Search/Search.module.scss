@@ -1,17 +1,17 @@
 .search {
-  background: #212225;
+  background: rgba(33, 34, 37, 1);
   border-radius: 5rem;
-  width: 1000px;
+  width: 874px;
   height: 40px;
   display: flex;
   align-items: center;
   padding: 0 16px;
   justify-content: space-between;
   margin-right: 20px;
-  input {
+    input {
     background: transparent;
     border: none;
     outline: none;
-    color: white;
-  }
+    color: rgba(237, 238, 240, 0.68) ;
+    }
 }

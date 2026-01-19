@@ -5,10 +5,11 @@ import iconsImg from "../../assets/icon/icons.svg";
 import logoImg from "../../assets/icon/header-group.svg";
 import { Search } from "../Search/Search";
 
-type NavAction = {
+type NavParams = {
   id: number;
   label: string;
   className: string;
+  href: string;
 };
 
 type HeaderIcon = {
@@ -17,9 +18,9 @@ type HeaderIcon = {
   alt: string;
 };
 
-const navActions: NavAction[] = [
-  { id: 1, label: "Login in", className: "login" },
-  { id: 2, label: "Sign in", className: "sign" },
+const navActions: NavParams[] = [
+  { id: 1, label: "Log in", className: "login", href:"#" },
+  { id: 2, label: "Sign in", className: "sign", href:"#" },
 ];
 
 const headerIcons: HeaderIcon[] = [{ id: 1, src: iconsImg, alt: "icons" }];
@@ -54,11 +55,12 @@ export function Header() {
             key={action.id}
             className={styles[action.className]}
             data-action-id={action.id}
-          >
-            {action.label}
+          ><a className={styles.href} href={action.href}>
+            {action.label}</a>
           </div>
         ))}
       </div>
     </header>
   );
 }
+

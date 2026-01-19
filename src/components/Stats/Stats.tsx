@@ -1,15 +1,15 @@
 import styles from "./Stats.module.scss";
 
-type Stat = {
+type StatParams = {
   id: number;
   title: string;
   kolvo: string;
 };
 
-const stats: Stat[] = [
-  { id: 1, kolvo: "57+", title: "Instructors" },
-  { id: 2, kolvo: "120K", title: "Students" },
-  { id: 3, kolvo: "35", title: "Courses" },
+const stats: StatParams[] = [
+  { id: 1, kolvo: "250+", title: "Courses by our best mentors" },
+  { id: 2, kolvo: "100+", title: "Experienced mentors" },
+  { id: 3, kolvo: "200+", title: "Users learning something new" },
 ];
 
 export function Stats() {

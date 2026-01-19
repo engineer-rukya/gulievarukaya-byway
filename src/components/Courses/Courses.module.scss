@@ -1,39 +1,44 @@
 .root {
   display: grid;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
   background-color: white;
   width: 290px;
-  margin: 15px;
-  border-radius: 16px 16px 0px 0px;
+  border-radius: 24px;
 }
 
 .img {
   height: 139px;
   width: 100%;
-  border-radius: 16px 16px 0px 0px;
+  border-radius: 24px 24px 0 0;
+
 }
-.courses-list {
+.coursesList {
   display: flex;
-  gap: 20px;
-  padding: 20px;
-  overflow-x: auto;
+  gap:36px;
+
 }
 
 .title {
-  color: gray;
-  font-size: 20px;
+ color:rgba(28, 32, 36, 0.72);
 }
 
-.discription {
-  font-size: 24px;
-  color: #4958c6f5;
+.discription{
+    font-size: 24px;
+}
+.discription, .price{
+  color: rgba(73, 88, 198, 0.96);
 }
 
-.price {
-  color: #4958c6f5;
+.price, .title {
   font-size: 20px;
 }
 
 .text {
-  height: 120px;
+  height: 122px;
   padding: 24px;
+}
+.text p{
+  padding: 4px 0;
 }

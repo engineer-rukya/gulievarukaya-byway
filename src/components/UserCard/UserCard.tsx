@@ -1,18 +1,19 @@
 import styles from "./UserCard.module.scss";
 import avatar from "../../assets/img/avatar.jpg";
 
-type User = {
+type UserParams = {
   id: number;
   name: string;
   avatarUrl: string;
-  random?: number | string;
+  description: string;
 };
 
-const users: User[] = [
-  { id: 1, name: "Nikita", avatarUrl: avatar, random: 928 },
-  { id: 12, name: "Oleg", avatarUrl: avatar, random: "1" },
-  { id: 24, name: "German", avatarUrl: avatar, random: "31" },
-  { id: 31, name: "Vlad", avatarUrl: avatar, random: 17 },
+const users: UserParams[] = [
+  { id: 1, name: "Ronald Richards", avatarUrl: avatar, description: "UI/UX Designer" },
+  { id: 2, name: "Ronald Richards", avatarUrl: avatar, description: "UI/UX Designer" },
+  { id: 3, name: "Ronald Richards", avatarUrl: avatar, description: "UI/UX Designer" },
+  { id: 4, name: "Ronald Richards", avatarUrl: avatar, description: "UI/UX Designer" },
+
 ];
 
 export function UserCard() {
@@ -27,8 +28,8 @@ export function UserCard() {
           />
           <div className={styles.text}>
             <p className={styles.name}>{user.name}</p>
-            {user.random && (
-              <p className={styles.title}>Random: {user.random}</p>
+            {user.description && (
+              <p className={styles.title}>{user.description}</p>
             )}
           </div>
         </div>
