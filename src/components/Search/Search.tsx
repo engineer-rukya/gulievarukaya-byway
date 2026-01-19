@@ -15,7 +15,7 @@ export function Search({
   return (
     <div className={styles.search}>
       <input placeholder={placeholder} value={value} onChange={onChange} />
-      <img src={searchIcon} alt="Search icon" />
+      <img className={styles.icon} src={searchIcon} alt="Search icon" />
     </div>
   );
 }

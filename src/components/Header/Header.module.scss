@@ -1,10 +1,10 @@
 .root {
-  padding: 12px 80px;
+  padding: 16px 80px;
   height: var(--header-height);
   display: flex;
   align-items: center;
   justify-content: start;
-  gap: 24px;
+  gap: 40px;
   color: rgba(237, 238, 240, 0.96);
   width: 100%;
 }
@@ -20,14 +20,15 @@
   justify-self: start;
 }
 
-.right {
-  height: 100%;
-}
+// .right {
+//   height: 100%;
+// }
 .sign,
 .login {
   font-size: 14px;
   border-radius: 24px;
-  width: 65px;
+  max-width: 200px;
+  min-width: 64px;
   padding: 10px 16px;
   display: flex;
   align-items: center;
