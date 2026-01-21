@@ -12,7 +12,7 @@ export function Heading({ title }: HeadingParams) {
         <p className={styles.title}>{title}</p>
       </div>
       <div className="right">
-        <Button title="See All" />
+          <Button title="See all" />
       </div>
     </div>
   );

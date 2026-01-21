@@ -1,18 +1,18 @@
 .search {
   background: rgba(33, 34, 37, 1);
   border-radius: 5rem;
-  width: 874px;
+  width: 820px;
   height: 48px;
   display: flex;
   align-items: center;
   padding: 0 27px;
   justify-content: space-between;
-  margin-right: 20px;
-    input {
+
+  input {
+    width: 100%;
     background: transparent;
     border: none;
     outline: none;
-    color: rgba(237, 238, 240, 0.68) ;
-    }
+    color: rgba(237, 238, 240, 0.68);
+  }
 }
-

@@ -19,8 +19,8 @@ type HeaderIcon = {
 };
 
 const navActions: NavParams[] = [
-  { id: 1, label: "Log in", className: "login", href:"#" },
-  { id: 2, label: "Sign in", className: "sign", href:"#" },
+  { id: 1, label: "Log in", className: "login", href: "#" },
+  { id: 2, label: "Sign in", className: "sign", href: "#" },
 ];
 
 const headerIcons: HeaderIcon[] = [{ id: 1, src: iconsImg, alt: "icons" }];
@@ -36,10 +36,8 @@ export function Header() {
         <div className={styles.logo}>
           <img src={logoImg} alt="Logo" />
         </div>
-
         <Search value={searchText} onChange={handleSearchChange} />
       </div>
-
       <div className={styles.right}>
         {headerIcons.map((icon) => (
           <img
@@ -56,7 +54,7 @@ export function Header() {
             className={styles[action.className]}
             data-action-id={action.id}
           ><a className={styles.href} href={action.href}>
-            {action.label}</a>
+              {action.label}</a>
           </div>
         ))}
       </div>

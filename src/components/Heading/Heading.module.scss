@@ -2,10 +2,11 @@
 
 .root {
   display: flex;
-  justify-content: space-between;
-  width: 1268px;
+  justify-content:space-between;
+  width: 89%;
+  gap: 44px;
 }
-.left
+.left, .right
 {
   display: flex;
   align-items: center;
@@ -17,5 +18,8 @@
   color: rgba(28, 32, 36, 0.92);
 }
 
+.left{
+  justify-content: left;
+}
 
 

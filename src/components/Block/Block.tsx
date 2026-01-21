@@ -17,7 +17,7 @@ const blocks: BlockData[] = [
     id: 1,
     title: "Become an instructor",
     textblock:
-      "Instructors from around the world teach millions of students on Byway. We provide the tools and skills to teach what you love.",
+    "Instructors from around the world teach millions of students on Byway. We provide the tools and skills to teach what you love.",
     img: blockImg1,
     imagePosition: "left",
     buttonTitle: "Start your instructor journey",
