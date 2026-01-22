@@ -7,13 +7,13 @@ type HeadingParams = {
 
 export function Heading({ title }: HeadingParams) {
   return (
-    <div className={styles.root}>
+    <section className={styles.root}>
       <div className={styles.left}>
         <p className={styles.title}>{title}</p>
       </div>
       <div className={styles.right}>
         <Button title="See all" />
       </div>
-    </div>
+    </section>
   );
 }
