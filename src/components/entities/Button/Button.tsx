@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./Button.module.scss";
-import {chevronRightIcon} from "@/assets"
+import { chevronRightIcon } from "@/assets"
 
 
 

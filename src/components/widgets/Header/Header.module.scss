@@ -11,8 +11,7 @@
 }
 
 .left,
-.right
- {
+.right {
   height: var(--header-height);
   display: flex;
   align-items: center;
@@ -41,13 +40,16 @@
 .login {
   border: 2px solid rgba(158, 177, 255, 0.72);
 }
-.left{
+
+.left {
   gap: 40px;
 }
-.right{
-    gap: 24px;
+
+.right {
+  gap: 24px;
 }
-.href{
+
+.href {
   list-style: 0;
 
 }

@@ -9,16 +9,16 @@ type FooterLink = {
 
 type FooterBlock =
   | {
-      id: number;
-      type: "logo";
-      content: string[];
-    }
+    id: number;
+    type: "logo";
+    content: string[];
+  }
   | {
-      id: number;
-      type: "links";
-      title: string;
-      links: FooterLink[];
-    };
+    id: number;
+    type: "links";
+    title: string;
+    links: FooterLink[];
+  };
 
 const footerBlocks: FooterBlock[] = [
   {

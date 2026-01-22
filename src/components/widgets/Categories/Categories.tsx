@@ -1,5 +1,5 @@
 import styles from "./Categories.module.scss";
-import {circleIcon} from "@/assets"
+import { circleIcon } from "@/assets"
 
 type Category = {
   id: number;

@@ -1,5 +1,5 @@
 import styles from "./Courses.module.scss";
-import {coverImg} from "@/assets"
+import { coverImg } from "@/assets"
 
 
 type Course = {
