@@ -1,0 +1,23 @@
+.root {
+  display: flex;
+  justify-content:space-between;
+  width: 89%;
+  gap: 44px;
+}
+.left, .right
+{
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-weight: 500;
+  font-size: 40px;
+  color: rgba(28, 32, 36, 0.92);
+}
+
+.left{
+  justify-content: left;
+}
+
+

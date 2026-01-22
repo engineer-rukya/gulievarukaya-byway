@@ -1,0 +1,44 @@
+.root {
+  display: grid;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  background-color: rgba(255, 255, 255, 1);
+  width: 290px;
+  border-radius: 24px;
+}
+
+.img {
+  height: 139px;
+  width: 100%;
+  border-radius: 24px 24px 0 0;
+
+}
+.coursesList {
+  display: flex;
+  gap:40px;
+
+}
+
+.title {
+ color:rgba(28, 32, 36, 0.72);
+}
+
+.discription{
+    font-size: 24px;
+}
+.discription, .price{
+  color: rgba(73, 88, 198, 0.96);
+}
+
+.price, .title {
+  font-size: 20px;
+}
+
+.text {
+  height: 122px;
+  padding: 24px;
+}
+.text p{
+  padding: 4px 0;
+}

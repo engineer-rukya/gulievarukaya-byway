@@ -1,0 +1,42 @@
+.root {
+  background-color: rgba(255, 255, 255, 1);
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  align-items: center;
+  width: 100%;
+}
+
+.title {
+  color: rgba(28, 32, 36, 0.92);
+  font-family: Fira Sans Condensed;
+  font-weight: 500;
+  font-size: 40px;
+}
+
+.textblock {
+  display: grid;
+  gap: 22px;
+  text-align: left;
+  align-items: center;
+}
+
+.block {
+  padding: 92px 0;
+  display: grid;
+  gap: 22px;
+  width: 620px;
+  font-size: 20px;
+}
+
+
+.img {
+  margin-top: 40px;
+  margin-bottom: 80px;
+  position: relative;
+  width: 620px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+}
+

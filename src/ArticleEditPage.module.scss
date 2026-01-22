@@ -1,0 +1,48 @@
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('@/assets/fonts/FiraSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  font-family: 'Fira Sans', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  font-family: 'Fira Sans', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: normal;
+  color: rgba(28, 32, 36, 0.72);
+  border: none;
+}
+
+.main {
+  display: grid;
+  justify-content: center;
+  text-align: center;
+  gap: 40px;
+  background-color: rgba(249, 249, 251, 1);
+  margin: 0;
+  padding: 20px 0; 
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container, .infoSection {
+  max-width: 1440px;
+}
+.infoSection{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
