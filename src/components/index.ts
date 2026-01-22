@@ -6,7 +6,9 @@ import { CoursesList } from "./widgets/Courses/Courses";
 import { Stats } from "./widgets/Stats/Stats";
 import { Banner } from "./widgets/Banner/Banner";
 import { InfoSection } from "./widgets/InfoSection/InfoSection";
-import { Heading } from "./widgets/Heading/Heading";
+import { Heading } from "./entities/Heading/Heading";
+import { Search } from "./entities/Search/Search";
+import { Button } from "./entities/Button/Button";
 
 export {
   Header,
@@ -18,4 +20,6 @@ export {
   Banner,
   InfoSection,
   Heading,
+  Search,
+  Button
 };

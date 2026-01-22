@@ -1,4 +1,4 @@
-import { Button } from "../../entities/Button/Button";
+import { Button } from "@/components";
 import styles from "./Heading.module.scss";
 
 type HeadingParams = {

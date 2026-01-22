@@ -1,5 +1,7 @@
 import styles from "./UserCard.module.scss";
 import { avatarUser } from "@/assets"
+import { Heading } from "@/components";
+
 
 type UserParams = {
   id: number;
@@ -19,21 +21,26 @@ const users: UserParams[] = [
 export function UserCard() {
   return (
     <section className={styles["users-list"]}>
-      {users.map((user) => (
-        <article key={user.id} className={styles.root} data-user-id={user.id}>
-          <img
-            className={styles.img}
-            src={user.avatarUrl}
-            alt={`${user.name}'s avatar`}
-          />
-          <div className={styles.text}>
-            <p className={styles.name}>{user.name}</p>
-            {user.description && (
-              <p className={styles.title}>{user.description}</p>
-            )}
-          </div>
-        </article>
-      ))}
+      <article className={styles.heading}>
+        <Heading title="Top Courses" />
+      </article>
+      <div className={styles.cardsWrapper}>
+        {users.map((user) => (
+          <article key={user.id} className={styles.root} data-user-id={user.id}>
+            <img
+              className={styles.img}
+              src={user.avatarUrl}
+              alt={`${user.name}'s avatar`}
+            />
+            <div className={styles.text}>
+              <p className={styles.name}>{user.name}</p>
+              {user.description && (
+                <p className={styles.title}>{user.description}</p>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }

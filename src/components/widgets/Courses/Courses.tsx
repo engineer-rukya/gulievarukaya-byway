@@ -1,6 +1,6 @@
 import styles from "./Courses.module.scss";
 import { coverImg } from "@/assets"
-
+import { Heading } from "@/components";
 
 type Course = {
   id: number;
@@ -44,20 +44,25 @@ const courses: Course[] = [
 export function CoursesList() {
   return (
     <section className={styles.coursesList}>
-      {courses.map((course) => (
-        <article key={course.id} className={styles.root} data-course-id={course.id}>
-          <img
-            className={styles.img}
-            src={course.avatarUrl}
-            alt={`${course.title} cover`}
-          />
-          <div className={styles.text}>
-            <p className={styles.discription}>{course.discription}</p>
-            <p className={styles.title}>{course.title}</p>
-            <p className={styles.price}>{course.price} ₽</p>
-          </div>
-        </article>
-      ))}
+      <article className={styles.heading}>
+        <Heading title="Top Courses" />
+      </article >
+      <div className={styles.cardsWrapper}>
+        {courses.map((course) => (
+          <article key={course.id} className={styles.root} data-course-id={course.id}>
+            <img
+              className={styles.img}
+              src={course.avatarUrl}
+              alt={`${course.title} cover`}
+            />
+            <div className={styles.text}>
+              <p className={styles.discription}>{course.discription}</p>
+              <p className={styles.title}>{course.title}</p>
+              <p className={styles.price}>{course.price} ₽</p>
+            </div>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }

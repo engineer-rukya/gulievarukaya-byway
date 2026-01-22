@@ -17,6 +17,7 @@
 
 .coursesList {
   display: flex;
+  flex-direction: column;
   gap: 40px;
 
 }
@@ -46,4 +47,10 @@
 
 .text p {
   padding: 4px 0;
+}
+
+.cardsWrapper {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
 }

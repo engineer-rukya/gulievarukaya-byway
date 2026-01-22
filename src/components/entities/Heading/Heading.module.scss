@@ -1,7 +1,7 @@
 .root {
   display: flex;
   justify-content: space-between;
-  width: 89%;
+  width: 100%;
   gap: 44px;
 }
 
@@ -15,8 +15,9 @@
   font-weight: 500;
   font-size: 40px;
   color: rgba(28, 32, 36, 0.92);
+
 }
 
 .left {
-  justify-content: left;
+  flex-shrink: 0;
 }

@@ -14,7 +14,9 @@
 
 .users-list {
   display: flex;
-  gap: 36px;
+  flex-direction: column;
+  display: flex;
+  gap: 40px;
 }
 
 .img {
@@ -41,4 +43,10 @@
   text-align: center;
   display: grid;
   justify-self: center;
+}
+
+.cardsWrapper {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
 }

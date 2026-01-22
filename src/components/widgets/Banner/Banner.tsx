@@ -1,5 +1,5 @@
 import styles from "./Banner.module.scss";
-import { Button } from "../../entities/Button/Button";
+import { Button } from "@/components";
 import { studentsImg } from "@/assets"
 
 

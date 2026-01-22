@@ -8,7 +8,6 @@ import {
   Stats,
   Banner,
   InfoSection,
-  Heading,
 } from "@/components";
 
 function ArticleEditPage() {
@@ -24,20 +23,11 @@ function ArticleEditPage() {
         <Stats />
       </section >
       <section className={styles.container}>
-        <Heading title="Top Categories" />
-      </section >
-      <section className={styles.container}>
         <CategoriesList />
       </section  >
       <section className={styles.container}>
-        <Heading title="Top Courses" />
-      </section >
-      <section className={styles.container}>
         <CoursesList />
       </section  >
-      <section className={styles.container}>
-        <Heading title="Top Instructors" />
-      </section >
       <section className={styles.container}>
         <UserCard />
       </section  >

@@ -1,7 +1,7 @@
 .root {
+  display: flex;
   font-size: 20px;
   border: none;
-  display: flex;
   align-items: center;
   background-color: rgba(255, 255, 255, 1);
   width: 238px;
@@ -34,6 +34,17 @@
 
 .categoriesList {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   gap: 40px;
+}
+
+.heading {
+  display: flex;
+  justify-content: center;
+}
+
+.cardsWrapper {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
 }
