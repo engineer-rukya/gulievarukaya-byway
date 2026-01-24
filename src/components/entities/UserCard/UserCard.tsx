@@ -20,9 +20,9 @@ const users: UserParams[] = [
 
 export function UserCard() {
   return (
-    <section className={styles["users-list"]}>
+    <section className={styles.usersList}>
       <article className={styles.heading}>
-        <Heading title="Top Courses" />
+        <Heading title="Top Instructors" />
       </article>
       <div className={styles.cardsWrapper}>
         {users.map((user) => (
@@ -32,7 +32,7 @@ export function UserCard() {
               src={user.avatarUrl}
               alt={`${user.name}'s avatar`}
             />
-            <div className={styles.text}>
+            <div className={styles.textBlock}>
               <p className={styles.name}>{user.name}</p>
               {user.description && (
                 <p className={styles.title}>{user.description}</p>

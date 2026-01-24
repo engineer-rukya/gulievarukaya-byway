@@ -24,7 +24,7 @@ export function Button({
       type={type}
       disabled={isDisabled}
     >
-      <p className={styles.p}>{title}</p>
+      <p className={styles.title}>{title}</p>
       <img className={styles.icon} src={chevronRightIcon} alt="" /></button>
   );
 }

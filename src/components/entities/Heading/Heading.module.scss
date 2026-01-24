@@ -1,7 +1,16 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
 .root {
   display: flex;
+  padding: 0 80px;
   justify-content: space-between;
-  width: 100%;
   gap: 44px;
 }
 
@@ -15,9 +24,4 @@
   font-weight: 500;
   font-size: 40px;
   color: rgba(28, 32, 36, 0.92);
-
-}
-
-.left {
-  flex-shrink: 0;
 }

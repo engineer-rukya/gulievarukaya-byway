@@ -1,3 +1,11 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
 .root {
   display: flex;
   background-color: rgba(24, 25, 27, 1);
@@ -16,24 +24,11 @@
   margin-bottom: 8px;
 }
 
-.content,
+.text,
 .links {
+  color: rgba(237, 238, 240, 0.82);
   font-family: Fira Sans Condensed;
   font-size: 14px;
   margin-top: 16px;
 
-}
-
-.content,
-.links {
-  color: rgba(237, 238, 240, 0.82);
-}
-
-li {
-  list-style: none;
-}
-
-.block {
-  min-width: 100px;
-  max-width: 416px;
 }

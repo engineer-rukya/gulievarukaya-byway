@@ -45,7 +45,7 @@ export function CategoriesList() {
   return (
     <section className={styles.categoriesList}>
       <article className={styles.heading}>
-        <Heading title="Top Courses" />
+        <Heading title="Top Categories" />
       </article >
       <div className={styles.cardsWrapper}>
         {categories.map((category) => (
@@ -54,10 +54,8 @@ export function CategoriesList() {
             className={styles.root}
             data-category-id={category.id}
           >
-            <a href={category.href} target="_blank" rel="noopener noreferrer">
-              <img src={category.imgUrl} alt={`${category.title} logo`} />
-            </a>
-            <div className={styles.text}>
+            <img src={category.imgUrl} alt={`${category.title} logo`} />
+            <div className={styles.textBlock}>
               <p className={styles.title}>{category.title}</p>
               <p className={styles.count}>Courses {category.count}</p>
             </div>

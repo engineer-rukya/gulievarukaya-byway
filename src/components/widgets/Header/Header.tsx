@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import { Search } from "@/components";
 import { cartIcon, headerGroupIcon } from "@/assets";
 
-
 type NavParams = {
   id: number;
   label: string;
@@ -46,18 +45,18 @@ export function Header() {
             data-icon-id={icon.id}
           />
         ))}
-
         {navActions.map((action) => (
           <div
             key={action.id}
             className={styles[action.className]}
             data-action-id={action.id}
-          ><a className={styles.href} href={action.href}>
-              {action.label}</a>
+          >
+            <a className={styles.href} href={action.href}>
+              {action.label}
+            </a>
           </div>
         ))}
       </div>
     </header>
   );
 }
-

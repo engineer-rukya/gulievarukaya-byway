@@ -1,5 +1,5 @@
-import styles from "./InfoSection.module.scss";
-import { Button } from "../../entities/Button/Button";
+import styles from "./InstructorSection.module.scss";
+import { Button } from "@/components";
 import { menImg, womenImg } from "@/assets";
 
 type InfoSectionData = {
@@ -46,7 +46,7 @@ export function InfoSection() {
           <img className={styles.img} src={block.img} alt={block.title} />
 
           <div className={styles.container}>
-            <div className={styles.text}>
+            <div className={styles.textBlock}>
               <p className={styles.title}>{block.title}</p>
               <p className={styles.textblock}>{block.textblock}</p>
             </div>

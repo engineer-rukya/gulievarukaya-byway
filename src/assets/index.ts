@@ -1,25 +1,12 @@
-import coverImg from "././img/cover.jpg";
-import studentsImg from "././img/students.png";
-import avatarUser from "././img/avatar.jpg";
-import womenImg from "././img/women.png";
-import menImg from "././img/men.png";
-import bywayIcon from "././icon/byway.svg";
-import cartIcon from "././icon/cart.svg";
-import chevronRightIcon from "././icon/chevron-right.svg";
-import searchIcon from "././icon/search.svg";
-import circleIcon from "././icon/circle.svg";
-import headerGroupIcon from "././icon/header-group.svg";
+export { default as coverImg } from  "./img/cover.png";
+export { default as studentsImg } from  "./img/students.png";
+export { default as avatarUser } from  "./img/avatar.png";
+export { default as womenImg } from "./img/women.png";
+export { default as menImg } from "./img/men.png";
+export { default as bywayIcon } from  "./icon/byway.svg";
+export { default as cartIcon } from  "./icon/cart.svg";
+export { default as chevronRightIcon } from "./icon/chevron-right.svg";
+export { default as searchIcon } from "./icon/search.svg";
+export { default as circleIcon } from "./icon/circle.svg";
+export { default as headerGroupIcon } from  "./icon/header-group.svg";
 
-export {
-  coverImg,
-  studentsImg,
-  womenImg,
-  menImg,
-  avatarUser,
-  searchIcon,
-  bywayIcon,
-  cartIcon,
-  chevronRightIcon,
-  circleIcon,
-  headerGroupIcon,
-};

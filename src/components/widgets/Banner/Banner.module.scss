@@ -1,10 +1,18 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
 .root {
-  background-color: rgba(255, 255, 255, 1);
+  background-color: #FFF;
   display: flex;
-  justify-content: space-around;
-  padding: 20px;
+  justify-content: center;
   align-items: center;
-  width: 100%;
+  padding: 60px 0;
 }
 
 .title {
@@ -15,31 +23,24 @@
 }
 
 .textblock {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 22px;
   text-align: left;
-  align-items: center;
+  max-width: 620px;
+  // align-items: center;
 }
 
-.block {
-  padding: 92px 0;
-  display: grid;
-  gap: 22px;
-  width: 620px;
-  font-size: 20px;
+.left {
   display: flex;
+  font-size: 20px;
   flex-direction: column;
   gap: 24px;
   align-items: flex-start;
 }
 
 
-.img {
-  margin-top: 40px;
-  margin-bottom: 80px;
-  position: relative;
-  width: 620px;
-  height: 400px;
+.right {
   display: flex;
   justify-content: center;
 }

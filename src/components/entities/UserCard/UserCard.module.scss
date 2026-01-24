@@ -1,21 +1,27 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .root {
-  background-color: white;
   text-align: center;
-  width: 290px;
   border-radius: 16px;
-  height: 333px;
   display: flex;
   justify-content: center;
   flex-direction: column;
   align-items: center;
   gap: 20px;
-
+  padding: 25px 45px;
+  background-color: #FFF;
 }
 
-.users-list {
+.usersList {
   display: flex;
   flex-direction: column;
-  display: flex;
+  justify-content: center;
   gap: 40px;
 }
 
@@ -23,6 +29,7 @@
   border: none;
   display: grid;
   flex-direction: column;
+  width: 200px;
 }
 
 .title {
@@ -37,16 +44,18 @@
   text-align: center;
 }
 
-.text {
+.textBlock {
   font-size: 20px;
   gap: 6px;
   text-align: center;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   justify-self: center;
 }
 
 .cardsWrapper {
   display: flex;
+  justify-content: center;
   gap: 40px;
-  flex-wrap: wrap;
 }
+

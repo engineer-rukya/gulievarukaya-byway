@@ -1,43 +1,37 @@
-.root {
-  background-color: rgba(255, 255, 255, 1);
-  display: flex;
-  padding-left: 131px;
-  align-items: center;
-  gap: 100px;
-  text-align: left;
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
 }
 
-.reverse .button {
-  max-width: 224px;
+.root {
+  background-color: #FFF;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 80px;
+  align-items: center;
+  text-align: left;
+  max-width: 1440px;
 }
 
 .reverse {
   flex-direction: row-reverse;
 }
 
-.reverse .img {
-  padding-right: 154px;
-  width: 471px;
-  height: 400px;
-}
-
-.img {
-  height: 398px;
-  width: 376px;
-}
-
 .img {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 24px;
 }
 
-.text {
-  display: grid;
+.textBlock {
+  display: flex;
+  flex-direction: column;
   gap: 26px;
   max-width: 640px;
-
 }
 
 .title {

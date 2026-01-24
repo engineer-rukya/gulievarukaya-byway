@@ -55,7 +55,7 @@ export function CoursesList() {
               src={course.avatarUrl}
               alt={`${course.title} cover`}
             />
-            <div className={styles.text}>
+            <div className={styles.textBlock}>
               <p className={styles.discription}>{course.discription}</p>
               <p className={styles.title}>{course.title}</p>
               <p className={styles.price}>{course.price} ₽</p>

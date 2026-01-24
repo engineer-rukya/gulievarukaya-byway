@@ -28,7 +28,7 @@ const bannerParams: BannersParams = {
 export function Banner() {
   return (
     <section className={styles.root}>
-      <div className={styles.block}>
+      <div className={styles.left}>
         <div className={styles.textblock}>
           <p className={styles.title}>{bannerParams.title}</p>
           <p className={styles.text}>{bannerParams.text}</p>
@@ -36,17 +36,15 @@ export function Banner() {
         <Button title="Start your instructor journey" />
       </div>
 
-      <div className={styles.img}>
-        {bannerParams.images.map((image) => (
-          <div
-            key={image.id}
-            className={styles[image.className]}
-            data-image-id={image.id}
-          >
-            <img src={image.src} alt={image.alt} />
-          </div>
-        ))}
-      </div>
+      {bannerParams.images.map((image) => (
+        <div
+          key={image.id}
+          className={styles.right}
+          data-image-id={image.id}
+        >
+          <img src={image.src} alt={image.alt} />
+        </div>
+      ))}
     </section>
   );
 }

@@ -1,21 +1,26 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
 .root {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 14px 80px;
-  height: var(--header-height);
+  justify-content: center;
+  padding: 14px 0;
   gap: 40px;
-  color: rgba(237, 238, 240, 0.96);
   background: rgba(17, 17, 19, 1);
   width: 100%;
 }
 
 .left,
 .right {
-  height: var(--header-height);
   display: flex;
   align-items: center;
-  justify-content: space-between;
 }
 
 .sign,
@@ -28,9 +33,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  color: rgba(237, 238, 240, 0.96);
   background-color: rgba(33, 34, 37, 1);
+}
 
+.href {
+  color: rgba(237, 238, 240, 0.96);
 }
 
 .sign {
@@ -47,9 +54,4 @@
 
 .right {
   gap: 24px;
-}
-
-.href {
-  list-style: 0;
-
 }
