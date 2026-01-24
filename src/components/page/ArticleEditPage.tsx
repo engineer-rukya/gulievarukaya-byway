@@ -13,14 +13,14 @@ import {
 function ArticleEditPage() {
   return (
     <main className={styles.main}>
-        <Header />
-        <Banner />
-        <Stats />
-        <CategoriesList />
-        <CoursesList />
-        <UserCard />
-        <InfoSection />
-        <Footer />
+      <Header />
+      <Banner />
+      <Stats />
+      <CategoriesList />
+      <CoursesList />
+      <UserCard />
+      <InfoSection />
+      <Footer />
     </main>
   );
 }
