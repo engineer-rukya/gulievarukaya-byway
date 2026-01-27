@@ -7,6 +7,6 @@ export { default as bywayIcon } from  "./icon/byway.svg";
 export { default as cartIcon } from  "./icon/cart.svg";
 export { default as chevronRightIcon } from "./icon/chevron-right.svg";
 export { default as searchIcon } from "./icon/search.svg";
-export { default as circleIcon } from "./icon/circle.svg";
+export { default as categoryImgUrl } from "./icon/circle.svg";
 export { default as headerGroupIcon } from  "./icon/header-group.svg";
 
