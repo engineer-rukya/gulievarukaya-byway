@@ -27,7 +27,7 @@ const bannerParams: BannersParams = {
 
 export function Banner() {
   return (
-    <section className={styles.root}>
+    <section className={styles.banner}>
       <div className={styles.left}>
         <div className={styles.textblock}>
           <p className={styles.title}>{bannerParams.title}</p>
