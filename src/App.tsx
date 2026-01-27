@@ -1,8 +1,6 @@
 import "./App.scss";
-import ArticleEditPage from "./components/page/ArticleEditPage";
-
+import ArticleEditPage from "./pages/ArticleEditPage";
 function App() {
   return <ArticleEditPage />;
 }
-
 export default App;

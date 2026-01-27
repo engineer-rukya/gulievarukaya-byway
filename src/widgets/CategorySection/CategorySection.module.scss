@@ -1,0 +1,12 @@
+.categorySection {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.categoryBlock {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
