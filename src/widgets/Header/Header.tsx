@@ -1,6 +1,6 @@
 import styles from "./Header.module.scss";
 import React, { useState } from "react";
-import { Search } from "@/.";
+import { Search } from "@/entities";
 import { cartIcon, headerGroupIcon } from "@/assets";
 
 type NavParams = {

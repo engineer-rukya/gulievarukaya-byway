@@ -1,5 +1,5 @@
 import styles from "./Banner.module.scss";
-import { Button } from "@/.";
+import { Button } from "@/shared";
 import { studentsImg } from "@/assets"
 
 

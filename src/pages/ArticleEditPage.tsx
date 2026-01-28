@@ -8,7 +8,7 @@ import {
   Stats,
   Banner,
   InfoSection,
-} from "@/."
+} from "@/widgets"
 
 function ArticleEditPage() {
   return (

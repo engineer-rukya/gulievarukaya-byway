@@ -1,5 +1,5 @@
 import styles from "./CategorySection.module.scss"
-import { TitleBlock, CategoryCard } from "@/."
+import { TitleBlock, CategoryCard } from "@/entities"
 import { categoryImgUrl } from "@/assets";
 
 export const catgoryDate = [
