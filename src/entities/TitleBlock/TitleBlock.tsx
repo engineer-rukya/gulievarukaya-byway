@@ -1,4 +1,4 @@
-import { Button } from "@/.";
+import { Button } from "@/shared"
 import styles from "./TitleBlock.module.scss";
 
 type TitleBlockParams = {

@@ -1,5 +1,6 @@
+import clsx from "clsx";
 import styles from "./InstructorSection.module.scss";
-import { Button } from "@/.";
+import { Button } from "@/shared";
 import { menImg, womenImg } from "@/assets";
 
 type InfoSectionData = {
@@ -39,8 +40,10 @@ export function InfoSection() {
       {blocks.map((block) => (
         <section
           key={block.id}
-          className={`${styles.infoSection} ${block.imagePosition === "right" ? styles.reverse : ""
-            }`}
+          className={clsx(
+            styles.infoSection,
+            block.imagePosition === "right" && styles.reverse
+          )}
           data-block-id={block.id}
         >
           <img className={styles.img} src={block.img} alt={block.title} />

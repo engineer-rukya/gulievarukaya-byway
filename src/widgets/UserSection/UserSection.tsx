@@ -1,5 +1,5 @@
 import styles from "./UserSection.module.scss";
-import { TitleBlock, UserCard } from "@/."
+import { TitleBlock, UserCard } from "@/entities"
 import { avatarUser } from "@/assets";
 
 export const instructors = [

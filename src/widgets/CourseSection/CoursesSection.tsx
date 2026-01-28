@@ -1,5 +1,5 @@
 import styles from "./CourseSection.module.scss";
-import { TitleBlock, CoursCard } from "@/."
+import { TitleBlock, CoursCard } from "@/entities";
 import { coverImg } from "@/assets";
 
 export const course = [
