@@ -1,0 +1,19 @@
+.titleBlock {
+  display: flex;
+  padding: 0 80px;
+  justify-content: space-between;
+  gap: 44px;
+}
+
+.left,
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-weight: 500;
+  font-size: 40px;
+  color: rgba(28, 32, 36, 0.92);
+  flex-shrink: 0;
+}

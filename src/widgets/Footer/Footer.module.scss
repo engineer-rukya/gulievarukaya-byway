@@ -1,0 +1,24 @@
+.footer {
+  display: flex;
+  background-color: #18191B;
+  text-align: left;
+  gap: 122px;
+  padding: 80px;
+  color: rgba(237, 238, 240, 0.82);
+}
+
+.title {
+  font-family: Fira Sans Condensed;
+  font-weight: 500;
+  font-size: 24px;
+  color: rgba(237, 238, 240, 0.96);
+  margin-bottom: 8px;
+}
+
+.text,
+.links {
+  color: rgba(237, 238, 240, 0.82);
+  font-family: Fira Sans Condensed;
+  font-size: 14px;
+  margin-top: 16px;
+}

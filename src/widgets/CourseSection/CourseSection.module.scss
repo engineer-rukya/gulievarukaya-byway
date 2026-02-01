@@ -1,0 +1,12 @@
+.courseSection {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.courseBlock {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}

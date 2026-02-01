@@ -1,0 +1,26 @@
+.button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  border-radius: 24px;
+  background-color: #18191B;
+  padding: 12px 24px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.title {
+  font-family: Fira Sans Condensed;
+  font-size: 20px;
+  color: rgba(237, 238, 240, 0.96);
+  word-break: break-word;
+  white-space: normal;
+  flex: 1;
+}
