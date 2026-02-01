@@ -1,5 +1,6 @@
 import "./App.scss";
-import HomePage from "./pages/ArticleEditPage";
+import HomePage from "./pages/HomePage";
+
 function App() {
   return <HomePage />;
 }

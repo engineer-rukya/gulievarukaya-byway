@@ -1,4 +1,4 @@
-import styles from "./ArticleEditPage.module.scss";
+import styles from "./HomePage.module.scss";
 import {
   Header,
   Footer,
