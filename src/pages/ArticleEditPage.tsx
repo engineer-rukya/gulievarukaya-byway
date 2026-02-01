@@ -10,19 +10,21 @@ import {
   InfoSection,
 } from "@/widgets"
 
-function ArticleEditPage() {
+function HomePage() {
   return (
-    <main className={styles.main}>
+    <div className={styles.content}>
       <Header />
-      <Banner />
-      <Stats />
-      <CtegotySection />
-      <CourseSection />
-      <UserSection />
-      <InfoSection />
+      <main className={styles.main}>
+        <Banner />
+        <Stats />
+        <CtegotySection />
+        <CourseSection />
+        <UserSection />
+        <InfoSection />
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }
 
-export default ArticleEditPage;
+export default HomePage;
