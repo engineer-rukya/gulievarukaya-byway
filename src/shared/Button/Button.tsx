@@ -3,14 +3,14 @@ import { chevronRightIcon } from "@/assets"
 
 type ButtonProps = {
   onClick?: React.ButtonHTMLAttributes<HTMLButtonElement>["onClick"];
-  title?: string;
+  label?: string;
   type?: React.ButtonHTMLAttributes<HTMLButtonElement>["type"];
   isDisabled?: boolean;
 };
 
 export function Button({
   onClick,
-  title = "",
+  label = "",
   type = "button",
   isDisabled = false,
 }: ButtonProps) {
@@ -21,7 +21,7 @@ export function Button({
       type={type}
       disabled={isDisabled}
     >
-      <p className={styles.title}>{title}</p>
+      <p className={styles.label}>{label}</p>
       <img className={styles.icon} src={chevronRightIcon} alt="" /></button>
   );
 }

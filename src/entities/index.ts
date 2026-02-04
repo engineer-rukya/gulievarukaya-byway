@@ -1,5 +1,6 @@
-export {CategoryCard} from "./CategoryCard/CategoryCard"
+export { CategoryCard } from "./CategoryCard/CategoryCard"
 export { UserCard } from "./UserCard/UserCard";
-export { CoursCard } from "./CoursCard/CoursCard";
-export { TitleBlock } from "./TitleBlock/TitleBlock";
+export { CourseCard } from "./CoursCard/CourseCard";
 export { Search } from "./Search/Search";
+export { StatsCard } from "./StatsCard/StatsCard"
+export { InstructorCard } from "./InstructorCard/InstructorCard"

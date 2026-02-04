@@ -1,4 +1,4 @@
-import styles from "./CoursCard.module.scss";
+import styles from "./CourseCard.module.scss";
 
 type CoursCardParams = {
     title: string;
@@ -7,7 +7,7 @@ type CoursCardParams = {
     courseImgUrl: string;
 };
 
-export function CoursCard({ title, discription, price, courseImgUrl }: CoursCardParams) {
+export function CourseCard({ title, discription, price, courseImgUrl }: CoursCardParams) {
     return (
         <article className={styles.courseCard}>
             <img

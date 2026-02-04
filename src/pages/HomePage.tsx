@@ -1,29 +1,29 @@
 import styles from "./HomePage.module.scss";
 import {
   Header,
+  SectionHero,
+  SectionStats,
+  SectionTopCtegoty,
+  SectionTopCourse,
+  SectionTopInstructor,
+  SectionBecomeInstructor,
   Footer,
-  CtegotySection,
-  UserSection,
-  CourseSection,
-  Stats,
-  Banner,
-  InfoSection,
 } from "@/widgets"
 
 function HomePage() {
   return (
-    <div className={styles.content}>
+    <>
       <Header />
       <main className={styles.main}>
-        <Banner />
-        <Stats />
-        <CtegotySection />
-        <CourseSection />
-        <UserSection />
-        <InfoSection />
+        <SectionHero />
+        <SectionStats />
+        <SectionTopCtegoty />
+        <SectionTopCourse />
+        <SectionTopInstructor />
+        <SectionBecomeInstructor />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
 

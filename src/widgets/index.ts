@@ -1,8 +1,8 @@
 export { Header } from "./Header/Header";
 export { Footer } from "./Footer/Footer";
-export { CtegotySection } from "./CategorySection/CategorySection";
-export { UserSection } from "./UserSection/UserSection";
-export { CourseSection } from "./CourseSection/CoursesSection";
-export { Stats } from "./Stats/Stats";
-export { Banner } from "./Banner/Banner";
-export { InfoSection } from "./InstructorSection/InstructorSection";
+export { SectionTopCtegoty } from "./SectionTopCtegoty/SectionTopCtegoty";
+export { SectionTopInstructor } from "./SectionTopInstructor/SectionTopInstructor";
+export { SectionTopCourse } from "./SectionTopCourse/SectionTopCourse";
+export { SectionStats } from "./SectionStats/SectionStats";
+export { SectionHero } from "./SectionHero/SectionHero";
+export { SectionBecomeInstructor } from "./SectionBecomeInstructor/SectionBecomeInstructor";

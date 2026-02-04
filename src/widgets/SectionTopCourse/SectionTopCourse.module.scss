@@ -1,0 +1,27 @@
+.courseSection {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.courseCards {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.titleBlock {
+  display: flex;
+  padding: 0 80px;
+  justify-content: space-between;
+  gap: 44px;
+}
+
+.title {
+  display: flex;
+  font-weight: 500;
+  font-size: 40px;
+  color: rgba(28, 32, 36, 0.92);
+  flex-shrink: 0;
+}

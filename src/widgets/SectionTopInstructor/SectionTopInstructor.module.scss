@@ -1,3 +1,16 @@
+.instructors {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+}
+
+.instructorCadrs {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
 .titleBlock {
   display: flex;
   padding: 0 80px;
@@ -5,13 +18,8 @@
   gap: 44px;
 }
 
-.left,
-.right {
+.label {
   display: flex;
-  align-items: center;
-}
-
-.title {
   font-weight: 500;
   font-size: 40px;
   color: rgba(28, 32, 36, 0.92);
