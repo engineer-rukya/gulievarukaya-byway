@@ -1,6 +1,7 @@
 import styles from "./CategoryCard.module.scss";
 
-type CategoryParams = {
+
+export type CategoryParams = {
   title: string;
   count: string;
   categoryImgUrl: string;
