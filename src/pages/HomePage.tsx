@@ -4,7 +4,7 @@ import {
   SectionHero,
   SectionStats,
   SectionTopCtegoty,
-  SectionTopCourse,
+  SectionTopCourses,
   SectionTopInstructor,
   SectionBecomeInstructor,
   Footer,
@@ -18,7 +18,7 @@ function HomePage() {
         <SectionHero />
         <SectionStats />
         <SectionTopCtegoty />
-        <SectionTopCourse />
+        <SectionTopCourses />
         <SectionTopInstructor />
         <SectionBecomeInstructor />
       </main>

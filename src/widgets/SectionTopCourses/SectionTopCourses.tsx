@@ -3,7 +3,7 @@ import { CourseCard } from "@/entities";
 import { mockCourses } from "@/shared/mocks/courses"
 import { Button } from "@/shared";
 
-export function SectionTopCourse() {
+export function SectionTopCourses() {
   return (
     <section className={styles.courseSection}>
       <div className={styles.titleBlock}>
