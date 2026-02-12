@@ -20,8 +20,8 @@
 
 .title {
   display: flex;
-  font-weight: 500;
+  font-weight: var(--font__weight__medium);
   font-size: 40px;
-  color: rgba(28, 32, 36, 0.92);
+  color: var(--light__neutral__primary);
   flex-shrink: 0;
 }

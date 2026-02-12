@@ -13,7 +13,7 @@ export const mockInstructor = [
   },
   {
     id: 2,
-    title: "Transform your life through education",
+    title: "Transform your life through education ",
     textblock:
       "Learners around the world are launching new careers, advancing in their fields, and enriching their lives.",
     img: menImg,

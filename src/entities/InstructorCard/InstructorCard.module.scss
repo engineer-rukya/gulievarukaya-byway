@@ -1,5 +1,5 @@
 .infoSection {
-  background-color: #FFF;
+  background-color: var(--light__surface);
   display: flex;
   justify-content: space-between;
   padding: 0 80px;
@@ -26,8 +26,8 @@
 
 .title {
   font-weight: 500;
-  font-size: 32px;
-  color: rgba(28, 32, 36, 0.92)
+  font-size: var(--font__size__paragraph__large);
+  color: var(--light__neutral__primary);
 }
 
 .container {

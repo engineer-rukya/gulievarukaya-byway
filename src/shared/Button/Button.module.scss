@@ -4,7 +4,7 @@
   align-items: center;
   gap: 8px;
   border-radius: 24px;
-  background-color: #18191B;
+  background-color: var(--dark__surface);
   padding: 12px 24px;
   word-wrap: break-word;
   overflow-wrap: break-word;
@@ -17,9 +17,9 @@
 }
 
 .label {
-  font-family: Fira Sans Condensed;
-  font-size: 20px;
-  color: rgba(237, 238, 240, 0.96);
+  font-family: var(--font__heading);
+  font-size: var(--font__size__utility__medium);
+  color: var(--dark__neutral__primary);
   word-break: break-word;
   white-space: normal;
   flex: 1;

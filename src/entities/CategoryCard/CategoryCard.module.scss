@@ -1,9 +1,9 @@
 .categoryBlock {
   display: flex;
-  font-size: 20px;
+  font-size: var(--font__size__utility__medium);
   border: none;
   align-items: center;
-  background-color: #FFF;
+  background-color: var(--light__surface);
   border-radius: 21px;
   gap: 24px;
   padding: 24px;
@@ -18,11 +18,10 @@
 }
 
 .title {
-  color: rgba(28, 32, 36, 0.92);
-  font-size: 24px;
+  color: var(--light__neutral__primary);
+  font-size: var(--font__size__utility__large);
 }
-
 .count {
-  font-size: 20px;
-  color: rgba(28, 32, 36, 0.54);
+  font-size: var(--font__size__utility__medium);
+  color: var(--light__neutral__tertiary);
 }

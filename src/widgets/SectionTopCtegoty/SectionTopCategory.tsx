@@ -1,10 +1,10 @@
-import styles from "./SectionTopCtegoty.module.scss"
+import styles from "./SectionTopCategory.module.scss"
 import { CategoryCard } from "@/entities"
 import { mockCatgory } from "@/shared/mocks/categories"
 import { Button } from "@/shared";
 
 
-export function SectionTopCtegoty() {
+export function SectionTopCategory() {
   return (
     <section className={styles.categorySection}>
       <div className={styles.titleBlock}>

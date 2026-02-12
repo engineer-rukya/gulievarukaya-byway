@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { Header } from "./Header";
 
 const meta: Meta<typeof Header> = {
-    title: "Layout/Header",
+    title: "Widgets/Header",
     component: Header,
     tags: ["autodocs"],
 
@@ -10,7 +10,7 @@ const meta: Meta<typeof Header> = {
         layout: "fullscreen",
         docs: {
             description: {
-                component: "хедер ",
+                component: "Header",
             },
         },
     },

@@ -1,5 +1,5 @@
 .banner {
-  background-color: #FFF;
+  background-color: var(--light__surface);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -7,9 +7,9 @@
 }
 
 .title {
-  color: rgba(28, 32, 36, 0.92);
-  font-family: Fira Sans Condensed;
-  font-weight: 500;
+  color: var(--light__neutral__primary);
+  font-family: var(--font__heading);
+  font-weight: var(--font__weight__medium);
   font-size: 40px;
 }
 
@@ -23,7 +23,7 @@
 
 .left {
   display: flex;
-  font-size: 20px;
+  font-size: var(--font__size__utility__medium);
   flex-direction: column;
   gap: 24px;
   align-items: flex-start;

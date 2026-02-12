@@ -7,7 +7,7 @@
   align-items: center;
   gap: 20px;
   padding: 25px 45px;
-  background-color: #FFF;
+  background-color: var(--light__surface);
 }
 
 .userImg {
@@ -18,19 +18,19 @@
 }
 
 .profession {
-  color: rgba(28, 32, 36, 0.72);
-  font-size: 24px;
+  color: var(--light__neutral__secondary);
+  font-size: var(--font__size__utility__large);
   text-align: center;
 }
 
 .userName {
-  font-size: 24px;
-  color: rgba(0, 124, 101, 0.98);
+  font-size: var(--font__size__utility__large);
+  color: var(--light__kelp__primary);
   text-align: center;
 }
 
 .description {
-  font-size: 20px;
+  font-size: var(--font__size__utility__medium);
   gap: 8px;
   text-align: center;
   display: flex;

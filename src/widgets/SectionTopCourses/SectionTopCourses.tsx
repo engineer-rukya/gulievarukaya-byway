@@ -1,4 +1,4 @@
-import styles from "./SectionTopCourse.module.scss";
+import styles from "./SectionTopCourses.module.scss";
 import { CourseCard } from "@/entities";
 import { mockCourses } from "@/shared/mocks/courses"
 import { Button } from "@/shared";

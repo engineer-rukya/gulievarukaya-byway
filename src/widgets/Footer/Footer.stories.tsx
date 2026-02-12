@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react";
 import Footer from "./Footer";
 
 const meta: Meta<typeof Footer> = {
-    title: "Layout/Footer",
+    title: "Widgets/Footer",
     component: Footer,
     tags: ["autodocs"],
 
@@ -10,7 +10,7 @@ const meta: Meta<typeof Footer> = {
         layout: "centered",
         docs: {
             description: {
-                component: "футер",
+                component: "Footer",
             },
         },
     },

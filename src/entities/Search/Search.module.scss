@@ -1,5 +1,5 @@
 .search {
-  background: #212225;
+  background: var(--dark__overlay);
   border-radius: 24px;
   height: 48px;
   display: flex;
@@ -14,7 +14,7 @@
     background: transparent;
     border: none;
     outline: none;
-    color: rgba(237, 238, 240, 0.68);
+    color: var(--dark__neutral__tertiary);
     padding-right: 5px;
   }
 }
