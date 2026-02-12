@@ -1,6 +1,7 @@
 export { default as coverImg } from  "./img/cover.png";
 export { default as studentsImg } from  "./img/students.png";
 export { default as avatarUser } from  "./img/avatar.png";
+export { default as avatarAuthUser } from  "./img/avatarAuthUser.png";
 export { default as womenImg } from "./img/women.png";
 export { default as menImg } from "./img/men.png";
 export { default as bywayIcon } from  "./icon/byway.svg";

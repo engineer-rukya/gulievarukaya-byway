@@ -14,6 +14,12 @@ const meta: Meta<typeof Header> = {
             },
         },
     },
+
+    argTypes: {
+        isAuth: { control: "boolean", description: "Indicates if the user is authenticated" },
+        avatarUrl: { control: "text", description: "URL of the user's avatar" },
+    },
+
 };
 
 export default meta;
