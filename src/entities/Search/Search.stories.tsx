@@ -24,6 +24,10 @@ const meta: Meta<typeof Search> = {
             control: "text",
             description: "Value input",
         },
+        icon: {
+            control: "text",
+            description: "Optional icon for the search input",
+        },
         onChange: {
             action: "changed",
             description: "Event when the search input value changes",
@@ -38,5 +42,13 @@ export const Default: Story = {
     args: {
         placeholder: "Search...",
         value: "",
+    },
+};
+
+export const WithIcon: Story = {
+    args: {
+        placeholder: "Search with icon...",
+        value: "",
+        icon: "searchIcon",
     },
 };
