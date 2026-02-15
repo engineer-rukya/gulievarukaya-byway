@@ -1,8 +1,6 @@
-import styles from "./CourseSection.module.scss";
-import { TitleBlock, CoursCard } from "@/entities";
 import { coverImg } from "@/assets";
 
-export const course = [
+export const mockCourses = [
   {
     id: 1,
     title: "TypeScript Pro",
@@ -32,22 +30,3 @@ export const course = [
     courseImgUrl: coverImg,
   },
 ];
-
-export function CourseSection() {
-  return (
-    <section className={styles.courseSection}>
-      <TitleBlock title="Top Courses" />
-      <div className={styles.courseBlock}>
-        {course.map((course) => (
-          <CoursCard
-            courseImgUrl={course.courseImgUrl}
-            title={course.title}
-            discription={course.discription}
-            price={course.price}
-            key={course.id}
-          />
-        ))}
-      </div>
-    </section>
-  )
-};
