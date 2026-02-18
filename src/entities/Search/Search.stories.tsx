@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { Search } from "./Search";
+import { searchIcon } from "@/assets";
 
 const meta: Meta<typeof Search> = {
     title: "Entities/Search",
@@ -20,13 +21,17 @@ const meta: Meta<typeof Search> = {
             control: "text",
             description: "Placeholder text for the search input",
         },
+        leftIcobn: {
+            control: "text",
+            description: "Optional left icon for the search input",
+        },
         value: {
             control: "text",
             description: "Value input",
         },
-        icon: {
+        rightIcon: {
             control: "text",
-            description: "Optional icon for the search input",
+            description: "Optional icon for the search input (defaults to searchIcon)",
         },
         onChange: {
             action: "changed",
@@ -45,10 +50,18 @@ export const Default: Story = {
     },
 };
 
-export const WithIcon: Story = {
+export const WithLeftIcon: Story = {
     args: {
         placeholder: "Search with icon...",
         value: "",
-        icon: "searchIcon",
+        leftIcobn: searchIcon,
+    },
+};
+
+export const CustomRightIcon: Story = {
+    args: {
+        placeholder: "Search with icon...",
+        value: "",
+        rightIcon: searchIcon,
     },
 };

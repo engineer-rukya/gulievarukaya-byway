@@ -1,7 +1,7 @@
 import styles from "./Header.module.scss";
 import React, { useState } from "react";
 import { Search } from "@/entities";
-import { cartIcon, headerGroupIcon, avatarAuthUser } from "@/assets";
+import { cartIcon, headerGroupIcon, avatarAuthUser, searchIcon } from "@/assets";
 
 type NavParams = {
   id: number;
@@ -17,8 +17,8 @@ type HeaderIcon = {
 };
 
 type HeaderProps = {
-  isAuth?: boolean;
   avatarUrl?: string;
+  isAuth?: boolean;
 };
 
 const navActions: NavParams[] = [
@@ -39,7 +39,7 @@ export function Header({isAuth = false, avatarUrl}: HeaderProps) {
         <div className={styles.logo}>
           <img src={headerGroupIcon} alt="Logo" />
         </div>
-        <Search value={searchText} onChange={handleSearchChange} icon={isAuth ? cartIcon:undefined} />
+        <Search value={searchText} onChange={handleSearchChange} leftIcobn={isAuth ? searchIcon:undefined} />
       </div>
       <div className={styles.right}>
         {headerIcons.map((icon) => (
@@ -47,7 +47,6 @@ export function Header({isAuth = false, avatarUrl}: HeaderProps) {
             key={icon.id}
             src={icon.src}
             alt={icon.alt}
-            data-icon-id={icon.id}
           />
         ))}
         {isAuth ? (
@@ -58,7 +57,7 @@ export function Header({isAuth = false, avatarUrl}: HeaderProps) {
           />
         ) : (
           navActions.map((action) => (
-            <div
+            <nav
               key={action.id}
               className={styles[action.className]}
               data-action-id={action.id}
@@ -66,7 +65,7 @@ export function Header({isAuth = false, avatarUrl}: HeaderProps) {
               <a className={styles.links} href={action.href}>
                 {action.label}
               </a>
-            </div>
+            </nav>
           ))
         )}
       </div>

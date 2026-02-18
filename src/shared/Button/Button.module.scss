@@ -6,7 +6,6 @@
   border-radius: 24px;
   background-color: var(--dark__surface);
   padding: 12px 24px;
-  word-wrap: break-word;
   overflow-wrap: break-word;
 }
 
@@ -21,6 +20,4 @@
   font-size: var(--font__size__utility__medium);
   color: var(--dark__neutral__primary);
   word-break: break-word;
-  white-space: normal;
-  flex: 1;
 }

@@ -21,7 +21,7 @@ export function Button({
       type={type}
       disabled={isDisabled}
     >
-      <p className={styles.label}>{label}</p>
+      <p className={styles.label}>{label}ыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыыы</p>
       <img className={styles.icon} src={chevronRightIcon} alt="" /></button>
   );
 }
