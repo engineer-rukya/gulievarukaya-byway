@@ -2,8 +2,8 @@
   display: flex;
   background-color: var(--dark__surface);
   text-align: left;
-  gap: 122px;
-  padding: 80px;
+  gap: var(--gap-xxl);
+  padding: var(--padding-xl);
   color: var(--dark__neutral__secondary);
   justify-content: center;
 }
@@ -13,7 +13,7 @@
   font-weight: var(--font__weight__medium);
   font-size: var(--font__size__utility__large);
   color: var(--dark__neutral__primary);
-  margin-bottom: 8px;
+  margin-bottom: var(--margin-xs);
 }
 
 .text,
@@ -21,7 +21,7 @@
   color: var(--dark__neutral__secondary);
   font-family: Fira Sans Condensed;
   font-size: var(--font__size__utility__small);
-  margin-top: 16px;
+  margin-top: var(--margin-s-2);
   list-style: none;
   text-decoration: none;
 }

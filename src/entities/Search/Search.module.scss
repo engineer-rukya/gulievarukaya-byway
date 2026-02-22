@@ -4,7 +4,7 @@
   height: 48px;
   display: flex;
   align-items: center;
-  padding: 0 27px;
+  padding: 0 var(--padding-m-2);
   justify-content: space-between;
   flex: 1;
   min-width: 820px;
@@ -15,9 +15,9 @@
     border: none;
     outline: none;
     color: var(--dark__neutral__tertiary);
-    padding-right: 5px;
+    padding-right: var(--padding-xs-0);
   }
 }
 .icon {
-    margin-right: 8px;
+    margin-right: var(--margin-xs);
 }

@@ -1,21 +1,21 @@
 .categorySection {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: var(--gap-l);
 }
 
 .categoryCadrs {
   display: flex;
   justify-content: center;
-  gap: 40px;
+  gap: var(--gap-l);
   flex-wrap: wrap;
 }
 
 .titleBlock {
   display: flex;
-  padding: 0 80px;
+  padding: 0 var(--padding-xl);
   justify-content: space-between;
-  gap: 44px;
+  gap: var(--gap-l-2);
 }
 
 .label {

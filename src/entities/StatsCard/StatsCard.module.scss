@@ -2,11 +2,11 @@
   display: flex;
   flex-direction: column;
   text-align: left;
-  min-width: 328px;
+  min-width: 320px;
   border-radius: 24px;
-  gap: 9px;
+  gap: var(--gap-xs);
   background-color: var(--light__surface);
-  padding: 25px 36px;
+  padding: var(--padding-m) var(--padding-l);
 }
 
 .value {

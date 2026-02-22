@@ -5,7 +5,7 @@ type SerchParams = {
   placeholder?: string;
   value: string;
   onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
-  leftIcobn?: string;
+  leftIcon?: string;
   rightIcon?: string;
 };
 
@@ -13,16 +13,16 @@ export function Search({
   placeholder = "Search...",
   value,
   onChange,
-  leftIcobn,
+  leftIcon,
   rightIcon = searchIcon,
 }: SerchParams) {
   return (
     <label 
     className={styles.search}>
-      {leftIcobn &&(
+      {leftIcon &&(
       <img 
       className={styles.icon}
-       src={leftIcobn} 
+       src={leftIcon} 
        alt="Left icon" />
       )}
       <input 

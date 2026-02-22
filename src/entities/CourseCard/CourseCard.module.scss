@@ -15,7 +15,7 @@
 
 .title {
   color: var(--light__neutral__secondary);
-  padding: 4px 0;
+  padding: var(--padding-xs-0) 0;
 }
 
 .discription {
@@ -25,7 +25,7 @@
 .discription,
 .price {
   color: var(--light__vista__primary);
-  padding: 4px 0;
+  padding: var(--padding-xs-0) 0;
   flex: 1;
   flex-wrap: wrap;
 }
@@ -41,6 +41,6 @@
   flex-direction: column;
   word-break: break-word;
   white-space: normal;
-  padding: 4px 0;
-  padding: 24px;
+  padding: var(--padding-xs-0) 0;
+  padding: var(--padding-m);
 }

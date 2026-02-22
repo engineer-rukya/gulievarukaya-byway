@@ -21,7 +21,7 @@ const meta: Meta<typeof Search> = {
             control: "text",
             description: "Placeholder text for the search input",
         },
-        leftIcobn: {
+        leftIcon: {
             control: "text",
             description: "Optional left icon for the search input",
         },
@@ -54,7 +54,7 @@ export const WithLeftIcon: Story = {
     args: {
         placeholder: "Search with icon...",
         value: "",
-        leftIcobn: searchIcon,
+        leftIcon: searchIcon,
     },
 };
 

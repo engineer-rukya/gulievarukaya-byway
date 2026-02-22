@@ -2,8 +2,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 14px 0;
-  gap: 40px;
+  padding: var(--padding-s-2) 0;
+  gap: var(--gap-l);
   background-color: var(--dark__surface);
   width: 100%;
 }
@@ -22,7 +22,7 @@
   border-radius: 24px;
   max-width: 200px;
   min-width: 64px;
-  padding: 10px 18px;
+  padding: var(--padding-xs-2) var(--padding-s-3);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -41,9 +41,9 @@
 }
 
 .left {
-  gap: 40px;
+  gap: var(--gap-l);
 }
 
 .right {
-  gap: 24px;
+  gap: (--gap-m);
 }

@@ -39,7 +39,7 @@ export function Header({isAuth = false, avatarUrl}: HeaderProps) {
         <div className={styles.logo}>
           <img src={headerGroupIcon} alt="Logo" />
         </div>
-        <Search value={searchText} onChange={handleSearchChange} leftIcobn={isAuth ? searchIcon:undefined} />
+        <Search value={searchText} onChange={handleSearchChange} leftIcon={isAuth ? searchIcon:undefined} />
       </div>
       <div className={styles.right}>
         {headerIcons.map((icon) => (

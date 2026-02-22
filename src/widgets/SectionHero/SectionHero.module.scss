@@ -3,20 +3,20 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 60px 0;
+  padding: var(--padding-l-2) 0;
 }
 
 .title {
   color: var(--light__neutral__primary);
   font-family: var(--font__heading);
   font-weight: var(--font__weight__medium);
-  font-size: 40px;
+  font-size: var(--font__size__paragraph);
 }
 
 .textblock {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: var(--gap-s-2);
   text-align: left;
   max-width: 620px;
 }
@@ -25,7 +25,7 @@
   display: flex;
   font-size: var(--font__size__utility__medium);
   flex-direction: column;
-  gap: 24px;
+  gap: var(--gap-m);
   align-items: flex-start;
 }
 
