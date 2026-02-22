@@ -1,31 +1,31 @@
 .banner {
-  background-color: #FFF;
+  background-color: var(--light__surface);
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 60px 0;
+  padding: var(--padding-l-2) 0;
 }
 
 .title {
-  color: rgba(28, 32, 36, 0.92);
-  font-family: Fira Sans Condensed;
-  font-weight: 500;
-  font-size: 40px;
+  color: var(--light__neutral__primary);
+  font-family: var(--font__heading);
+  font-weight: var(--font__weight__medium);
+  font-size: var(--font__size__paragraph);
 }
 
 .textblock {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: var(--gap-s-2);
   text-align: left;
   max-width: 620px;
 }
 
 .left {
   display: flex;
-  font-size: 20px;
+  font-size: var(--font__size__utility__medium);
   flex-direction: column;
-  gap: 24px;
+  gap: var(--gap-m);
   align-items: flex-start;
 }
 

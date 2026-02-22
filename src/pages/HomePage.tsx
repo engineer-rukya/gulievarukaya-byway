@@ -3,7 +3,7 @@ import {
   Header,
   SectionHero,
   SectionStats,
-  SectionTopCtegoty,
+  SectionTopCategory,
   SectionTopCourses,
   SectionTopInstructor,
   SectionBecomeInstructor,
@@ -17,7 +17,7 @@ function HomePage() {
       <main className={styles.main}>
         <SectionHero />
         <SectionStats />
-        <SectionTopCtegoty />
+        <SectionTopCategory />
         <SectionTopCourses />
         <SectionTopInstructor />
         <SectionBecomeInstructor />

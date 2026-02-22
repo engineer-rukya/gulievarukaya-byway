@@ -1,7 +1,7 @@
 import styles from "./Header.module.scss";
 import React, { useState } from "react";
 import { Search } from "@/entities";
-import { cartIcon, headerGroupIcon } from "@/assets";
+import { cartIcon, headerGroupIcon, avatarAuthUser, searchIcon } from "@/assets";
 
 type NavParams = {
   id: number;
@@ -16,6 +16,11 @@ type HeaderIcon = {
   alt: string;
 };
 
+type HeaderProps = {
+  avatarUrl?: string;
+  isAuth?: boolean;
+};
+
 const navActions: NavParams[] = [
   { id: 1, label: "Log in", className: "loginButton", href: "#" },
   { id: 2, label: "Sign in", className: "signButton", href: "#" },
@@ -23,7 +28,7 @@ const navActions: NavParams[] = [
 
 const headerIcons: HeaderIcon[] = [{ id: 1, src: cartIcon, alt: "icons" }];
 
-export function Header() {
+export function Header({isAuth = false, avatarUrl}: HeaderProps) {
   const [searchText, setSearchText] = useState("");
   const handleSearchChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setSearchText(e.target.value);
@@ -34,7 +39,7 @@ export function Header() {
         <div className={styles.logo}>
           <img src={headerGroupIcon} alt="Logo" />
         </div>
-        <Search value={searchText} onChange={handleSearchChange} />
+        <Search value={searchText} onChange={handleSearchChange} leftIcon={isAuth ? searchIcon:undefined} />
       </div>
       <div className={styles.right}>
         {headerIcons.map((icon) => (
@@ -42,20 +47,27 @@ export function Header() {
             key={icon.id}
             src={icon.src}
             alt={icon.alt}
-            data-icon-id={icon.id}
           />
         ))}
-        {navActions.map((action) => (
-          <div
-            key={action.id}
-            className={styles[action.className]}
-            data-action-id={action.id}
-          >
-            <a className={styles.links} href={action.href}>
-              {action.label}
-            </a>
-          </div>
-        ))}
+        {isAuth ? (
+          <img
+            src={avatarUrl || avatarAuthUser}
+            alt="User Avatar"
+            className={styles.avatar}
+          />
+        ) : (
+          navActions.map((action) => (
+            <nav
+              key={action.id}
+              className={styles[action.className]}
+              data-action-id={action.id}
+            >
+              <a className={styles.links} href={action.href}>
+                {action.label}
+              </a>
+            </nav>
+          ))
+        )}
       </div>
     </header>
   );

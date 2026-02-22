@@ -1,25 +1,27 @@
 .footer {
   display: flex;
-  background-color: #18191B;
+  background-color: var(--dark__surface);
   text-align: left;
-  gap: 122px;
-  padding: 80px;
-  color: rgba(237, 238, 240, 0.82);
+  gap: var(--gap-xxl);
+  padding: var(--padding-xl);
+  color: var(--dark__neutral__secondary);
   justify-content: center;
 }
 
 .title {
-  font-family: Fira Sans Condensed;
-  font-weight: 500;
-  font-size: 24px;
-  color: rgba(237, 238, 240, 0.96);
-  margin-bottom: 8px;
+  font-family: var(--font__heading);
+  font-weight: var(--font__weight__medium);
+  font-size: var(--font__size__utility__large);
+  color: var(--dark__neutral__primary);
+  margin-bottom: var(--margin-xs);
 }
 
 .text,
 .links {
-  color: rgba(237, 238, 240, 0.82);
+  color: var(--dark__neutral__secondary);
   font-family: Fira Sans Condensed;
-  font-size: 14px;
-  margin-top: 16px;
+  font-size: var(--font__size__utility__small);
+  margin-top: var(--margin-s-2);
+  list-style: none;
+  text-decoration: none;
 }

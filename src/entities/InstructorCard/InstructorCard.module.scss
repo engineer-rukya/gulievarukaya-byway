@@ -1,8 +1,8 @@
 .infoSection {
-  background-color: #FFF;
+  background-color: var(--light__surface);
   display: flex;
   justify-content: space-between;
-  padding: 0 80px;
+  padding: 0 var(--padding-xl);
   align-items: center;
   text-align: left;
 }
@@ -20,19 +20,19 @@
 .textBlock {
   display: flex;
   flex-direction: column;
-  gap: 26px;
+  gap: var(--gap-m-2);
   max-width: 640px;
 }
 
 .title {
   font-weight: 500;
-  font-size: 32px;
-  color: rgba(28, 32, 36, 0.92)
+  font-size: var(--font__size__paragraph__large);
+  color: var(--light__neutral__primary);
 }
 
 .container {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: var(--gap-m);
   align-items: flex-start;
 }

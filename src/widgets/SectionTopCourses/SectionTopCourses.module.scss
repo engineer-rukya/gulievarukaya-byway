@@ -1,27 +1,27 @@
 .courseSection {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: var(--gap-l);
 }
 
 .courseCards {
   display: flex;
-  gap: 40px;
+  gap: var(--gap-l);
   flex-wrap: wrap;
   justify-content: center;
 }
 
 .titleBlock {
   display: flex;
-  padding: 0 80px;
+  padding: 0 var(--padding-xl);
   justify-content: space-between;
-  gap: 44px;
+  gap: var(--gap-l-2);
 }
 
 .title {
   display: flex;
-  font-weight: 500;
-  font-size: 40px;
-  color: rgba(28, 32, 36, 0.92);
+  font-weight: var(--font__weight__medium);
+  font-size: var(--font__size__paragraph);
+  color: var(--light__neutral__primary);
   flex-shrink: 0;
 }

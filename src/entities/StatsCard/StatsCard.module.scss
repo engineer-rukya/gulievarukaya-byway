@@ -2,24 +2,21 @@
   display: flex;
   flex-direction: column;
   text-align: left;
-  min-width: 328px;
+  min-width: 320px;
   border-radius: 24px;
-  gap: 9px;
-  background-color: #FFF;
-  padding: 25px 36px;
+  gap: var(--gap-xs);
+  background-color: var(--light__surface);
+  padding: var(--padding-m) var(--padding-l);
 }
 
 .value {
-  color: rgba(28, 32, 36, 0.92);
-  font-family: Fira Code;
-  font-weight: 600;
-  font-style: SemiBold;
-  font-size: 32px;
-  line-height: 130%;
-  letter-spacing: 0%;
+  color: var(--light__neutral__primary);
+  font-family: var(--font__code);
+  font-weight: var(--font__weight__semibold);
+  font-size: var(--font__size__utility__large);
 }
 
 .description {
-  color: rgba(28, 32, 36, 0.92);
-  font-size: 14px;
+  color: var(--light__neutral__primary);
+  font-size: var(--font__size__utility__small);
 }
