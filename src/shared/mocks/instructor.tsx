@@ -1,6 +1,6 @@
 import { menImg, womenImg } from "@/assets";
 
-export const mockInstructor = [
+export const mockBecomeInstructor = [
   {
     id: 1,
     title: "Become an instructor",

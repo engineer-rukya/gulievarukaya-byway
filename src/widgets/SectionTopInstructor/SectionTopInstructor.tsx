@@ -1,17 +1,18 @@
 import styles from "./SectionTopInstructor.module.scss";
 import { UserCard } from "@/entities"
-import { mockInstructors } from "@/shared/mocks/users"
 import { Button } from "@/shared";
+import { useMockContext } from "@/context/hooks";
 
 export function SectionTopInstructor() {
+    const {user: mockUserInstructors} = useMockContext();
     return (
         <section className={styles.instructors}>
             <div className={styles.titleBlock}>
                 <h2 className={styles.label}>Top Instructors</h2>
-                <Button label="See all" />
+                <Button label="See all" onClick={() => console.log("See all instructors clicked")}/>
             </div>
             <div className={styles.instructorCadrs}>
-                {mockInstructors.map((user) => (
+                {mockUserInstructors.map((user) => (
                     <UserCard
                         userImgUrl={user.userImgUrl}
                         userName={user.name}

@@ -1,11 +1,11 @@
-import { StrictMode } from "react";
+import { MockContextProvider } from "./context/provider.tsx";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import "./App.scss";
 import App from "./App.tsx";
 
 createRoot(document.getElementById("root")!).render(
-  <StrictMode>
+  <MockContextProvider>
     <App />
-  </StrictMode>,
+  </MockContextProvider>,
 );
