@@ -1,42 +1,16 @@
+import React from "react";
 import styles from "./Search.module.scss";
-import { searchIcon } from "@/assets"
+import { searchIcon } from "@/assets";
 
-type SerchParams = {
-  placeholder?: string;
-  value: string;
-  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
+export interface SearchProps extends React.InputHTMLAttributes<HTMLInputElement> {
   leftIcon?: string;
   rightIcon?: string;
-};
-
-export function Search({
-  placeholder = "Search...",
-  value,
-  onChange,
-  leftIcon,
-  rightIcon = searchIcon,
-}: SerchParams) {
-  return (
-    <label 
-    className={styles.search}>
-      {leftIcon &&(
-      <img 
-      className={styles.icon}
-       src={leftIcon} 
-       alt="Left icon" />
-      )}
-      <input 
-       className={styles.searchInput} 
-       placeholder={placeholder} 
-       value={value} 
-       onChange={onChange}
-        />
-        {rightIcon && ( 
-      <img className={styles.icon}
-       src={rightIcon} 
-       alt="Search icon" />
-        )}
-    </label >
-  );
 }
 
+export const Search: React.FC<SearchProps> = ({ leftIcon, rightIcon = searchIcon, className, ...rest }) => (
+  <label className={`${styles.search} ${className ?? ""}`}>
+    {leftIcon && <img className={styles.icon} src={searchIcon} alt="Left icon" />}
+    <input className={styles.searchInput} {...rest} />
+    {rightIcon && <img className={styles.icon} src={searchIcon} alt="Search icon" />}
+  </label>
+);
