@@ -1,11 +1,10 @@
 import { useContext } from "react";
-import { invariant } from "storybook/internal/common";
-import { MockContext } from "./provider";
-import { mockUserInstructors } from "@/shared/mocks/users";
+import { AppContext } from "./provider";
 
-
-export function useMockContext() {
-    const context = useContext(MockContext);
-    invariant(context, "MockContext should be provider");
-    return context;
+export function useAppContext() {
+  const context = useContext(AppContext);
+  if (!context) {
+    throw new Error("useAppContext must be used within an AppContext.Provider");
+  }
+  return context;
 }

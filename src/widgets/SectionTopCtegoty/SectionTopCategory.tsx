@@ -1,11 +1,11 @@
 import styles from "./SectionTopCategory.module.scss"
 import { CategoryCard } from "@/entities"
 import { Button } from "@/shared";
-import { useMockContext } from "@/context/hooks";
+import { useAppContext } from "@/context/hooks";
 
 
 export function SectionTopCategory() {
-  const {categories} = useMockContext();
+  const {categories} = useAppContext();
   return (
     <section className={styles.categorySection}>
       <div className={styles.titleBlock}>
@@ -16,9 +16,7 @@ export function SectionTopCategory() {
         {categories.map((catgory) => (
           <CategoryCard
             key={catgory.id}
-            categoryImgUrl={catgory.categoryImgUrl}
-            title={catgory.title}
-            count={catgory.count}
+            id={catgory.id}
           />
         ))}
       </div>

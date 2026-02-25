@@ -1,11 +1,19 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { UserCard } from "./UserCard";
-import { avatarUser } from "@/assets";
+import { MockContextProvider } from "@/context/provider";
 
 const meta: Meta<typeof UserCard> = {
   title: "Entities/UserCard",
   component: UserCard,
   tags: ["autodocs"],
+
+  decorators: [
+    (Story) => (
+      <MockContextProvider>
+        <Story />
+      </MockContextProvider>
+    ),
+  ],
 
   parameters: {
     layout: "centered",
@@ -17,29 +25,20 @@ const meta: Meta<typeof UserCard> = {
   },
 
   argTypes: {
-
-    userName: {
-      control: "text",
-      description: "Name of user",
-    },
-    profession: {
-      control: "text",
-      description: "Profession of user",
-    },
-    userImgUrl: {
-      control: "text",
-      description: "URL image for user",
+    id: {
+      control: "number",
+      description: "ID of the user from context",
     },
   },
 };
+
 
 export default meta;
 type Story = StoryObj<typeof UserCard>;
 
 export const Default: Story = {
   args: {
-    userName: "Ronald Richards",
-    profession: "UI/UX Designer",
-    userImgUrl: avatarUser,
+    id: 1,
   },
 };
+
