@@ -1,0 +1,20 @@
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-l);
+    min-width: 0;
+}
+
+.content {
+    display: flex;
+    gap: var(--gap-l);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    min-width: 0;
+}
+
+.title {
+    font-size: var(--font__size__paragraph__large);
+    font-weight: 500;
+    color: var(--flow__text);
+}

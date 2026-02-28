@@ -1,6 +1,12 @@
-export { CategoryCard } from "./CategoryCard/CategoryCard"
+export { CategoryCard } from "./CategoryCard/CategoryCard";
 export { UserCard } from "./UserCard/UserCard";
 export { CourseCard } from "./CourseCard/CourseCard";
 export { Search } from "./Search/Search";
-export { StatsCard } from "./StatsCard/StatsCard"
-export { InstructorCard } from "./InstructorCard/InstructorCard"
+export { StatsCard } from "./StatsCard/StatsCard";
+export { InstructorCard } from "./InstructorCard/InstructorCard";
+export { ColumnsWithImageCard } from "./layoutComponentsEnities/ColumnsWithImageCard/ColumnsWithImageCard";
+export { TwoColumnCard } from "./layoutComponentsEnities/TwoColumnCard/TwoColumnCard";
+export { OneColumnCard } from "./layoutComponentsEnities/OneColumnCard/OneColumnCard";
+export { HorizontalScrollingCard } from "./layoutComponentsEnities/HorizontalScrollingCard/HorizontalScrollingCard";
+export { MoveCardsCard } from "./layoutComponentsEnities/MoveCardsCard/MoveCardsCard";
+export { ColumnWithButtonCard } from "./layoutComponentsEnities/ColumnWithButtonCard/ColumnWithButtonCard";

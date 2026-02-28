@@ -1,0 +1,19 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+    padding: var(--padding-m);
+    background: var(--light__overlay);
+    height: 300px;
+}
+
+.text {
+    font-size: var(--font__size__utility__medium);
+    color: var(--flow__text);
+}
+
+.title {
+    font-size: var(--font__size__paragraph__large);
+    font-weight: var(--font__weight__medium);
+    color: var(--flow__text);
+}

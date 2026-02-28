@@ -1,13 +1,13 @@
-export { default as coverImg } from  "./cover.png";
-export { default as studentsImg } from  "./students.png";
-export { default as avatarUser } from  "./avatar.png";
-export { default as avatarAuthUser } from  "./avatarAuthUser.png";
+export { default as coverImg } from "./cover.png";
+export { default as studentsImg } from "./students.png";
+export { default as avatarUser } from "./avatar.png";
+export { default as avatarAuthUser } from "./avatarAuthUser.png";
 export { default as womenImg } from "./women.png";
 export { default as menImg } from "./men.png";
-export { default as bywayIcon } from  "./icon/byway.svg";
-export { default as cartIcon } from  "./icon/cart.svg";
+export { default as bywayIcon } from "./icon/byway.svg";
+export { default as cartIcon } from "./icon/cart.svg";
 export { default as chevronRightIcon } from "./icon/chevron-right.svg";
 export { default as searchIcon } from "./icon/search.svg";
 export { default as categoryImgUrl } from "./icon/circle.svg";
-export { default as headerGroupIcon } from  "./icon/header-group.svg";
-
+export { default as headerGroupIcon } from "./icon/header-group.svg";
+export { default as girl } from "./girl.png";
