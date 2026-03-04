@@ -3,10 +3,13 @@
   flex-direction: column;
   text-align: left;
   min-width: 320px;
+  flex: 0 0 320px;
   border-radius: 24px;
   gap: var(--gap-xs);
   background-color: var(--light__surface);
   padding: var(--padding-m) var(--padding-l);
+  scroll-snap-align: start;
+
 }
 
 .value {

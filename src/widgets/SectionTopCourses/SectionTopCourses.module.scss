@@ -5,10 +5,11 @@
 }
 
 .courseCards {
-  display: flex;
+  display: grid;
   gap: var(--gap-l);
   flex-wrap: wrap;
-  justify-content: center;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 auto;
 }
 
 .titleBlock {
@@ -24,4 +25,16 @@
   font-size: var(--font__size__paragraph);
   color: var(--light__neutral__primary);
   flex-shrink: 0;
+}
+
+@media (max-width: 1200px) {
+  .courseCards {
+    grid-template-columns: repeat(3, 300px);
+  }
+}
+
+@media (max-width: 900px) {
+  .courseCards {
+    grid-template-columns: repeat(2, 300px);
+  }
 }
