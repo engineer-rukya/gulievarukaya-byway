@@ -15,15 +15,21 @@
 
 .titleBlock {
   display: flex;
-  padding: 0 var(--padding-xl);
+  align-items: center;
+  gap: var(--gap-l);
+  max-width: 1300px;
+  flex-wrap: wrap;
+  word-break: break-all;
   justify-content: space-between;
-  gap: var(--gap-l-2);
+  margin: auto;
+  width: 100%;
 }
+
 
 .label {
   display: flex;
   font-weight: var(--font__weight__medium);
-  font-size: var( --font__size__paragraph);
+  font-size: var(--font__size__paragraph);
   color: var(--light__neutral__primary);
   flex-shrink: 0;
 }

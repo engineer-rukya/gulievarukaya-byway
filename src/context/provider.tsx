@@ -1,8 +1,11 @@
 import { createContext, useMemo } from "react";
-import { mockCatgory } from "@/shared/mocks/categories";
-import { mockCourses } from "@/shared/mocks/courses";
-import { mockBecomeInstructor } from "@/shared/mocks/instructor";
-import { mockUserInstructors } from "@/shared/mocks/users";
+import {
+    mockUserInstructors,
+    mockBecomeInstructor,
+    mockCourses,
+    mockCatgory
+} from "@/shared"
+
 
 interface MockContextType {
     categories: typeof mockCatgory;

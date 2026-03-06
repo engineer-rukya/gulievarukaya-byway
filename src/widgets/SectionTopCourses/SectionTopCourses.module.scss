@@ -14,9 +14,14 @@
 
 .titleBlock {
   display: flex;
-  padding: 0 var(--padding-xl);
+  align-items: center;
+  gap: var(--gap-l);
+  max-width: 1300px;
+  flex-wrap: wrap;
+  word-break: break-all;
   justify-content: space-between;
-  gap: var(--gap-l-2);
+  margin: auto;
+  width: 100%;
 }
 
 .title {
