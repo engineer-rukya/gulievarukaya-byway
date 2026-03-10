@@ -3,12 +3,8 @@
   display: flex;
   gap: var(--gap-l);
   overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  overflow-x: auto;
   overflow-y: hidden;
   flex-wrap: nowrap;
   scroll-snap-type: x mandatory;
   width: 100%;
-  max-width: 1300px;
-
 }

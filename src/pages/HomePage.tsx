@@ -15,12 +15,14 @@ function HomePage() {
     <>
       <Header />
       <main className={styles.main}>
-        <SectionHero />
-        <SectionStats />
-        <SectionTopCategory />
-        <SectionTopCourses />
-        <SectionTopInstructor />
-        <SectionBecomeInstructor />
+          <SectionHero />
+        <div className={styles.containers}>
+          <SectionStats />
+          <SectionTopCategory />
+          <SectionTopCourses />
+          <SectionTopInstructor />
+        </div>
+          <SectionBecomeInstructor />
       </main>
       <Footer />
     </>
