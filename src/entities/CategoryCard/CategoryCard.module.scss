@@ -17,7 +17,7 @@
   flex-direction: column;
   gap: var(--gap-xs);
   text-align: left;
-  min-width: 146px;
+  min-width: var(--card-width-s);
 }
 
 .title {
