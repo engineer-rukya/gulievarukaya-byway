@@ -1,12 +1,13 @@
 import styles from "./CourseCard.module.scss";
-import { useAppContext } from "@/context/hooks";
+import { useAppSelector } from "@/app/hooks";
+
 
 interface CourseCardProps {
   id: number;
 }
 
 export function CourseCard({ id }: CourseCardProps) {
-    const { courses } = useAppContext();
+    const courses = useAppSelector((state) => state.courses);
     const course = courses.find(c => c.id === id);
     
     if (!course) return null;

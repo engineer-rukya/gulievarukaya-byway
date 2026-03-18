@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { UserCard } from "./UserCard";
-import { MockContextProvider } from "@/context/provider";
+import { Provider } from "react-redux";
+import { store } from "@/app/store";
 
 const meta: Meta<typeof UserCard> = {
   title: "Entities/UserCard",
@@ -9,9 +10,9 @@ const meta: Meta<typeof UserCard> = {
 
   decorators: [
     (Story) => (
-      <MockContextProvider>
+      <Provider store={store}>
         <Story />
-      </MockContextProvider>
+      </Provider>
     ),
   ],
 

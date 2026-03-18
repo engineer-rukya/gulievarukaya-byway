@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { AppContext } from "./provider";
+import { AppContext } from "./provider"
 
 export function useAppContext() {
   const context = useContext(AppContext);

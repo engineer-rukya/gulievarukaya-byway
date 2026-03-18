@@ -1,21 +1,20 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { CourseCard } from "./CourseCard";
-import { MockContextProvider } from "@/context/provider";
+import { Provider } from "react-redux";
+import { store } from "@/app/store";
 
 const meta: Meta<typeof CourseCard> = {
   title: "Entities/CourseCard",
   component: CourseCard,
   tags: ["autodocs"],
-
+  
   decorators: [
     (Story) => (
-      <MockContextProvider>
+      <Provider store={store}>
         <Story />
-      </MockContextProvider>
+      </Provider>
     ),
   ],
-
-
 
   parameters: {
     layout: "centered",
