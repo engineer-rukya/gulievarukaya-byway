@@ -1,20 +1,24 @@
+import { useAppContext } from "@/context/hooks";
 import styles from "./CategoryCard.module.scss";
 
 
-export type CategoryParams = {
-  title: string;
-  count: string;
-  categoryImgUrl: string;
+export type CategoryProps = {
+  id: number;
 };
 
+export function CategoryCard({ id }: CategoryProps) {
+  const { categories } = useAppContext();
 
-export function CategoryCard({ categoryImgUrl, title, count }: CategoryParams) {
+  const category = categories.find(c => c.id === id);
+
+  if (!category) return null;
+
   return (
     <article className={styles.categoryBlock}>
-      <img src={categoryImgUrl} alt="Карточка Категории" />
+      <img src={category.categoryImgUrl} alt="Карточка Категории" />
       <div className={styles.textBlock}>
-        <p className={styles.title}>{title}</p>
-        <p className={styles.count}>Courses{count}</p>
+        <p className={styles.title}>{category.title}</p>
+        <p className={styles.count}>Courses {category.count}</p>
       </div>
     </article>
 

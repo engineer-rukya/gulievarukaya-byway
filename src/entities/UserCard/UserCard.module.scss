@@ -5,8 +5,8 @@
   justify-content: center;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
-  padding: 25px 45px;
+  gap: var(--gap-m-1);
+  padding: var(--padding-m) var(--padding-l-1);
   background-color: var(--light__surface);
 }
 
@@ -14,7 +14,7 @@
   border: none;
   display: grid;
   flex-direction: column;
-  width: 200px;
+  width: var(--icon-width-m);
 }
 
 .profession {
@@ -31,7 +31,7 @@
 
 .description {
   font-size: var(--font__size__utility__medium);
-  gap: 8px;
+  gap: var(--gap-xs);
   text-align: center;
   display: flex;
   flex-direction: column;

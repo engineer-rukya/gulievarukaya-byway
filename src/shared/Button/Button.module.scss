@@ -10,14 +10,13 @@
 }
 
 .icon {
-  flex-shrink: 0;
-  width: 24px;
-  height: 24px;
+  width: var(--icon-width-xxs);
+  height: var(--icon-height-xxs);
 }
 
 .label {
   font-family: var(--font__heading);
   font-size: var(--font__size__utility__medium);
   color: var(--dark__neutral__primary);
-  word-break: break-word;
+  flex-shrink: 0;
 }

@@ -1,27 +1,14 @@
+import React from "react";
 import styles from "./Button.module.scss";
-import { chevronRightIcon } from "@/assets"
+import { chevronRightIcon } from "@/assets";
 
-type ButtonProps = {
-  onClick?: React.ButtonHTMLAttributes<HTMLButtonElement>["onClick"];
-  label?: string;
-  type?: React.ButtonHTMLAttributes<HTMLButtonElement>["type"];
-  isDisabled?: boolean;
-};
+export type ButtonProps = {
+  label: string;
+} & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
-export function Button({
-  onClick,
-  label = "",
-  type = "button",
-  isDisabled = false,
-}: ButtonProps) {
-  return (
-    <button
-      className={styles.button}
-      onClick={onClick}
-      type={type}
-      disabled={isDisabled}
-    >
-      <p className={styles.label}>{label}</p>
-      <img className={styles.icon} src={chevronRightIcon} alt="" /></button>
-  );
-}
+export const Button: React.FC<ButtonProps> = ({ label, className, ...rest }) => (
+  <button className={`${styles.button} ${className ?? ""}`} {...rest}>
+    <p className={styles.label}>{label}</p>
+    <img className={styles.icon} src={chevronRightIcon} alt="" />
+  </button>
+);

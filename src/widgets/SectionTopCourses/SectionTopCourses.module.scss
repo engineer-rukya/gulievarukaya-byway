@@ -5,17 +5,22 @@
 }
 
 .courseCards {
-  display: flex;
+  display: grid;
   gap: var(--gap-l);
   flex-wrap: wrap;
-  justify-content: center;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 auto;
 }
 
 .titleBlock {
   display: flex;
-  padding: 0 var(--padding-xl);
+  align-items: center;
+  gap: var(--gap-l);
+  flex-wrap: wrap;
+  word-break: break-all;
   justify-content: space-between;
-  gap: var(--gap-l-2);
+  margin: auto;
+  width: 100%;
 }
 
 .title {
@@ -24,4 +29,16 @@
   font-size: var(--font__size__paragraph);
   color: var(--light__neutral__primary);
   flex-shrink: 0;
+}
+
+@media (max-width: var(--card-width-xxxl)) {
+  .courseCards {
+    grid-template-columns: repeat(3, 300px);
+  }
+}
+
+@media (max-width: var(--card-width-xx-2)) {
+  .courseCards {
+    grid-template-columns: repeat(2, 300px);
+  }
 }

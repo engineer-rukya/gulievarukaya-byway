@@ -1,6 +1,6 @@
-export { CategoryCard } from "./CategoryCard/CategoryCard"
+export { CategoryCard } from "./CategoryCard/CategoryCard";
 export { UserCard } from "./UserCard/UserCard";
 export { CourseCard } from "./CourseCard/CourseCard";
 export { Search } from "./Search/Search";
-export { StatsCard } from "./StatsCard/StatsCard"
-export { InstructorCard } from "./InstructorCard/InstructorCard"
+export { StatsCard } from "./StatsCard/StatsCard";
+export { InstructorCard } from "./InstructorCard/InstructorCard";

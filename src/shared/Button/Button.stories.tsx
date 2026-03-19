@@ -5,43 +5,17 @@ const meta: Meta<typeof Button> = {
     title: "Shared/Button",
     component: Button,
     tags: ["autodocs"],
-
-    parameters: {
-        layout: "centered",
-        docs: {
-            description: {
-                component: "Button component",
-            },
-        },
-    },
-
     argTypes: {
-        label: {
-            control: "text",
-            description: "Text displayed on the button",
-        },
-        type: {
-            control: "select",
-            options: ["button", "submit", "reset"],
-            description: "Type of the button",
-        },
-        isDisabled: {
-            control: "boolean",
-            description: "Whether the button is disabled",
-        },
-        onClick: {
-            action: "clicked",
-            description: "Event when the button is clicked",
-        },
+        label: { control: "text" },
+        disabled: { control: "boolean" },
+        type: { control: "text" },
+        onClick: { action: "clicked" },
     },
 };
 
 export default meta;
 type Story = StoryObj<typeof Button>;
 
-export const Default: Story = {
-    args: {
-        label: "Button",
-    },
-};
-
+export const Default: Story = { args: { label: "Click me" } };
+export const Disabled: Story = { args: { label: "Can't click", disabled: true } };
+export const Submit: Story = { args: { label: "Submit", type: "submit" } };

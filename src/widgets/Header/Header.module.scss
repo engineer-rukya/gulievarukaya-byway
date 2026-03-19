@@ -20,8 +20,8 @@
  {
   font-size: var(--font__size__utility__small);
   border-radius: 24px;
-  max-width: 200px;
-  min-width: 64px;
+  max-width: var(--button-width-m);
+  min-width: var(--button-width-xs);
   padding: var(--padding-xs-2) var(--padding-s-3);
   display: flex;
   align-items: center;

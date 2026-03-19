@@ -29,4 +29,18 @@ export const mockCourses = [
     price: 3990,
     courseImgUrl: coverImg,
   },
+    {
+    id: 5,
+    title: "TypeScript Pro",
+    discription: "Beginner’s Guide to Design",
+    price: 3990,
+    courseImgUrl: coverImg,
+  },
+   {
+    id: 6,
+    title: "TypeScript Pro",
+    discription: "Beginner’s Guide to Design",
+    price: 3990,
+    courseImgUrl: coverImg,
+  },
 ];

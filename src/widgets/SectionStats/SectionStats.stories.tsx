@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { SectionStats} from "./SectionStats";
+import { SectionStats } from "./SectionStats";
 
 const meta: Meta<typeof SectionStats> = {
     title: "Widgets/SectionStats",

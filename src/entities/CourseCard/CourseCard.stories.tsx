@@ -1,11 +1,21 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { CourseCard } from "./CourseCard";
-import { coverImg } from "@/assets";
+import { MockContextProvider } from "@/context/provider";
 
 const meta: Meta<typeof CourseCard> = {
   title: "Entities/CourseCard",
   component: CourseCard,
   tags: ["autodocs"],
+
+  decorators: [
+    (Story) => (
+      <MockContextProvider>
+        <Story />
+      </MockContextProvider>
+    ),
+  ],
+
+
 
   parameters: {
     layout: "centered",
@@ -17,21 +27,9 @@ const meta: Meta<typeof CourseCard> = {
   },
 
   argTypes: {
-    title: {
-      control: "text",
-      description: "Name of course",
-    },
-    discription: {
-      control: "text",
-      description: "Description of course",
-    },
-    price: {
+    id: {
       control: "number",
-      description: "Price of course",
-    },
-    courseImgUrl: {
-      control: "text",
-      description: "URL image for course",
+      description: "Course ID",
     },
   },
 };
@@ -41,9 +39,6 @@ type Story = StoryObj<typeof CourseCard>;
 
 export const Default: Story = {
   args: {
-    title: "TypeScript Pro",
-    discription: "Beginner’s Guide to Design",
-    price: 3990,
-    courseImgUrl: coverImg,
+    id: 1,
   },
 };

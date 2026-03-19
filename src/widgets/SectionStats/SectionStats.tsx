@@ -7,7 +7,7 @@ export function SectionStats() {
       <StatsCard value="250+" description="Courses by our best mentors" />
       <StatsCard value="100+" description="Experienced mentors" />
       <StatsCard value="200+" description="Users learning something new" />
-
+      <StatsCard value="200+" description="Users learning something new" />
     </section>
   );
 }

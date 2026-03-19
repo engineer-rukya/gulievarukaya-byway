@@ -1,10 +1,18 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { SectionTopCourses} from "./SectionTopCourses";
+import { SectionTopCourses } from "./SectionTopCourses";
+import { MockContextProvider } from "@/context/provider";
 
 const meta: Meta<typeof SectionTopCourses> = {
     title: "Widgets/SectionTopCourses",
     component: SectionTopCourses,
     tags: ["autodocs"],
+    decorators: [
+        (Story) => (
+            <MockContextProvider>
+                <Story />
+            </MockContextProvider>
+        ),
+    ],
 
     parameters: {
         layout: "fullscreen",

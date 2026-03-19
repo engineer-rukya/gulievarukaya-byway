@@ -18,7 +18,7 @@
   flex-direction: column;
   gap: var(--gap-s-2);
   text-align: left;
-  max-width: 620px;
+  max-width: var(--card-width-xl);
 }
 
 .left {

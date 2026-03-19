@@ -1,23 +1,22 @@
 import styles from "./SectionTopCategory.module.scss"
 import { CategoryCard } from "@/entities"
-import { mockCatgory } from "@/shared/mocks/categories"
 import { Button } from "@/shared";
+import { useAppContext } from "@/context/hooks";
 
 
 export function SectionTopCategory() {
+  const {categories} = useAppContext();
   return (
     <section className={styles.categorySection}>
       <div className={styles.titleBlock}>
         <h2 className={styles.label}>Top Categories</h2>
-        <Button label="See all" />
+        <Button label="See all" onClick={() => console.log("See all categories clicked")} />
       </div>
       <div className={styles.categoryCadrs}>
-        {mockCatgory.map((catgory) => (
+        {categories.map((catgory) => (
           <CategoryCard
             key={catgory.id}
-            categoryImgUrl={catgory.categoryImgUrl}
-            title={catgory.title}
-            count={catgory.count}
+            id={catgory.id}
           />
         ))}
       </div>

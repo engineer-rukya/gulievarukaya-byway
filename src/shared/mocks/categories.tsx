@@ -25,4 +25,10 @@ export const mockCatgory = [
     count: "14",
     categoryImgUrl: categoryImgUrl,
   },
+    {
+    id: 5,
+    title: "Physics",
+    count: "14",
+    categoryImgUrl: categoryImgUrl,
+  },
 ];
