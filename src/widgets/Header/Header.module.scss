@@ -16,10 +16,9 @@
 }
 
 .signButton,
-.loginButton
- {
+.loginButton {
   font-size: var(--font__size__utility__small);
-  border-radius: 24px;
+  border-radius: var(--border-radius-m);
   max-width: var(--button-width-m);
   min-width: var(--button-width-xs);
   padding: var(--padding-xs-2) var(--padding-s-3);
@@ -28,6 +27,7 @@
   justify-content: center;
   background-color: var(--light__neutral__primary);
 }
+
 .links {
   color: var(--dark__neutral__primary);
 }

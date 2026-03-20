@@ -3,7 +3,7 @@
   flex-direction: row;
   align-items: center;
   gap: va(--gap-xs);
-  border-radius: 24px;
+  border-radius: var(--border-radius-m);
   background-color: var(--dark__surface);
   padding: var(--padding-s) var(--padding-m);
   overflow-wrap: break-word;

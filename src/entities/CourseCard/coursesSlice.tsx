@@ -6,7 +6,7 @@ const initialState = mockCourses
 const coursesSlice = createSlice({
     name: 'courses',
     initialState,
-    reducers:{}
+    reducers: {}
 })
 
 export default coursesSlice.reducer

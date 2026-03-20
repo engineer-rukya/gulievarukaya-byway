@@ -1,6 +1,6 @@
 .search {
   background: var(--dark__overlay);
-  border-radius: 24px;
+  border-radius: var(--border-radius-m);
   height: var(--label-height-s);
   display: flex;
   align-items: center;
@@ -18,6 +18,7 @@
     padding-right: var(--padding-xs-0);
   }
 }
+
 .icon {
-    margin-right: var(--margin-xs);
+  margin-right: var(--margin-xs);
 }

@@ -35,7 +35,7 @@
 
 @media (max-width: var(--card-width-xxxl)) {
   .courseCards {
-    grid-template-columns: repeat(3,var(--card-width-l));
+    grid-template-columns: repeat(3, var(--card-width-l));
   }
 }
 

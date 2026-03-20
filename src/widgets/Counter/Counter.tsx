@@ -1,5 +1,5 @@
-import { useAppSelector, useAppDispatch } from '../../app/hooks'
-import { decrement, increment } from '../../app/counterSlice'
+import { useAppSelector, useAppDispatch } from '../../shared/hooks/hooks'
+import { decrement, increment } from './counterSlice'
 
 export function Counter() {
     const count = useAppSelector((state) => state.counter.value)

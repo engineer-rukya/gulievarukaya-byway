@@ -6,7 +6,7 @@ const initialState = mockBecomeInstructor
 const instructorsSlice = createSlice({
     name: 'instructor',
     initialState,
-    reducers:{}
+    reducers: {}
 })
 
 export default instructorsSlice.reducer

@@ -7,10 +7,10 @@ type StatParams = {
 
 export function StatsCard({ description, value }: StatParams) {
   return (
-        <article className={styles.statsCard}>
-          <p className={styles.value}>{value}</p>
-          <p className={styles.description}>{description}</p>
-        </article>
-      )
+    <article className={styles.statsCard}>
+      <p className={styles.value}>{value}</p>
+      <p className={styles.description}>{description}</p>
+    </article>
+  )
 }
 

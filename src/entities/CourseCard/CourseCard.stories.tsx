@@ -7,7 +7,7 @@ const meta: Meta<typeof CourseCard> = {
   title: "Entities/CourseCard",
   component: CourseCard,
   tags: ["autodocs"],
-  
+
   decorators: [
     (Story) => (
       <Provider store={store}>

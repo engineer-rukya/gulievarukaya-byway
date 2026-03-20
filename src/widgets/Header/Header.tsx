@@ -28,7 +28,7 @@ const navActions: NavParams[] = [
 
 const headerIcons: HeaderIcon[] = [{ id: 1, src: cartIcon, alt: "icons" }];
 
-export function Header({isAuth = false, avatarUrl}: HeaderProps) {
+export function Header({ isAuth = false, avatarUrl }: HeaderProps) {
   const [searchText, setSearchText] = useState("");
   const handleSearchChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setSearchText(e.target.value);
@@ -39,7 +39,7 @@ export function Header({isAuth = false, avatarUrl}: HeaderProps) {
         <div className={styles.logo}>
           <img src={headerGroupIcon} alt="Logo" />
         </div>
-        <Search value={searchText} onChange={handleSearchChange} leftIcon={isAuth ? searchIcon:undefined} />
+        <Search value={searchText} onChange={handleSearchChange} leftIcon={isAuth ? searchIcon : undefined} />
       </div>
       <div className={styles.right}>
         {headerIcons.map((icon) => (

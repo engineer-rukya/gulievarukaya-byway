@@ -1,15 +1,15 @@
 import styles from "./CourseCard.module.scss";
-import { useAppSelector } from "@/app/hooks";
+import { useAppSelector } from "@/shared/hooks/hooks";
 
 
 interface CourseCardProps {
-  id: number;
+    id: number;
 }
 
 export function CourseCard({ id }: CourseCardProps) {
     const courses = useAppSelector((state) => state.courses);
     const course = courses.find(c => c.id === id);
-    
+
     if (!course) return null;
 
     return (

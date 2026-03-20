@@ -1,7 +1,7 @@
 import clsx from "clsx";
 import styles from "./InstructorCard.module.scss";
 import { Button } from "@/shared";
-import { useAppSelector } from "@/app/hooks";
+import { useAppSelector } from "@/shared/hooks/hooks";
 
 
 export interface InstructorCardProps {

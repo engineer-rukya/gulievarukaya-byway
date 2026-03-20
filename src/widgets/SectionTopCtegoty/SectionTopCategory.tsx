@@ -5,7 +5,7 @@ import { useAppContext } from "@/context/hooks";
 
 
 export function SectionTopCategory() {
-  const {categories} = useAppContext();
+  const { categories } = useAppContext();
   return (
     <section className={styles.categorySection}>
       <div className={styles.titleBlock}>

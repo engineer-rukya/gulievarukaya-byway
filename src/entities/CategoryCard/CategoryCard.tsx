@@ -1,4 +1,4 @@
-import { useAppSelector } from "@/app/hooks";
+import { useAppSelector } from "@/shared/hooks/hooks";
 import styles from "./CategoryCard.module.scss";
 
 
@@ -7,7 +7,7 @@ export type CategoryProps = {
 };
 
 export function CategoryCard({ id }: CategoryProps) {
-  const categories  = useAppSelector((state) => state.categories);
+  const categories = useAppSelector((state) => state.categories);
 
   const category = categories.find(c => c.id === id);
 

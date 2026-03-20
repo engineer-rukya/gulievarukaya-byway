@@ -1,5 +1,5 @@
 import styles from "./UserCard.module.scss";
-import { useAppSelector } from "@/app/hooks";
+import { useAppSelector } from "@/shared/hooks/hooks";
 
 interface UserCardProps {
   id: number;
