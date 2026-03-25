@@ -1,0 +1,29 @@
+.containers {
+    max-width: var(--card-width-max);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-l);
+}
+
+.main {
+    display: grid;
+    justify-content: center;
+    gap: var(--gap-l);
+    padding: var(--padding-s-4) 0;
+    background-color: var(--light__background);
+}
+
+.top {
+    display: flex;
+    gap: var(--gap-m-1);
+    align-items: flex-start;
+}
+
+.sidebar {
+    width: var(--card-width-l);
+}
+
+.content {
+    flex: 1;
+}

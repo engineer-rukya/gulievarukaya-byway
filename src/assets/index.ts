@@ -11,3 +11,5 @@ export { default as searchIcon } from "./icon/search.svg";
 export { default as categoryImgUrl } from "./icon/circle.svg";
 export { default as headerGroupIcon } from "./icon/header-group.svg";
 export { default as girl } from "./girl.png";
+export { default as downChevron } from "./down-chevron.png";
+
