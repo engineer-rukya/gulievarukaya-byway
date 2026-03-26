@@ -1,4 +1,4 @@
-import styles from "./courses-list.module.scss";
+import styles from "./CoursesList.module.scss";
 import {
     Header,
     SectionTopCourses,

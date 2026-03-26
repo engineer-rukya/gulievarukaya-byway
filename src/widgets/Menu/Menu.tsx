@@ -1,7 +1,7 @@
 import styles from "./Menu.module.scss";
 import { downChevron } from "@/assets"
 
-export const Menu = () => {
+export function Menu () {
     return (
         <nav >
             <ul className={styles.menu}>
@@ -33,4 +33,3 @@ export const Menu = () => {
         </nav>
     )
 }
-export default Menu
