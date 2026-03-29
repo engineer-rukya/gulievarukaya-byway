@@ -9,7 +9,7 @@ export function SectionTopInstructor() {
         <section className={styles.instructors}>
             <div className={styles.titleBlock}>
                 <h2 className={styles.label}>Top Instructors</h2>
-                <Button label="See all" onClick={() => console.log("See all instructors clicked")} />
+                <Button herf="#" label="See all" onClick={() => console.log("See all instructors clicked")} />
             </div>
             <div className={styles.instructorCadrs}>
                 {users.map((user) => (

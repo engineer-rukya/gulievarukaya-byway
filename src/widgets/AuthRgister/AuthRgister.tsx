@@ -23,7 +23,7 @@ export function AuthRgister() {
                         <label className={style.textLabel}>Password</label>
                         <input className={style.textInput} type="password" placeholder="password" />
                     </div>
-                    <Button className={style.button}
+                    <Button herf="/auth/login" className={style.button}
                         label="Create account"
                     />
                 </div>

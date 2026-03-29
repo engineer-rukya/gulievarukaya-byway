@@ -22,8 +22,8 @@ type HeaderProps = {
 };
 
 const navActions: NavParams[] = [
-  { id: 1, label: "Log in", className: "loginButton", href: "#" },
-  { id: 2, label: "Sign in", className: "signButton", href: "#" },
+  { id: 1, label: "Log in", className: "loginButton", href: "/auth/login" },
+  { id: 2, label: "Sign in", className: "signButton", href: "/auth/register" },
 ];
 
 const headerIcons: HeaderIcon[] = [{ id: 1, src: cartIcon, alt: "icons" }];
@@ -37,7 +37,9 @@ export function Header({ isAuth = false, avatarUrl }: HeaderProps) {
     <header className={styles.header}>
       <div className={styles.left}>
         <div className={styles.logo}>
-          <img src={headerGroupIcon} alt="Logo" />
+          <a href="/">
+            <img src={headerGroupIcon} alt="Logo" />
+          </a>
         </div>
         <Search value={searchText} onChange={handleSearchChange} leftIcon={isAuth ? searchIcon : undefined} />
       </div>

@@ -10,7 +10,7 @@ export function SectionTopCategory() {
     <section className={styles.categorySection}>
       <div className={styles.titleBlock}>
         <h2 className={styles.label}>Top Categories</h2>
-        <Button label="See all" onClick={() => console.log("See all categories clicked")} />
+        <Button herf="#" label="See all" onClick={() => console.log("See all categories clicked")} />
       </div>
       <div className={styles.categoryCadrs}>
         {categories.map((catgory) => (

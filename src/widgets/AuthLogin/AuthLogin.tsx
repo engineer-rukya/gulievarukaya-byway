@@ -21,7 +21,7 @@ export function AuthLogin() {
                         <label className={style.textLabel}>Password</label>
                         <input className={style.textInput} type="password" placeholder="password" />
                     </div>
-                    <Button className={style.button}
+                    <Button herf="/auth/register" className={style.button}
                         label="Sign in"
                     />
                 </div>

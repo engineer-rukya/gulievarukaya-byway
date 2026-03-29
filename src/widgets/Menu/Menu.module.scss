@@ -15,7 +15,11 @@
     justify-content: space-between;
     display: flex;
     padding: var(--padding-xs-2)var(--padding-m);
-    width: 100%; 
+    width: 100%;
     font-size: var(--font__size__utility__medium);
     align-items: center;
+}
+
+.dawnChevron {
+    background-color: var(--light__surface);
 }

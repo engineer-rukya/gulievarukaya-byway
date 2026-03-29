@@ -3,6 +3,7 @@ import styles from "./SectionBecomeInstructor.module.scss";
 import { Button } from "@/shared";
 import { useAppContext } from "@/context/hooks";
 
+
 export function SectionBecomeInstructor() {
   const { instructors } = useAppContext();
 
@@ -35,7 +36,7 @@ export function SectionBecomeInstructor() {
                 <p className={styles.textblock}>{textblock}</p>
               </div>
 
-              {buttonTitle && <Button label={buttonTitle} />}
+              {buttonTitle && <Button herf="#" label={buttonTitle} />}
             </div>
           </article>
         );

@@ -33,7 +33,7 @@ export function SectionHero() {
           <p className={styles.title}>{sectionHeroParams.title}</p>
           <p className={styles.text}>{sectionHeroParams.text}</p>
         </div>
-        <Button label="Start your instructor journey" />
+        <Button herf="#" label="Start your instructor journey" />
       </div>
 
       {sectionHeroParams.images.map((image) => (

@@ -3,14 +3,20 @@ import { CourseCard } from "@/entities";
 import { Button } from "@/shared";
 import { useAppContext } from "@/context/hooks";
 
-export function SectionTopCourses() {
+type Props = {
+  showTitle?: boolean;
+};
+
+export function SectionTopCourses({ showTitle = true }: Props) {
   const { courses } = useAppContext();
   return (
     <section className={styles.courseSection}>
-      <div className={styles.titleBlock}>
-        <h2 className={styles.title}>Top Courses</h2>
-        <Button label="See all" onClick={() => console.log("See all courses clicked")} />
-      </div>
+      {showTitle && (
+        <div className={styles.titleBlock}>
+          <h2 className={styles.title}>Top Courses</h2>
+          <Button herf="/courses/list" label="See all" onClick={() => console.log("See all courses clicked")} />
+        </div>
+      )}
       <div className={styles.courseCards}>
         {courses.map((course) => (
           <CourseCard
