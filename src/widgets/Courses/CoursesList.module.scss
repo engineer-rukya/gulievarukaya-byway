@@ -14,19 +14,6 @@
     background-color: var(--light__background);
 }
 
-.top {
-    display: flex;
-    gap: var(--gap-m-1);
-    align-items: flex-start;
-}
-
-.sidebar {
-    width: var(--card-width-l);
-}
-
-.content {
-    flex: 1;
-}
 
 .title {
     display: flex;
@@ -34,4 +21,10 @@
     font-size: var(--font__size__paragraph);
     color: var(--light__neutral__primary);
     flex-shrink: 0;
+}
+
+.top {
+    display: flex;
+    gap: var(--gap-m);
+    align-items: flex-start;
 }

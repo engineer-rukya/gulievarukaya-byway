@@ -1,14 +1,14 @@
 import styles from "./Menu.module.scss";
 import { downChevron } from "@/assets"
 
-export function Menu () {
+export function Menu() {
     return (
-        <nav >
-            <ul className={styles.menu}>
+        <nav className={styles.menu} >
+            <ul className={styles.list}>
                 <li className={styles.slot}>
                     <span>Sort by</span>
                     <button className={styles.dawnChevron} >
-                        <img  src={downChevron} alt="arrow" />
+                        <img src={downChevron} alt="arrow" />
                     </button>
                 </li>
                 <li className={styles.slot}>

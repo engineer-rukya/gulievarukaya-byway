@@ -1,4 +1,4 @@
-.menu {
+.list {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -6,7 +6,13 @@
     text-align: left;
     max-width: var(--card-width-m-1);
     gap: var(--gap-xs);
+}
 
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m-1);
+    flex: 0 0 290px;
 }
 
 .slot {

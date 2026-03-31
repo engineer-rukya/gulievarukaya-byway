@@ -14,12 +14,8 @@ function CoursesList() {
             <main className={styles.main}>
                 <h2 className={styles.title}>All courses</h2>
                 <div className={styles.top}>
-                    <div className={styles.sidebar}>
-                        <Menu />
-                    </div>
-                    <div className={styles.content}>
-                        <SectionTopCourses showTitle={false} />
-                    </div>
+                    <Menu />
+                    <SectionTopCourses showTitle={false} />
                 </div>
                 <div className={styles.containers}>
                     <SectionTopInstructor />
