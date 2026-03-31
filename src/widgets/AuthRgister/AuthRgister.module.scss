@@ -1,6 +1,6 @@
 .rgisterSection {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
     gap: var(--gap-l);
     background-color: var(--light__background);
@@ -8,6 +8,8 @@
 
 .registerImg {
     width: 50%;
+    height: auto;
+
 }
 
 .content {
@@ -16,13 +18,15 @@
     justify-content: space-between;
     flex-direction: column;
     gap: var(--gap-m);
-    padding: 0 var(--padding-xl) 0 0;
+    padding: var(--padding-xl) var(--padding-xl) var(--padding-xl) 0;
 }
 
 .title {
     font-size: var(--font__size__paragraph);
     font-weight: var(--font__weight__semibold);
     color: var(--flow__text);
+    overflow-wrap: break-word;
+    word-break: break-word;
 }
 
 .form {
