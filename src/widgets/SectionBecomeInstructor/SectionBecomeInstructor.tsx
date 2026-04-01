@@ -6,10 +6,10 @@ export function SectionBecomeInstructor() {
   const { instructors } = useAppContext();
   return (
     <section className={styles.container}>
-      {instructors.map((block) => (
+      {instructors.map((instructor) => (
         <InstructorCard
-          key={block.id}
-          id={block.id}
+          key={instructor.id}
+          id={instructor.id}
         />
       ))}
     </section>

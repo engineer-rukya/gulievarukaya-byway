@@ -1,14 +1,15 @@
 import clsx from "clsx";
 import styles from "./InstructorCard.module.scss";
 import { Button } from "@/shared";
-import { useAppContext } from "@/context/hooks";
+import { useAppSelector } from "@/shared/hooks/hooks";
+
 
 export interface InstructorCardProps {
   id: number;
 }
 
 export function InstructorCard({ id }: InstructorCardProps) {
-  const { instructors } = useAppContext();
+  const instructors = useAppSelector((state) => state.instructors);
 
   const instructor = instructors.find((i) => i.id === id);
 

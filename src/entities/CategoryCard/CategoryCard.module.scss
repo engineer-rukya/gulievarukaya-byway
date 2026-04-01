@@ -4,7 +4,7 @@
   border: none;
   align-items: center;
   background-color: var(--light__surface);
-  border-radius: 24px;
+  border-radius: var(--border-radius-m);
   gap: var(--gap-m);
   padding: var(--padding-m);
   scroll-snap-align: start;

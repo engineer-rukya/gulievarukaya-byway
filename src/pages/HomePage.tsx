@@ -8,6 +8,7 @@ import {
   SectionTopInstructor,
   SectionBecomeInstructor,
   Footer,
+  Counter
 } from "@/widgets"
 
 function HomePage() {
@@ -15,14 +16,15 @@ function HomePage() {
     <>
       <Header />
       <main className={styles.main}>
-          <SectionHero />
+        <SectionHero />
         <div className={styles.containers}>
+          <Counter />
           <SectionStats />
           <SectionTopCategory />
           <SectionTopCourses />
           <SectionTopInstructor />
         </div>
-          <SectionBecomeInstructor />
+        <SectionBecomeInstructor />
       </main>
       <Footer />
     </>

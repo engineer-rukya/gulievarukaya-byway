@@ -25,14 +25,14 @@
   color: var(--light__neutral__primary);
   flex-shrink: 0;
 }
+
 .titleBlock {
   display: flex;
   align-items: center;
   gap: var(--gap-l);
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
   word-break: break-all;
   justify-content: space-between;
   margin: auto;
   width: 100%;
 }
-

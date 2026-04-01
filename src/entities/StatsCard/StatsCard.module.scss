@@ -4,7 +4,7 @@
   text-align: left;
   min-width: var(--card-width-l-2);
   flex: 0 0 var(--card-width-l-2);
-  border-radius: 24px;
+  border-radius: var(--border-radius-m);
   gap: var(--gap-xs);
   background-color: var(--light__surface);
   padding: var(--padding-m) var(--padding-l);
