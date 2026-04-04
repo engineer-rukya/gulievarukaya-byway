@@ -1,6 +1,6 @@
 import clsx from "clsx";
 import styles from "./SectionBecomeInstructor.module.scss";
-import { Button } from "@/shared";
+import { ButtonDefualt } from "@/shared";
 import { useAppContext } from "@/context/hooks";
 
 
@@ -36,7 +36,7 @@ export function SectionBecomeInstructor() {
                 <p className={styles.textblock}>{textblock}</p>
               </div>
 
-              {buttonTitle && <Button herf="#" label={buttonTitle} />}
+              {buttonTitle && <ButtonDefualt herf="#" label={buttonTitle} />}
             </div>
           </article>
         );

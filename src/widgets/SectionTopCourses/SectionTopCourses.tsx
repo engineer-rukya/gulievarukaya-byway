@@ -1,6 +1,6 @@
 import styles from "./SectionTopCourses.module.scss";
 import { CourseCard } from "@/entities";
-import { Button } from "@/shared";
+import { ButtonDefualt } from "@/shared";
 import { useAppContext } from "@/context/hooks";
 
 type Props = {
@@ -14,7 +14,7 @@ export function SectionTopCourses({ showTitle = true }: Props) {
       {showTitle && (
         <div className={styles.titleBlock}>
           <h2 className={styles.title}>Top Courses</h2>
-          <Button herf="/courses/list" label="See all" onClick={() => console.log("See all courses clicked")} />
+          <ButtonDefualt herf="/courses/list" label="See all" onClick={() => console.log("See all courses clicked")} />
         </div>
       )}
       <div className={styles.courseCards}>

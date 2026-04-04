@@ -1,6 +1,6 @@
 import styles from "./SectionTopInstructor.module.scss";
 import { UserCard } from "@/entities"
-import { Button } from "@/shared";
+import { ButtonDefualt } from "@/shared";
 import { useAppContext } from "@/context/hooks";
 
 export function SectionTopInstructor() {
@@ -9,7 +9,7 @@ export function SectionTopInstructor() {
         <section className={styles.instructors}>
             <div className={styles.titleBlock}>
                 <h2 className={styles.label}>Top Instructors</h2>
-                <Button herf="#" label="See all" onClick={() => console.log("See all instructors clicked")} />
+                <ButtonDefualt herf="#" label="See all" onClick={() => console.log("See all instructors clicked")} />
             </div>
             <div className={styles.instructorCadrs}>
                 {users.map((user) => (

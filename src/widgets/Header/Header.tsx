@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { Search } from "@/entities";
 import { cartIcon, headerGroupIcon, avatarAuthUser, searchIcon } from "@/assets";
 
-type NavParams = {
+type NavParam = {
   id: number;
   label: string;
   className: string;
@@ -21,10 +21,11 @@ type HeaderProps = {
   isAuth?: boolean;
 };
 
-const navActions: NavParams[] = [
+const navActions: NavParam[] = [
   { id: 1, label: "Log in", className: "loginButton", href: "/auth/login" },
   { id: 2, label: "Sign in", className: "signButton", href: "/auth/register" },
 ];
+
 
 const headerIcons: HeaderIcon[] = [{ id: 1, src: cartIcon, alt: "icons" }];
 

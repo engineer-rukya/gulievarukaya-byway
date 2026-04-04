@@ -3,8 +3,9 @@ import {
     Header,
     SectionTopCourses,
     SectionTopInstructor,
+    CoursesLayout,
     Footer,
-    Menu,
+    Menu
 } from "@/widgets"
 
 function CoursesList() {
@@ -13,18 +14,15 @@ function CoursesList() {
             <Header />
             <main className={styles.main}>
                 <h2 className={styles.title}>All courses</h2>
-                <div className={styles.top}>
-                    <Menu />
-                    <SectionTopCourses showTitle={false} />
-                </div>
-                <div className={styles.containers}>
-                    <SectionTopInstructor />
-                    <SectionTopCourses />
-                </div>
+                <CoursesLayout sidebar={<Menu />}>
+                <SectionTopCourses showTitle={false} />
+                </CoursesLayout>
+                <SectionTopInstructor />
+                <SectionTopCourses />
             </main>
             <Footer />
         </>
     );
 }
 
-export default CoursesList;
+export default CoursesList

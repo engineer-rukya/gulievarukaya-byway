@@ -3,7 +3,6 @@
   flex-direction: column;
   gap: var(--gap-l);
   flex: 1;
-
 }
 
 .courseCards {
@@ -29,7 +28,6 @@
   font-weight: var(--font__weight__medium);
   font-size: var(--font__size__paragraph);
   color: var(--light__neutral__primary);
-
   overflow-wrap: break-word;
   word-break: break-word;
 }
