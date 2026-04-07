@@ -1,0 +1,27 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    text-align: left;
+    gap: var(--gap-xs);
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m-1);
+    max-width: var(--card-width-m-1);
+}
+
+.slot {
+    background-color: var(--light__surface);
+    border-radius: var(--border-radius-m);
+    justify-content: space-between;
+    display: flex;
+    padding: var(--padding-xs-2)var(--padding-m);
+    width: 100%;
+    font-size: var(--font__size__utility__medium);
+    align-items: center;
+}
+

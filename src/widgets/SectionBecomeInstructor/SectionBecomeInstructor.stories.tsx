@@ -6,6 +6,7 @@ const meta: Meta<typeof SectionBecomeInstructor> = {
     title: "Widgets/SectionBecomeInstructor",
     component: SectionBecomeInstructor,
     tags: ["autodocs"],
+
     decorators: [
         (Story) => (
             <MockContextProvider>
@@ -18,7 +19,7 @@ const meta: Meta<typeof SectionBecomeInstructor> = {
         layout: "fullscreen",
         docs: {
             description: {
-                component: "Section become instructor",
+                component: "Section with instructor cards",
             },
         },
     },
@@ -27,4 +28,15 @@ const meta: Meta<typeof SectionBecomeInstructor> = {
 export default meta;
 type Story = StoryObj<typeof SectionBecomeInstructor>;
 
-export const Default: Story = {};
+export const Women: Story = {
+    args: {
+        id: 1,
+    },
+};
+
+export const Men: Story = {
+    args: {
+        id: 2,
+    },
+};
+

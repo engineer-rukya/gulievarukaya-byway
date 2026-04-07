@@ -7,6 +7,7 @@
   background-color: var(--dark__surface);
   padding: var(--padding-s) var(--padding-m);
   overflow-wrap: break-word;
+  justify-content: center;
 }
 
 .icon {
@@ -19,4 +20,8 @@
   font-size: var(--font__size__utility__medium);
   color: var(--dark__neutral__primary);
   flex-shrink: 0;
+}
+
+.buttonDownChevron {
+    background-color: var(--light__surface);
 }

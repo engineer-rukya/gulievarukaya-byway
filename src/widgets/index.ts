@@ -6,4 +6,8 @@ export { SectionTopCourses } from "./SectionTopCourses/SectionTopCourses";
 export { SectionStats } from "./SectionStats/SectionStats";
 export { SectionHero } from "./SectionHero/SectionHero";
 export { SectionBecomeInstructor } from "./SectionBecomeInstructor/SectionBecomeInstructor";
-export { Counter } from "./Counter/Counter"
+export { Counter } from "./Counter/Counter";
+export { Menu } from "./Menu/Menu";
+export { CoursesLayout } from "./SidebarLayout/SidebarLayout";
+export { InputField } from "./InputField/InputField";
+export { Filter } from "./Filter/Filter";
