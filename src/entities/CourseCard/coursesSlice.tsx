@@ -1,12 +1,34 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { mockCourses } from "@/shared";
+import { fetchCourses } from "./CourseThink";
+import { type Course } from "../../shared/store/types";
 
-const initialState = mockCourses
+interface CoursesState {
+    data: Course[];
+    loading: boolean;
+    error: string | null;
+}
+
+const initialState: CoursesState = {
+    data: [],
+    loading: false,
+    error: null,
+};
 
 const coursesSlice = createSlice({
-    name: 'courses',
+    name: "courses",
     initialState,
-    reducers: {}
-})
+    reducers: {},
+    extraReducers: (builder) => {
+        builder
+            .addCase(fetchCourses.pending, (state) => {
+                state.loading = true;
+                state.error = null;
+            })
+            .addCase(fetchCourses.fulfilled, (state, action) => {
+                state.loading = false;
+                state.data = action.payload;
+            })
+    },
+});
 
-export default coursesSlice.reducer
+export default coursesSlice.reducer;

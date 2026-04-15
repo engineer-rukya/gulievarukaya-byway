@@ -1,12 +1,35 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { mockCatgory } from "@/shared";
+import { fetchCategories } from "./CategoryThink";
+import { type Category } from "../../shared/store/types";
 
-const initialState = mockCatgory
+
+interface CategoriesState {
+    data: Category[];
+    loading: boolean;
+    error: string | null;
+}
+
+const initialState: CategoriesState = {
+    data: [],
+    loading: false,
+    error: null,
+};
 
 const categoriesSlice = createSlice({
-    name: 'categories',
+    name: "categories",
     initialState,
-    reducers:{}
-})
+    reducers: {},
+    extraReducers: (builder) => {
+        builder
+            .addCase(fetchCategories.pending, (state) => {
+                state.loading = true;
+                state.error = null;
+            })
+            .addCase(fetchCategories.fulfilled, (state, action) => {
+                state.loading = false;
+                state.data = action.payload;
+            })
+    },
+});
 
-export default categoriesSlice.reducer
+export default categoriesSlice.reducer;

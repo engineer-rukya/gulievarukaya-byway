@@ -3,11 +3,11 @@ import { useAppSelector } from "@/shared/hooks/hooks";
 
 
 interface CourseCardProps {
-    id: number;
+    id: string;
 }
 
 export function CourseCard({ id }: CourseCardProps) {
-    const courses = useAppSelector((state) => state.courses);
+    const courses = useAppSelector((state) => state.courses.data);
     const course = courses.find(c => c.id === id);
 
     if (!course) return null;

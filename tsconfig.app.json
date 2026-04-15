@@ -30,5 +30,5 @@
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true
   },
-  "include": ["src", "src/firebase.ts"]
+  "include": ["src", "src/firebaseDb.ts"]
 }

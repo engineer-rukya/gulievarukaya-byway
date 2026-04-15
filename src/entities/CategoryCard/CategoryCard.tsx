@@ -3,12 +3,11 @@ import styles from "./CategoryCard.module.scss";
 
 
 export type CategoryProps = {
-  id: number;
+  id: string;
 };
 
 export function CategoryCard({ id }: CategoryProps) {
-  const categories = useAppSelector((state) => state.categories);
-
+  const categories = useAppSelector((state) => state.categories.data);
   const category = categories.find(c => c.id === id);
 
   if (!category) return null;

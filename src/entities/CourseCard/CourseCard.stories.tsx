@@ -38,6 +38,6 @@ type Story = StoryObj<typeof CourseCard>;
 
 export const Default: Story = {
   args: {
-    id: 1,
+    id: "1",
   },
 };

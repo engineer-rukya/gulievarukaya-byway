@@ -39,6 +39,6 @@ type Story = StoryObj<typeof CategoryCard>;
 
 export const Default: Story = {
   args: {
-    id: 1,
+    id: "1",
   },
 };

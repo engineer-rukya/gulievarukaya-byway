@@ -1,13 +1,13 @@
 import styles from "./UserCard.module.scss";
 import { useAppSelector } from "@/shared/hooks/hooks";
 
+
 interface UserCardProps {
-  id: number;
+  id: string;
 }
 
 export function UserCard({ id }: UserCardProps) {
-  const users = useAppSelector((state) => state.users);
-
+  const users = useAppSelector((state) => state.users.data);
   const user = users.find(u => u.id === id);
 
   if (!user) return null;
