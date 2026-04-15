@@ -9,6 +9,7 @@ import { fetchCategories } from "./entities/CategoryCard/CategoryThink";
 import { fetchCourses } from "./entities/CourseCard/CourseThink";
 import { dateUsers } from "./entities/UserCard/dateUsers";
 import { fetchUsers } from "./entities/UserCard/UserThink";
+import { TestPage } from "./pages/testPage/testPage";
 
 const HomePage = React.lazy(() => import('./pages/HomePage'));
 const CoursesList = React.lazy(() => import('./pages/Courses/CoursesList'));
@@ -54,6 +55,8 @@ const App: React.FC = () => {
         <Route path="/auth/register" element={<AuthRegister />} />
         <Route path="/auth/login" element={<AuthLogin />} />
         <Route path="*" element={<NotFound />} />
+        <Route path="/test" element={<TestPage />} />
+
       </Routes>
     </Router>
   );
