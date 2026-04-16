@@ -46,19 +46,16 @@ export const mockCourses = [
     courseImgUrl: coverImg,
   },
 ];
+
 export const dateCourses = async () => {
   const colRef = collection(db, "courses");
-
   const snapshot = await getDocs(colRef);
-
   if (!snapshot.empty) {
     console.log(" Already seeded, skipping...");
     return;
   }
-
   for (const item of mockCourses) {
     await addDoc(colRef, item);
   }
-
   console.log("courses seeded!");
 };

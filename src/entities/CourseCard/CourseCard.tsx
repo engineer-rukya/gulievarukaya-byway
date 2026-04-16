@@ -9,9 +9,18 @@ interface CourseCardProps {
 export function CourseCard({ id }: CourseCardProps) {
     const courses = useAppSelector((state) => state.courses.data);
     const course = courses.find(c => c.id === id);
-
+    const loading = useAppSelector((state) => state.courses.loading);
+    if (loading) {
+        return (
+            <article className={styles.courseCard}>
+                <div className={styles.grayCircle}></div>
+                <div className={styles.textBlock}>
+                    <p>Loading...</p>
+                </div>
+            </article>
+        );
+    }
     if (!course) return null;
-
     return (
         <article className={styles.courseCard}>
             <img

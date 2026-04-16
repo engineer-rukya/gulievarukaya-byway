@@ -29,3 +29,10 @@
   font-size: var(--font__size__utility__medium);
   color: var(--light__neutral__tertiary);
 }
+
+.grayCircle {
+  width: 100px;
+  height: 100px;
+  background-color: #808080;
+  border-radius: 50%;
+}

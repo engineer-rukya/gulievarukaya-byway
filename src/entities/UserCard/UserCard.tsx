@@ -9,7 +9,18 @@ interface UserCardProps {
 export function UserCard({ id }: UserCardProps) {
   const users = useAppSelector((state) => state.users.data);
   const user = users.find(u => u.id === id);
+  const loading = useAppSelector((state) => state.users.loading);
 
+  if (loading) {
+    return (
+      <div className={styles.userCadr}>
+        <div className={styles.grayCircle}></div>
+        <div className={styles.description}>
+          <p>Loading...</p>
+        </div>
+      </div>
+    );
+  }
   if (!user) return null;
 
   return (
