@@ -19,19 +19,16 @@ const NotFound = React.lazy(() => import('./pages/NotFound/NotFound'));
 
 
 const App: React.FC = () => {
-
   const dispatch = useAppDispatch();
   useEffect(() => {
     const run = async () => {
       const seededCategories = localStorage.getItem("seeded_categories");
       const seededCourses = localStorage.getItem("seeded_courses");
       const seededUsers = localStorage.getItem("seeded_users");
-      
       if (!seededCategories) {
         await dateCategories();
         localStorage.setItem("seeded_categories", "true");
       }
-
       if (!seededCourses) {
         await dateCourses();
         localStorage.setItem("seeded_courses", "true");
@@ -56,7 +53,6 @@ const App: React.FC = () => {
         <Route path="/auth/login" element={<AuthLogin />} />
         <Route path="*" element={<NotFound />} />
         <Route path="/test" element={<TestPage />} />
-
       </Routes>
     </Router>
   );

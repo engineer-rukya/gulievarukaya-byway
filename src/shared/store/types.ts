@@ -20,3 +20,17 @@ export interface User {
   userImgUrl: string;
 }
 
+
+export interface TestUser {
+  id: string;
+  name: string;
+  email: string;
+}
+
+export interface TestCourse {
+  id: string;
+  title: string;
+  description: string;
+  price: number;
+}
+
