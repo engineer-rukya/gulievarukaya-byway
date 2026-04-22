@@ -1,6 +1,6 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { courseAPI } from "../../shared/api/courseAPI";
-import { type Course } from "../../shared/store/types";
+import { courseAPI } from "@/shared/api/courseAPI";
+import { type Course } from "@/shared/store/types";
 
 export const fetchCourses = createAsyncThunk<Course[]>(
   "courses/fetchCourses",
@@ -10,7 +10,7 @@ export const fetchCourses = createAsyncThunk<Course[]>(
   },
 );
 
-export const removeCoursesThink = createAsyncThunk(
+export const removeCoursesThunk = createAsyncThunk(
   "courses/removeCourses",
   async (_, { dispatch }) => {
     await courseAPI.removeCourse();
@@ -18,7 +18,7 @@ export const removeCoursesThink = createAsyncThunk(
   },
 );
 
-export const restoreCoursesThink = createAsyncThunk(
+export const restoreCoursesThunk = createAsyncThunk(
   "courses/restoreCourses",
   async (_, { dispatch }) => {
     await courseAPI.restoreCourse();
@@ -26,7 +26,7 @@ export const restoreCoursesThink = createAsyncThunk(
   },
 );
 
-export const createCourseThink = createAsyncThunk(
+export const createCourseThunk = createAsyncThunk(
   "courses/createCourse",
   async (_, { dispatch }) => {
     await courseAPI.createCourse();
@@ -34,7 +34,7 @@ export const createCourseThink = createAsyncThunk(
   },
 );
 
-export const editCourseThink = createAsyncThunk(
+export const editCourseThunk = createAsyncThunk(
   "courses/editCourse",
   async (_, { dispatch }) => {
     await courseAPI.editCourse();

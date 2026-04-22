@@ -1,6 +1,6 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { userAPI } from "../../shared/api/userAPI";
-import { type User } from "../../shared/store/types";
+import { userAPI } from "@/shared/api/userAPI";
+import { type User } from "@/shared/store/types";
 
 export const fetchUsers = createAsyncThunk<User[]>(
   "users/fetchUsers",
@@ -10,7 +10,7 @@ export const fetchUsers = createAsyncThunk<User[]>(
   },
 );
 
-export const removeUsersThink = createAsyncThunk(
+export const removeUsersThunk = createAsyncThunk(
   "users/removeUsers",
   async (_, { dispatch }) => {
     await userAPI.removeUser();
@@ -18,7 +18,7 @@ export const removeUsersThink = createAsyncThunk(
   },
 );
 
-export const restoreUsersThink = createAsyncThunk(
+export const restoreUsersThunk = createAsyncThunk(
   "users/restoreUsers",
   async (_, { dispatch }) => {
     await userAPI.restoreUser();
@@ -26,7 +26,7 @@ export const restoreUsersThink = createAsyncThunk(
   },
 );
 
-export const createUserThink = createAsyncThunk(
+export const createUserThunk = createAsyncThunk(
   "users/createUser",
   async (_, { dispatch }) => {
     await userAPI.createUser();
@@ -34,7 +34,7 @@ export const createUserThink = createAsyncThunk(
   },
 );
 
-export const editUserThink = createAsyncThunk(
+export const editUserThunk = createAsyncThunk(
   "users/editUser",
   async (_, { dispatch }) => {
     await userAPI.editUser();

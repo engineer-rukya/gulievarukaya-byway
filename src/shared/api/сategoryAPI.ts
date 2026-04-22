@@ -34,11 +34,35 @@ export const categoryAPI = {
       return;
     }
     const mockCategory = [
-      { title: "Astrology", count: 11, categoryImgUrl: "url1" },
-      { title: "Development", count: 12, categoryImgUrl: "url2" },
-      { title: "Marketing", count: 13, categoryImgUrl: "url3" },
-      { title: "Physics", count: 14, categoryImgUrl: "url4" },
-      { title: "Chemistry", count: 15, categoryImgUrl: "url5" },
+      {
+        title: faker.commerce.department(),
+        count: faker.number.int({ min: 1, max: 20 }),
+        categoryImgUrl: faker.image.url(),
+      },
+      {
+        title: faker.commerce.department(),
+        count: faker.number.int({ min: 1, max: 20 }),
+        categoryImgUrl: faker.image.url(),
+      },
+      ,
+      {
+        title: faker.commerce.department(),
+        count: faker.number.int({ min: 1, max: 20 }),
+        categoryImgUrl: faker.image.url(),
+      },
+      ,
+      {
+        title: faker.commerce.department(),
+        count: faker.number.int({ min: 1, max: 20 }),
+        categoryImgUrl: faker.image.url(),
+      },
+      ,
+      {
+        title: faker.commerce.department(),
+        count: faker.number.int({ min: 1, max: 20 }),
+        categoryImgUrl: faker.image.url(),
+      },
+      ,
     ];
     const batch = writeBatch(db);
     mockCategory.forEach((item) => {

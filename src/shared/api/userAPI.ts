@@ -35,14 +35,14 @@ export const userAPI = {
     }
     const mockUsers = [
       {
-        name: "John Doe",
-        email: "john.doe@example.com",
-        age: 30,
+        name: faker.person.fullName(),
+        profession: faker.person.jobTitle(),
+        userImgUrl: faker.image.avatar(),
       },
       {
-        name: "Jane Smith",
-        email: "jane.smith@example.com",
-        age: 25,
+        name: faker.person.fullName(),
+        profession: faker.person.jobTitle(),
+        userImgUrl: faker.image.avatar(),
       },
     ];
     const batch = writeBatch(db);

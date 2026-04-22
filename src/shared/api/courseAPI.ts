@@ -36,15 +36,15 @@ export const courseAPI = {
     }
     const mockCourses = [
       {
-        title: "TypeScript Pro",
-        discription: "Beginner’s Guide to Design",
-        price: 3990,
+        title: faker.commerce.department(),
+        discription: faker.lorem.sentence(),
+        price: faker.number.int({ min: 1000, max: 10000 }),
         courseImgUrl: faker.image.url(),
       },
       {
-        title: "JavaScript Mastery",
-        discription: "Advanced JavaScript Concepts",
-        price: 4990,
+        title: faker.commerce.department(),
+        discription: faker.lorem.sentence(),
+        price: faker.number.int({ min: 1000, max: 10000 }),
         courseImgUrl: faker.image.url(),
       },
     ];

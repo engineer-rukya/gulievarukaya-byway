@@ -1,8 +1,8 @@
 import { configureStore } from "@reduxjs/toolkit";
 import counterReducer from "../widgets/Counter/counterSlice";
-import categoriesReducer from "@/entities/CategoryCard/categoriesSlice";
-import coursesReducer from "@/entities/CourseCard/coursesSlice";
-import usersReducer from "@/entities/UserCard/usersSlice";
+import categoriesReducer from "@/entities/CategoryCard/model/categoriesSlice";
+import coursesReducer from "@/entities/CourseCard/model/coursesSlice";
+import usersReducer from "@/entities/UserCard/model/usersSlice";
 
 export const store = configureStore({
   reducer: {

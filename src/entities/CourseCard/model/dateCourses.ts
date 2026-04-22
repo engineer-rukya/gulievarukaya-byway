@@ -1,5 +1,4 @@
-import { collection, addDoc, getDocs } from "firebase/firestore";
-import { db } from "@/firebaseDb";
+import { seedDatabase } from "@/shared/api/database";
 import { coverImg } from "@/assets";
 
 export const mockCourses = [
@@ -48,14 +47,5 @@ export const mockCourses = [
 ];
 
 export const dateCourses = async () => {
-  const colRef = collection(db, "courses");
-  const snapshot = await getDocs(colRef);
-  if (!snapshot.empty) {
-    console.log(" Already seeded, skipping...");
-    return;
-  }
-  for (const item of mockCourses) {
-    await addDoc(colRef, item);
-  }
-  console.log("courses seeded!");
+  await seedDatabase("courses", mockCourses, "Courses");
 };
