@@ -9,6 +9,8 @@ import { fetchCategories } from "./entities/CategoryCard/model/CategoryThunk";
 import { fetchCourses } from "./entities/CourseCard/model/CourseThunk";
 import { dateUsers } from "./entities/UserCard/model/dateUsers";
 import { fetchUsers } from "./entities/UserCard/model/UserThunk";
+import { initAuthListener } from "@/shared/store/auth/authThunks";
+import { TestPage } from "@/pages/testPage/ui/testPage";
 
 const HomePage = React.lazy(() => import('./pages/HomePage'));
 const CoursesList = React.lazy(() => import('./pages/Courses/CoursesList'));
@@ -18,6 +20,7 @@ const NotFound = React.lazy(() => import('./pages/NotFound/NotFound'));
 
 const App: React.FC = () => {
   const dispatch = useAppDispatch();
+
   useEffect(() => {
     const run = async () => {
       await dateCourses();
@@ -26,6 +29,7 @@ const App: React.FC = () => {
       await dispatch(fetchCategories());
       await dateUsers();
       await dispatch(fetchUsers());
+      await dispatch(initAuthListener());
     };
     run();
   }, [dispatch]);
@@ -38,6 +42,7 @@ const App: React.FC = () => {
         <Route path="/auth/register" element={<AuthRegister />} />
         <Route path="/auth/login" element={<AuthLogin />} />
         <Route path="*" element={<NotFound />} />
+        <Route path="/test" element={<TestPage />} />
       </Routes>
     </Router>
   );

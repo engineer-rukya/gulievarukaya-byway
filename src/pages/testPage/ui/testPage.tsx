@@ -1,46 +1,40 @@
-import { useState } from "react";
-import { createRandomCourse } from "../model/testFakerDate";
+import { useAppDispatch } from "@/shared/hooks/hooks";
+import { loginThunk, logoutThunk, registerThunk } from "@/shared/store/auth/authThunks";
 import style from "./testPage.module.scss";
-import type { TestCourse } from "@/shared/store/types";
 
 export function TestPage() {
-    const [courses, setCourses] = useState<Omit<TestCourse, "id">[]>([]);
-    const generateCourses = () => {
-        const data = Array.from({ length: 5 }, () => createRandomCourse());
-        setCourses(data);
+    const dispatch = useAppDispatch();
+
+    const register = () => {
+        dispatch(registerThunk({
+            email: "new@test.com",
+            password: "123456"
+        }));
     };
-    const clearCourses = () => {
-        setCourses([]);
+
+    const loginTestUser = () => {
+        dispatch(loginThunk({
+            email: "new@test.com",
+            password: "123456"
+        }));
     };
-    const removeLastCourse = () => {
-        setCourses((prev) => prev.slice(0, -1));
+
+    const logout = () => {
+        dispatch(logoutThunk());
     };
+
+    const logUser = () => {
+        console.log("CURRENT USER FROM STORE");
+    };
+
     return (
-        <div>
-            <h1 className={style.title}>Playground</h1>
+        <div className={style.testPage}>
+            <h1>Playground</h1>
 
-            <div className={style.buttons}>
-                <button onClick={generateCourses}>
-                    Сгенерировать курсы
-                </button>
-
-                <button onClick={clearCourses}>
-                    Очистить коллекцию
-                </button>
-
-                <button onClick={removeLastCourse}>
-                    Удалить последний
-                </button>
-            </div>
-            <div>
-                {courses.map((course, index) => (
-                    <div key={index}>
-                        <h3>{course.title}</h3>
-                        <p>{course.description}</p>
-                        <span>{course.price}</span>
-                    </div>
-                ))}
-            </div>
+            <button onClick={loginTestUser}>Login test</button>
+            <button onClick={logout}>Logout</button>
+            <button onClick={logUser}>Log user</button>
+            <button onClick={register}>Register</button>
         </div>
     );
 }
