@@ -1,11 +1,10 @@
 import styles from "./SectionTopCategory.module.scss"
 import { CategoryCard } from "@/entities"
 import { ButtonDefualt } from "@/shared";
-import { useAppContext } from "@/context/hooks";
-
+import { useAppSelector } from "@/shared/hooks/hooks";
 
 export function SectionTopCategory() {
-  const { categories } = useAppContext();
+  const categories = useAppSelector((state) => state.categories.data);
   return (
     <section className={styles.categorySection}>
       <div className={styles.titleBlock}>

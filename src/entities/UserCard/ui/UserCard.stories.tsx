@@ -1,11 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { CourseCard } from "./CourseCard";
+import { UserCard } from "./UserCard";
 import { Provider } from "react-redux";
 import { store } from "@/app/store";
 
-const meta: Meta<typeof CourseCard> = {
-  title: "Entities/CourseCard",
-  component: CourseCard,
+const meta: Meta<typeof UserCard> = {
+  title: "Entities/UserCard",
+  component: UserCard,
   tags: ["autodocs"],
 
   decorators: [
@@ -20,7 +20,7 @@ const meta: Meta<typeof CourseCard> = {
     layout: "centered",
     docs: {
       description: {
-        component: "Card of course",
+        component: "Card of user",
       },
     },
   },
@@ -28,16 +28,18 @@ const meta: Meta<typeof CourseCard> = {
   argTypes: {
     id: {
       control: "number",
-      description: "Course ID",
+      description: "ID of the user from context",
     },
   },
 };
 
+
 export default meta;
-type Story = StoryObj<typeof CourseCard>;
+type Story = StoryObj<typeof UserCard>;
 
 export const Default: Story = {
   args: {
-    id: 1,
+    id: "1",
   },
 };
+

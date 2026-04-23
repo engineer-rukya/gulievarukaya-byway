@@ -1,10 +1,12 @@
 import styles from "./SectionTopInstructor.module.scss";
 import { UserCard } from "@/entities"
 import { ButtonDefualt } from "@/shared";
-import { useAppContext } from "@/context/hooks";
+import { useAppSelector } from "@/shared/hooks/hooks";
+
 
 export function SectionTopInstructor() {
-    const { users } = useAppContext();
+    const users = useAppSelector((state) => state.users.data);
+
     return (
         <section className={styles.instructors}>
             <div className={styles.titleBlock}>

@@ -1,0 +1,36 @@
+export interface Category {
+  id: string;
+  title: string;
+  count: number;
+  categoryImgUrl: string;
+}
+
+export interface Course {
+  id: string;
+  title: string;
+  discription: string;
+  price: number;
+  courseImgUrl: string;
+}
+
+export interface User {
+  id: string;
+  name: string;
+  profession: string;
+  userImgUrl: string;
+}
+
+
+export interface TestUser {
+  id: string;
+  name: string;
+  email: string;
+}
+
+export interface TestCourse {
+  id: string;
+  title: string;
+  description: string;
+  price: number;
+}
+
