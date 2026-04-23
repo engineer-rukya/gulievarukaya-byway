@@ -9,7 +9,6 @@ import {
   SectionBecomeInstructor,
   Footer,
 } from "@/widgets"
-
 function HomePage() {
   return (
     <>
