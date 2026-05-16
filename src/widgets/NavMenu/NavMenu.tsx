@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState } from "react";
 import styles from "./NavMenu.module.scss";
+import clsx from 'clsx';
 
 type NavContext = {
     activeIndex: number;
@@ -41,12 +42,11 @@ function Item({
     children: React.ReactNode;
 }) {
     const { activeIndex, setActiveIndex } = useNav();
-
     const active = activeIndex === index;
 
     return (
         <button
-            className={`${styles.item} ${active ? styles.active : ""}`}
+            className={clsx(styles.item, active && styles.active)}
             onClick={() => setActiveIndex(index)}
         >
             {children}
