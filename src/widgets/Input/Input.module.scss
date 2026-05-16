@@ -1,0 +1,30 @@
+.input {
+  max-width: var(--layout-width-l-3);
+  padding: var(--padding-s) var(--padding-m) var(--padding-s);
+  border-radius: var(--border-radius-m);
+  background: var(--light__overlay);
+  max-width: 350px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.slot {
+  display: flex;
+  align-items: center;
+}
+
+.placeholder {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+
+  &:not(:placeholder-shown) {
+    color: var(--dark__overlay);
+  }
+
+  &::placeholder {
+    color: var(--flow__dark__grey);
+  }
+}
