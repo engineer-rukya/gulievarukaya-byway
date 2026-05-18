@@ -3,12 +3,12 @@ import { useAppSelector } from "@/shared/hooks/hooks";
 
 
 interface UserCardProps {
-  id: string;
+  uid: string;
 }
 
-export function UserCard({ id }: UserCardProps) {
+export function UserCard({ uid }: UserCardProps) {
   const users = useAppSelector((state) => state.users.data);
-  const user = users.find(u => u.id === id);
+  const user = users.find(u => u.uid === uid);
   const loading = useAppSelector((state) => state.users.loading);
 
   if (loading) {

@@ -19,8 +19,12 @@ export function AuthRgister() {
         return <Navigate to="/" replace />;
     }
 
-    const handleRegister = () => {
-        dispatch(registerThunk({ email, password }));
+    const handleRegister = async () => {
+        try {
+            await dispatch(registerThunk({ email, password, name })).unwrap();
+        } catch (e) {
+            console.error(e);
+        }
     };
     return (
         <>
@@ -56,7 +60,6 @@ export function AuthRgister() {
                     />
 
                     <ButtonDefualt
-                        herf="/auth/login"
                         onClick={handleRegister}
                         className={style.button}
                         label="Create account"

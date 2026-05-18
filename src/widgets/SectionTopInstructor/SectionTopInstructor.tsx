@@ -16,8 +16,8 @@ export function SectionTopInstructor() {
             <div className={styles.instructorCadrs}>
                 {users.map((user) => (
                     <UserCard
-                        key={user.id}
-                        id={user.id}
+                        key={user.uid}
+                        uid={user.uid}
                     />
                 ))}
             </div>

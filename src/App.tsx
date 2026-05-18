@@ -17,6 +17,7 @@ const CoursesList = React.lazy(() => import('./pages/Courses/CoursesList'));
 const AuthLogin = React.lazy(() => import('./pages/AuthLogin/AuthLogin'));
 const AuthRegister = React.lazy(() => import('./pages/AuthRegister/AuthRegister'));
 const NotFound = React.lazy(() => import('./pages/NotFound/NotFound'));
+const ProfilePage = React.lazy(() => import('./pages/Profile/Profile'));
 
 const App: React.FC = () => {
   const dispatch = useAppDispatch();
@@ -43,6 +44,7 @@ const App: React.FC = () => {
         <Route path="/auth/login" element={<AuthLogin />} />
         <Route path="*" element={<NotFound />} />
         <Route path="/test" element={<TestPage />} />
+        <Route path="/profile" element={<ProfilePage />} />
       </Routes>
     </Router>
   );
