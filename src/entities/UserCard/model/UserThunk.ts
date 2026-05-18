@@ -28,8 +28,8 @@ export const restoreUsersThunk = createAsyncThunk(
 
 export const createUserThunk = createAsyncThunk(
   "users/createUser",
-  async (_, { dispatch }) => {
-    await userAPI.createUser();
+  async (uid: string, { dispatch }) => {
+    await userAPI.createUser(uid);
     dispatch(fetchUsers());
   },
 );

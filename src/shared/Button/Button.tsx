@@ -6,7 +6,7 @@ import { downChevron } from "@/assets";
 
 
 export type ButtonPropsDefoult = {
-  herf: string;
+  herf?: string;
   label?: string;
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 

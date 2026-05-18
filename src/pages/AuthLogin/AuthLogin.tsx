@@ -44,7 +44,6 @@ export function AuthLogin() {
                     />
 
                     <ButtonDefualt
-                        herf="/auth/register"
                         onClick={handleLogin}
                         className={style.button}
                         label="Sign in"

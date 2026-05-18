@@ -1,8 +1,10 @@
 import { createSlice } from "@reduxjs/toolkit";
+import { registerThunk, loginThunk, logoutThunk } from "./authThunks";
 interface AuthState {
   user: null | {
     uid: string;
     email: string | null;
+    avatarUrl?: string;
   };
   isAuth: boolean;
   loading: boolean;
@@ -13,6 +15,7 @@ const initialState: AuthState = {
   isAuth: false,
   loading: false,
 };
+
 const authSlice = createSlice({
   name: "auth",
   initialState,
@@ -26,6 +29,24 @@ const authSlice = createSlice({
       state.isAuth = false;
     },
   },
-});
 
+  extraReducers: (builder) => {
+    builder
+
+      .addCase(registerThunk.fulfilled, (state, action) => {
+        state.user = action.payload;
+        state.isAuth = true;
+      })
+
+      .addCase(loginThunk.fulfilled, (state, action) => {
+        state.user = action.payload;
+        state.isAuth = true;
+      })
+
+      .addCase(logoutThunk.fulfilled, (state) => {
+        state.user = null;
+        state.isAuth = false;
+      });
+  },
+});
 export const authReducer = authSlice.reducer;
