@@ -8,7 +8,15 @@ type Props = {
 };
 
 export function SectionTopCourses({ showTitle = true }: Props) {
-  const courses = useAppSelector((state) => state.courses.data);
+  const { data: courses, loading, error } = useAppSelector((state) => state.courses);
+
+  if (loading) return <div><p>Loading...</p></div>;
+
+  if (error) return <div><p>Error: {error}</p></div>;
+
+  if (!courses || courses.length === 0) {
+    return <div><p>Нет курсов</p></div>;
+  }
   return (
     <section className={styles.courseSection}>
       {showTitle && (

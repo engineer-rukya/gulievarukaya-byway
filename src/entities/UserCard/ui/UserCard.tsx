@@ -1,5 +1,6 @@
 import styles from "./UserCard.module.scss";
 import { useAppSelector } from "@/shared/hooks/hooks";
+import {avatarAuthUser} from "@/assets";
 
 
 interface UserCardProps {
@@ -26,7 +27,7 @@ export function UserCard({ uid }: UserCardProps) {
   return (
     <div className={styles.userCadr}>
       <img
-        src={user.userImgUrl}
+        src={user.userImgUrl ? user.userImgUrl : avatarAuthUser}
         alt="Аватар преподавателя"
         className={styles.userImg}
       />

@@ -51,11 +51,13 @@ export function Header() {
           />
         ))}
         {isAuth ? (
-          <img
-            src={user?.avatarUrl || avatarAuthUser}
-            alt="User Avatar"
-            className={styles.avatar}
-          />
+          <a href="/profile">
+            <img
+              src={user?.avatarUrl || avatarAuthUser}
+              alt="User Avatar"
+              className={styles.avatar}
+            />
+          </a>
         ) : (
           navActions.map((action) => (
             <nav
