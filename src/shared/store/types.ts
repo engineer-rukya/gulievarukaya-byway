@@ -18,6 +18,9 @@ export interface User {
   name: string;
   profession: string;
   userImgUrl: string;
+  description?: string;
+  language?: string;
+  links?: string;
 }
 
 export interface TestUser {

@@ -5,8 +5,18 @@ import { useAppSelector } from "@/shared/hooks/hooks";
 
 
 export function SectionTopInstructor() {
-    const users = useAppSelector((state) => state.users.data);
+    const { data: users, loading, error } = useAppSelector(
+        (state) => state.users
+    );
 
+    if (loading) return <div><p>Loading...</p></div>;
+
+    if (error) return <div><p>Error: {error}</p></div>;
+
+    if (!users || users.length === 0) {
+        return <div><p>Нет инструкторов</p></div>;
+    }
+ 
     return (
         <section className={styles.instructors}>
             <div className={styles.titleBlock}>
