@@ -1,11 +1,7 @@
-import { useAppDispatch } from "@/shared/hooks/hooks";
-import { loginThunk, logoutThunk, registerThunk } from "@/shared/store/auth/authThunks";
+import { useAppDispatch } from "@/shared";
+import { loginThunk, logoutThunk, registerThunk } from "@/shared";
 import style from "./testPage.module.scss";
-import { NavMenu } from "@/widgets/NavMenu/NavMenu";
-import { Input } from "@/widgets/Input/Input";
-import { FileInput } from "@/widgets/FileInput/FileInput"
-import { Select } from "@/widgets/Select/Select";
-import { SearchInput } from "@/widgets/SearchInput/SearchInput"
+import { NavMenu, Input, Select, FileInput, SearchInput } from "@/widgets";
 import { useState } from "react";
 
 export function TestPage() {

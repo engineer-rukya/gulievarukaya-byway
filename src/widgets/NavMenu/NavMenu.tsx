@@ -1,11 +1,20 @@
-import React, { createContext, useContext, useState } from "react";
+import React, { createContext, useContext, useState, type ReactNode } from "react";
 import styles from "./NavMenu.module.scss";
 import clsx from 'clsx';
 
 type NavContext = {
     activeIndex: number;
-    setActiveIndex: (i: number) => void;
+    setActiveIndex: (indexNumber: number) => void;
 };
+
+interface ListProps {
+    children: ReactNode;
+}
+
+interface ItemProps {
+    index: number;
+    children: ReactNode;
+}
 
 const NavMenuContext = createContext<NavContext | null>(null);
 
@@ -30,23 +39,20 @@ export function NavMenu({ children, defaultActive = 0 }: Props) {
     );
 }
 
-function List({ children }: { children: React.ReactNode }) {
+function List({ children }: ListProps) {
     return <div className={styles.list}>{children}</div>;
 }
 
 function Item({
     index,
     children,
-}: {
-    index: number;
-    children: React.ReactNode;
-}) {
+}: ItemProps) {
     const { activeIndex, setActiveIndex } = useNav();
-    const active = activeIndex === index;
+    const isActive = activeIndex === index;
 
     return (
         <button
-            className={clsx(styles.item, active && styles.active)}
+            className={clsx(styles.item, isActive && styles.active)}
             onClick={() => setActiveIndex(index)}
         >
             {children}

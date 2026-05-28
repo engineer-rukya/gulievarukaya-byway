@@ -1,19 +1,18 @@
 import styles from "./SectionTopCategory.module.scss"
 import { CategoryCard } from "@/entities"
-import { ButtonDefualt } from "@/shared";
-import { useAppSelector } from "@/shared/hooks/hooks";
+import { ButtonDefualt, useAppSelector } from "@/shared";
 
 export function SectionTopCategory() {
   const { data: categories, loading, error } = useAppSelector(
     (state) => state.categories
   );
 
-  if (loading) return <div><p>Loading...</p></div>;
+  if (loading) return <p>Loading...</p>;
 
-  if (error) return <div><p>Error: {error}</p></div>;
+  if (error) return <p>Error: {error}</p>;
 
   if (!categories || categories.length === 0) {
-    return <div><p>Нет категорий</p></div>;
+    return <p>Нет категорий</p>;
   }
   return (
     <section className={styles.categorySection}>

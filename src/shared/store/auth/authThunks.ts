@@ -1,5 +1,5 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { authAPI } from "@/shared/api/authAPI";
+import { authAPI } from "@/shared";
 
 export const registerThunk = createAsyncThunk(
   "auth/register",

@@ -1,5 +1,5 @@
 .textarea {
-    padding: var(--padding-s) var(--padding-m) var(--padding-s);
+    padding: var(--padding-s) var(--padding-m);
     border-radius: var(--border-radius-m);
     background: var(--light__overlay);
     flex: 1;
@@ -15,9 +15,11 @@
     border: none;
     outline: none;
     min-height: var(--layout-width-xxl);
+
     &::placeholder {
         color: var(--flow__dark__grey);
     }
+
     &:focus {
         outline: none;
     }

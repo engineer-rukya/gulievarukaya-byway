@@ -20,4 +20,4 @@ export const mockBecomeInstructor = [
     imagePosition: "right",
     buttonTitle: "Checkout courses",
   },
-]as const ;
+] as const;

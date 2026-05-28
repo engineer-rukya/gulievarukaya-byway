@@ -11,7 +11,7 @@ export type PublicUser = {
 
 export async function updateUserProfile(
   userId: string,
-  patch: Partial<PublicUser>,
+  patch: PublicUser,
 ) {
   const ref = doc(db, "users", userId);
   await updateDoc(ref, patch);

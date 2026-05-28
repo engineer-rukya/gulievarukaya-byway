@@ -29,14 +29,14 @@ export const authAPI = {
     return snapshot.data();
   },
 
-createUserDoc: async (uid: string) => {
-  await setDoc(doc(db, "users", uid), {
-    uid,
-    name: "",
-    profession: "",
-    userImgUrl: "",
-  });
-},
+  createUserDoc: async (uid: string) => {
+    await setDoc(doc(db, "users", uid), {
+      uid,
+      name: "",
+      profession: "",
+      userImgUrl: "",
+    });
+  },
 
   subscribeAuth(callback: (user: User | null) => void) {
     return onAuthStateChanged(auth, callback);

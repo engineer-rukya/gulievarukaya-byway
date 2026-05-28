@@ -1,4 +1,4 @@
-import { useAppSelector } from "@/shared/hooks/hooks";
+import { useAppSelector } from "@/shared";
 import styles from "./CategoryCard.module.scss";
 
 export type CategoryProps = {

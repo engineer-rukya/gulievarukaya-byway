@@ -1,4 +1,4 @@
-import { seedDatabase } from "@/shared/api/database";
+import { seedDatabase } from "@/shared";
 import { categoryImgUrl } from "@/assets";
 
 const mockCategory = [

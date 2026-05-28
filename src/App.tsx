@@ -1,16 +1,9 @@
 import "./App.scss";
 import React from "react";
 import { useEffect } from "react";
-import { dateCategories } from "./entities/CategoryCard/model/dateCategories";
-import { dateCourses } from "./entities/CourseCard/model/dateCourses";
-import { useAppDispatch } from "@/shared/hooks/hooks";
-import { fetchCategories } from "./entities/CategoryCard/model/CategoryThunk";
-import { fetchCourses } from "./entities/CourseCard/model/CourseThunk";
-import { dateUsers } from "./entities/UserCard/model/dateUsers";
-import { fetchUsers } from "./entities/UserCard/model/UserThunk";
-import { initAuthListener } from "@/shared/store/auth/authThunks";
+import { dateCategories, dateCourses, fetchCourses, dateUsers, fetchUsers, fetchCategories } from "@/entities";
+import { useAppDispatch, initAuthListener } from "@/shared";
 import { AppRouter } from "./router/AppRouter";
-
 
 const App: React.FC = () => {
   const dispatch = useAppDispatch();
@@ -29,7 +22,7 @@ const App: React.FC = () => {
   }, [dispatch]);
 
   return (
-      <AppRouter />
+    <AppRouter />
   );
 };
 

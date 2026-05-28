@@ -2,7 +2,7 @@ import styles from "./Header.module.scss";
 import React, { useState } from "react";
 import { Search } from "@/entities";
 import { cartIcon, headerGroupIcon, avatarAuthUser, searchIcon } from "@/assets";
-import { useAppSelector } from "@/shared/hooks/hooks";
+import { useAppSelector } from "@/shared";
 
 type NavParam = {
   id: number;

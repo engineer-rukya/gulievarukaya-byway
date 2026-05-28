@@ -1,22 +1,20 @@
 import styles from "./SectionTopInstructor.module.scss";
 import { UserCard } from "@/entities"
-import { ButtonDefualt } from "@/shared";
-import { useAppSelector } from "@/shared/hooks/hooks";
-
+import { ButtonDefualt, useAppSelector } from "@/shared";
 
 export function SectionTopInstructor() {
     const { data: users, loading, error } = useAppSelector(
         (state) => state.users
     );
 
-    if (loading) return <div><p>Loading...</p></div>;
+    if (loading) return <p>Loading...</p>;
 
-    if (error) return <div><p>Error: {error}</p></div>;
+    if (error) return <p>Error: {error}</p>;
 
     if (!users || users.length === 0) {
-        return <div><p>Нет инструкторов</p></div>;
+        return <p>Нет инструкторов</p>;
     }
- 
+
     return (
         <section className={styles.instructors}>
             <div className={styles.titleBlock}>
