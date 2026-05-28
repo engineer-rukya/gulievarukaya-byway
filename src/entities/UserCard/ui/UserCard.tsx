@@ -1,7 +1,6 @@
 import styles from "./UserCard.module.scss";
-import { useAppSelector } from "@/shared/hooks/hooks";
-import {avatarAuthUser} from "@/assets";
-
+import { useAppSelector } from "@/shared";
+import { avatarAuthUser } from "@/assets";
 
 interface UserCardProps {
   uid: string;

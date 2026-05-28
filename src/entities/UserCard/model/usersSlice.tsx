@@ -1,6 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { fetchUsers, createUserThunk, restoreUsersThunk, removeUsersThunk,editUserThunk } from "./UserThunk";
-import { type User } from "@/shared/store/types";
+import { fetchUsers, createUserThunk, restoreUsersThunk, removeUsersThunk, editUserThunk } from "./UserThunk";
+import { type User } from "@/shared";
 
 interface UsersState {
     data: User[];
@@ -57,22 +57,22 @@ const usersSlice = createSlice({
             .addCase(removeUsersThunk.pending, (state) => {
                 state.loading = true;
                 state.error = null;
-            })  
-            .addCase(removeUsersThunk.fulfilled, (state) => {   
+            })
+            .addCase(removeUsersThunk.fulfilled, (state) => {
                 state.loading = false;
-            })  
-            .addCase(removeUsersThunk.rejected, (state, action) => {    
-                state.loading = false;  
+            })
+            .addCase(removeUsersThunk.rejected, (state, action) => {
+                state.loading = false;
                 state.error = action.error.message || "Unknown error occurred";
             })
             .addCase(editUserThunk.pending, (state) => {
                 state.loading = true;
                 state.error = null;
-            })  
-            .addCase(editUserThunk.fulfilled, (state) => {  
-                state.loading = false;  
-            })  
-            .addCase(editUserThunk.rejected, (state, action) => {       
+            })
+            .addCase(editUserThunk.fulfilled, (state) => {
+                state.loading = false;
+            })
+            .addCase(editUserThunk.rejected, (state, action) => {
                 state.loading = false;
                 state.error = action.error.message || "Unknown error occurred";
             })

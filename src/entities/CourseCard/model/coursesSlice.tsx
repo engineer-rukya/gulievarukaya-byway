@@ -1,6 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
 import { fetchCourses, restoreCoursesThunk, createCourseThunk, removeCoursesThunk, editCourseThunk } from "./CourseThunk";
-import { type Course } from "../../../shared/store/types";
+import { type Course } from "@/shared";
 
 interface CoursesState {
     data: Course[];

@@ -1,5 +1,5 @@
 import { avatarUser } from "@/assets";
-import { seedDatabase } from "@/shared/api/database";
+import { seedDatabase } from "@/shared";
 
 export const mockUserInstructors = [
   {

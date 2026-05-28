@@ -1,17 +1,8 @@
 import styles from './Profile.module.scss';
-import { NavMenu } from "@/widgets/NavMenu/NavMenu";
-import { useAppSelector } from "@/shared/hooks/hooks";
+import { NavMenu, Input, Select, Textarea, Header, Footer } from "@/widgets";
+import { useAppSelector, updateUserProfile, ButtonDefualt, useAppDispatch } from "@/shared";
 import { useState, useEffect } from "react";
-import { Input } from "@/widgets/Input/Input";
-import { UserCard } from "@/entities/UserCard/ui/UserCard";
-import { Select } from '@/widgets/Select/Select';
-import { ButtonDefualt } from "@/shared";
-import { Textarea } from "@/widgets/Textarea/Textarea";
-import { Header, Footer } from '@/widgets';
-import { updateUserProfile } from "@/shared/api/profileApi";
-import { fetchUsers } from "@/entities/UserCard/model/UserThunk";
-import { useAppDispatch } from "@/shared/hooks/hooks";
-
+import { fetchUsers, UserCard } from "@/entities";
 
 export function Profile() {
     const users = useAppSelector((state) => state.users.data);
@@ -27,7 +18,11 @@ export function Profile() {
     const [error, setError] = useState<string | null>(null);
     const uid = authUser?.uid ?? "";
     const profileUser = users?.find(u => u.uid === uid);
-
+    const labelMap: Partial<Record<"idle" | "loading" | "success" | "error", string>> = {
+        loading: "Saving...",
+        success: "Saved"
+    };
+    const buttonLabel = labelMap[status] || "Save changes";
 
     useEffect(() => {
         if (!profileUser) return;
@@ -152,14 +147,9 @@ export function Profile() {
                         <ButtonDefualt
                             onClick={handleSave}
                             className={styles.button}
-                            label={
-                                status === "loading"
-                                    ? "Saving..."
-                                    : status === "success"
-                                        ? "Saved"
-                                        : "Save changes"
-                            }
+                            label={buttonLabel}
                             disabled={status === "loading"}
+
                         />
                     </div>
                 </div>

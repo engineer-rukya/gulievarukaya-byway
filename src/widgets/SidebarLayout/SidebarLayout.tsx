@@ -13,7 +13,7 @@ export function CoursesLayout({ sidebar, children }: Props) {
           {sidebar}
         </aside>
       )}
-        {children}
+      {children}
     </div>
   );
 }

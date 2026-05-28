@@ -1,7 +1,6 @@
 import styles from "./SectionTopCourses.module.scss";
 import { CourseCard } from "@/entities";
-import { ButtonDefualt } from "@/shared";
-import { useAppSelector } from "@/shared/hooks/hooks";
+import { ButtonDefualt, useAppSelector } from "@/shared";
 
 type Props = {
   showTitle?: boolean;
@@ -10,12 +9,12 @@ type Props = {
 export function SectionTopCourses({ showTitle = true }: Props) {
   const { data: courses, loading, error } = useAppSelector((state) => state.courses);
 
-  if (loading) return <div><p>Loading...</p></div>;
+  if (loading) return <p>Loading...</p>;
 
-  if (error) return <div><p>Error: {error}</p></div>;
+  if (error) return <p>Error: {error}</p>;
 
   if (!courses || courses.length === 0) {
-    return <div><p>Нет курсов</p></div>;
+    return <p>Нет курсов</p>;
   }
   return (
     <section className={styles.courseSection}>

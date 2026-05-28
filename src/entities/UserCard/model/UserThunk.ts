@@ -1,6 +1,5 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { userAPI } from "@/shared/api/userAPI";
-import { type User } from "@/shared/store/types";
+import { userAPI, type User } from "@/shared";
 
 export const fetchUsers = createAsyncThunk<User[]>(
   "users/fetchUsers",

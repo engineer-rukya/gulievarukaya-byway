@@ -7,7 +7,7 @@ import {
   updateDoc,
 } from "firebase/firestore";
 import { db } from "../../firebaseDb";
-import { type Course } from "../store/types";
+import { type Course } from "@/shared";
 import { faker } from "@faker-js/faker";
 
 export const courseAPI = {

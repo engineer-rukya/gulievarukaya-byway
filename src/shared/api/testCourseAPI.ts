@@ -1,6 +1,6 @@
 import { collection, getDocs, deleteDoc, addDoc } from "firebase/firestore";
 import { db } from "../../firebaseDb";
-import { type TestCourse } from "../store/types";
+import { type TestCourse } from "@/shared";
 
 export const testCourseAPI = {
   fetchCourses: async (): Promise<TestCourse[]> => {

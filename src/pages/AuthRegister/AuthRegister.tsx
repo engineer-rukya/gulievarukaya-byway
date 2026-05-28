@@ -1,10 +1,8 @@
 import style from "./AuthRegister.module.scss"
-import { ButtonDefualt } from "@/shared"
 import { registerImg } from "@/assets"
 import { Header, Footer, InputField } from "@/widgets"
 import { useState } from "react"
-import { useAppDispatch, useAppSelector } from "@/shared/hooks/hooks"
-import { registerThunk } from "@/shared/store/auth/authThunks"
+import { useAppDispatch, useAppSelector, ButtonDefualt, registerThunk } from "@/shared"
 import { Navigate } from "react-router-dom"
 
 export function AuthRgister() {
@@ -45,7 +43,7 @@ export function AuthRgister() {
 
                     <InputField
                         label="Email"
-                        type="text"
+                        type="email"
                         placeholder="johndoe@example.com"
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}

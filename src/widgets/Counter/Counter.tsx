@@ -1,4 +1,4 @@
-import { useAppSelector, useAppDispatch } from '../../shared/hooks/hooks'
+import { useAppSelector, useAppDispatch } from '@/shared'
 import { decrement, increment } from './counterSlice'
 
 export function Counter() {
