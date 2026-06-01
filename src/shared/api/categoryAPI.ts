@@ -44,25 +44,21 @@ export const categoryAPI = {
         count: faker.number.int({ min: 1, max: 20 }),
         categoryImgUrl: faker.image.url(),
       },
-      ,
       {
         title: faker.commerce.department(),
         count: faker.number.int({ min: 1, max: 20 }),
         categoryImgUrl: faker.image.url(),
       },
-      ,
       {
         title: faker.commerce.department(),
         count: faker.number.int({ min: 1, max: 20 }),
         categoryImgUrl: faker.image.url(),
       },
-      ,
       {
         title: faker.commerce.department(),
         count: faker.number.int({ min: 1, max: 20 }),
         categoryImgUrl: faker.image.url(),
       },
-      ,
     ];
     const batch = writeBatch(db);
     mockCategory.forEach((item) => {

@@ -13,7 +13,6 @@ type SearchInputProps = Omit<
 
 export function SearchInput({
     onSearchClick,
-    onClearClick,
     onChange,
     placeholder = "Search",
     ...props

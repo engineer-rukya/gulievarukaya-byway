@@ -18,3 +18,4 @@ export { seedDatabase } from "./api/database";
 export { initAuthListener } from "./store/auth/authThunks";
 export type { TestCourse } from "./store/types";
 export type { TestUser } from "./store/types";
+export type { MockContextType } from "./store/types";

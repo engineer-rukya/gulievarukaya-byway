@@ -33,13 +33,13 @@
   flex-shrink: 0;
 }
 
-@media (max-width: var(--card-width-xxxl)) {
+@media (max-width: 1200px) {
   .courseCards {
     grid-template-columns: repeat(3, var(--card-width-l));
   }
 }
 
-@media (max-width: var(--card-width-xx-2)) {
+@media (max-width: 900px) {
   .courseCards {
     grid-template-columns: repeat(2, var(--card-width-l));
   }

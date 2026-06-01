@@ -1,43 +1,66 @@
 import styles from './Profile.module.scss';
 import { NavMenu, Input, Select, Textarea, Header, Footer } from "@/widgets";
 import { useAppSelector, updateUserProfile, ButtonDefualt, useAppDispatch } from "@/shared";
-import { useState, useEffect } from "react";
+import { useState, useMemo } from "react";
 import { fetchUsers, UserCard } from "@/entities";
+
+type FormState = {
+    name: string;
+    profession: string;
+    language: string;
+    description: string;
+    links: string;
+};
+
 
 export function Profile() {
     const users = useAppSelector((state) => state.users.data);
     const authUser = useAppSelector((state) => state.auth.user);
     const dispatch = useAppDispatch();
-    const [language, setLanguage] = useState("");
-    const [name, setName] = useState("");
-    const [profession, setProfession] = useState("");
-    const [links, setLinks] = useState("");
-    const [discription, setDiscription] = useState("");
+
+    const uid = authUser?.uid ?? "";
+    const profileUser = useMemo(
+        () => users?.find((u) => u.uid === uid),
+        [users, uid]
+    );
+
+    const [form, setForm] = useState<FormState>({
+        name: "",
+        profession: "",
+        language: "ru",
+        description: "",
+        links: ""
+    });
+
+
     const [status, setStatus] =
         useState<"idle" | "loading" | "success" | "error">("idle");
     const [error, setError] = useState<string | null>(null);
-    const uid = authUser?.uid ?? "";
-    const profileUser = users?.find(u => u.uid === uid);
     const labelMap: Partial<Record<"idle" | "loading" | "success" | "error", string>> = {
         loading: "Saving...",
         success: "Saved"
     };
     const buttonLabel = labelMap[status] || "Save changes";
 
-    useEffect(() => {
-        if (!profileUser) return;
-        setName(profileUser.name ?? "");
-        setProfession(profileUser.profession ?? "");
-        setLanguage(profileUser.language ?? "ru");
-        setDiscription(profileUser.description ?? "");
-        setLinks(profileUser.links ?? "");
-    }, [profileUser]);
+    if (profileUser && form.name === "") {
+        setForm({
+            name: profileUser.name ?? "",
+            profession: profileUser.profession ?? "",
+            language: profileUser.language ?? "ru",
+            description: profileUser.description ?? "",
+            links: profileUser.links ?? ""
+        });
+    }
+
     if (!authUser) {
         return <div>Не авторизован</div>;
     }
+
     if (!profileUser) {
         return <div>Загрузка профиля...</div>;
     }
+
+    const user = profileUser;
 
     const handleSave = async () => {
         setStatus("loading");
@@ -45,11 +68,11 @@ export function Profile() {
 
         try {
             await updateUserProfile(uid, {
-                name,
-                profession,
-                description: discription,
-                language,
-                links
+                name: form.name,
+                profession: form.profession,
+                description: form.description,
+                language: form.language,
+                links: form.links
             });
 
             await dispatch(fetchUsers());
@@ -60,7 +83,8 @@ export function Profile() {
                 setStatus("idle");
             }, 1500);
 
-        } catch (e) {
+        }
+        catch {
             setStatus("error");
             setError("Не удалось сохранить профиль");
         }
@@ -76,7 +100,7 @@ export function Profile() {
                 <div className={styles.profilePage}>
                     <div className={styles.userCard}>
 
-                        <UserCard uid={profileUser.uid} />
+                        <UserCard uid={user.uid} />
                         <NavMenu defaultActive={0}>
                             <NavMenu.List>
                                 <NavMenu.Item index={0}>Profile</NavMenu.Item>
@@ -93,32 +117,32 @@ export function Profile() {
                         <Input
                             id="name"
                             placeholder='Ronald Richards'
-                            value={name}
-                            onChange={(e) => setName(e.target.value)}
+                            value={form.name}
+                            onChange={(e) => setForm({ ...form, name: e.target.value })}
                         />
 
                         <label className={styles.label}>Headline</label>
                         <Input
                             id="profession"
                             placeholder='Web developer, UX/UI Designer, and Teacher'
-                            value={profession}
-                            onChange={(e) => setProfession(e.target.value)}
+                            value={form.profession}
+                            onChange={(e) => setForm({ ...form, profession: e.target.value })}
                         />
 
                         <Textarea
-                            id="discription"
+                            id="description"
                             placeholder='Tell us about yourself'
-                            value={discription}
-                            onChange={(e) => setDiscription(e.target.value)}
+                            value={form.description}
+                            onChange={(e) => setForm({ ...form, description: e.target.value })}
                         />
 
-                        <label className={styles.label}>Discription</label>
+                        <label className={styles.label}>Description</label>
 
 
                         <Select
                             placeholder="Выбери язык"
-                            value={language}
-                            onChange={setLanguage}
+                            value={form.language}
+                            onChange={(value) => setForm({ ...form, language: value })}
                             options={[
                                 { label: "Русский", value: "ru" },
                                 { label: "English", value: "en" },
@@ -129,21 +153,26 @@ export function Profile() {
                         <Input
                             id="Links"
                             placeholder='twitter.com/johndoe'
-                            value={links}
-                            onChange={(e) => setLinks(e.target.value)}
+                            value={form.links}
+                            onChange={(e) => setForm({ ...form, links: e.target.value })}
                         />
                         <Input
                             id="Links"
                             placeholder='instagram.com/johndoe'
-                            value={links}
-                            onChange={(e) => setLinks(e.target.value)}
+                            value={form.links}
+                            onChange={(e) => setForm({ ...form, links: e.target.value })}
                         />
                         <Input
                             id="Links"
                             placeholder='byway.com'
-                            value={links}
-                            onChange={(e) => setLinks(e.target.value)}
+                            value={form.links}
+                            onChange={(e) => setForm({ ...form, links: e.target.value })}
                         />
+                        {error && (
+                            <p className={styles.error}>
+                                {error}
+                            </p>
+                        )}
                         <ButtonDefualt
                             onClick={handleSave}
                             className={styles.button}

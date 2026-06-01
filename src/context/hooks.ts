@@ -1,10 +1,10 @@
 import { useContext } from "react";
-import { AppContext } from "./provider";
+import { AppContext } from "./AppContext";
 
-export function useAppContext() {
-  const context = useContext(AppContext);
-  if (!context) {
-    throw new Error("useAppContext must be used within an AppContext.Provider");
-  }
-  return context;
-}
+export const useAppContext = () => {
+  const ctx = useContext(AppContext);
+
+  if (!ctx) throw new Error("No provider");
+
+  return ctx;
+};

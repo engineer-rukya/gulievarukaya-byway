@@ -1,3 +1,9 @@
+import type { mockBecomeInstructor } from "@/shared";
+
+export type MockContextType = {
+  instructors: typeof mockBecomeInstructor;
+};
+
 export interface Category {
   id: string;
   title: string;

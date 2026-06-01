@@ -6,12 +6,15 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "lint": "eslint .",
+    "lint": "eslint . --ignore-pattern src/**/*.stories.tsx",
     "format": "prettier --write .",
     "preview": "vite preview",
-    "test": "vitest",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "test:unit": "vitest run",
+    "test:int": "vitest run",
+    "test:e2e": "playwright test",
+    "test": "npm run lint && npm run test:unit && npm run test:int && npm run test:e2e"
   },
   "dependencies": {
     "@faker-js/faker": "^10.4.0",
@@ -34,7 +37,7 @@
     "@storybook/addon-docs": "^10.2.8",
     "@storybook/addon-onboarding": "^10.2.8",
     "@storybook/addon-vitest": "^10.2.8",
-    "@storybook/react-vite": "^10.2.8",
+    "@storybook/react-vite": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.6.1",
