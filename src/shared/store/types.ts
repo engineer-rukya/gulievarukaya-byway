@@ -8,9 +8,9 @@ export interface Category {
 export interface Course {
   id: string;
   title: string;
-  discription: string;
+  discription?: string;
   price: number;
-  courseImgUrl: string;
+  courseImgUrl?: string;
 }
 
 export interface User {

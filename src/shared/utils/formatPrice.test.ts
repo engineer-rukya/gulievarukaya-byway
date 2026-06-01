@@ -1,0 +1,11 @@
+import { formatPrice } from "./formatPrice";
+
+describe("formatPrice", () => {
+  test("formats integer price", () => {
+    expect(formatPrice(1000)).toBe("1 000");
+  });
+
+  test("formats small numbers", () => {
+    expect(formatPrice(99)).toBe("99");
+  });
+});
