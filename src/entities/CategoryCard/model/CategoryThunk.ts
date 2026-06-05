@@ -1,5 +1,5 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { categoryAPI } from "@/shared";
+import { categoryAPI } from "@/entities";
 import { type Category } from "@/shared";
 
 export const fetchCategories = createAsyncThunk<Category[]>(

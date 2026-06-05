@@ -1,17 +1,14 @@
 import styles from "./CoursesList.module.scss";
 import {
-    Header,
     SectionTopCourses,
     SectionTopInstructor,
     CoursesLayout,
-    Footer,
     Menu
 } from "@/widgets"
 
 function CoursesList() {
     return (
         <>
-            <Header />
             <main className={styles.main}>
                 <h2 className={styles.title}>All courses</h2>
                 <CoursesLayout sidebar={<Menu />}>
@@ -20,7 +17,6 @@ function CoursesList() {
                 <SectionTopInstructor />
                 <SectionTopCourses />
             </main>
-            <Footer />
         </>
     );
 }

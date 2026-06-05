@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { CategoryCard } from "./CategoryCard";
+import { CategoryCard } from "../components/CategoryCard";
 import { Provider } from "react-redux";
 import { store } from "@/app/store";
 

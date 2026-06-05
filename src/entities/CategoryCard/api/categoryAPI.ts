@@ -6,7 +6,7 @@ import {
   writeBatch,
   updateDoc,
 } from "firebase/firestore";
-import { db } from "../../firebaseDb";
+import { db } from "../../../firebaseDb";
 import { type Category } from "@/shared";
 import { faker } from "@faker-js/faker";
 

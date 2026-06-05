@@ -1,6 +1,6 @@
 import style from "./AuthRegister.module.scss"
 import { registerImg } from "@/assets"
-import { Header, Footer, InputField } from "@/widgets"
+import { InputField } from "@/widgets"
 import { useState } from "react"
 import { useAppDispatch, useAppSelector, ButtonDefualt, registerThunk } from "@/shared"
 import { Navigate } from "react-router-dom"
@@ -26,7 +26,6 @@ export function AuthRgister() {
     };
     return (
         <>
-            <Header />
             <section className={style.rgisterSection}>
                 <img className={style.registerImg} src={registerImg} alt="registerImg" />
 
@@ -64,7 +63,6 @@ export function AuthRgister() {
                     />
                 </div>
             </section>
-            <Footer />
         </>
     )
 }

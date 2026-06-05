@@ -1,4 +1,4 @@
-import styles from "./CourseCard.module.scss";
+import styles from "../ui/CourseCard.module.scss";
 import { useAppSelector } from "@/shared";
 
 

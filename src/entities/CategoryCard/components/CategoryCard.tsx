@@ -1,5 +1,5 @@
 import { useAppSelector } from "@/shared";
-import styles from "./CategoryCard.module.scss";
+import styles from "../ui/CategoryCard.module.scss";
 
 export type CategoryProps = {
   id: string;

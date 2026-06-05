@@ -1,4 +1,4 @@
-import styles from "./UserCard.module.scss";
+import styles from "../ui/UserCard.module.scss";
 import { useAppSelector } from "@/shared";
 import { avatarAuthUser } from "@/assets";
 

@@ -1,6 +1,6 @@
 import style from "./AuthLogin.module.scss"
 import { loginImg } from "@/assets"
-import { Header, Footer, InputField } from "@/widgets"
+import { InputField } from "@/widgets"
 import { useState } from "react"
 import { useAppDispatch, useAppSelector, ButtonDefualt, loginThunk } from "@/shared"
 import { Navigate } from "react-router-dom"
@@ -19,8 +19,6 @@ export function AuthLogin() {
 
     return (
         <>
-            <Header />
-
             <section className={style.loginSection}>
                 <div className={style.content}>
                     <h1 className={style.title}>Log in to your account</h1>
@@ -50,8 +48,6 @@ export function AuthLogin() {
 
                 <img className={style.loginImg} src={loginImg} alt="loginImg" />
             </section>
-
-            <Footer />
         </>
     )
 }

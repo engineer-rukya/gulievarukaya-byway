@@ -6,7 +6,7 @@ import {
   updateDoc,
   setDoc,
 } from "firebase/firestore";
-import { db } from "../../firebaseDb";
+import { db } from "../../../firebaseDb";
 import { type User } from "@/shared";
 import { faker } from "@faker-js/faker";
 

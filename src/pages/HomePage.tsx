@@ -1,18 +1,15 @@
 import styles from "./HomePage.module.scss";
 import {
-  Header,
   SectionHero,
   SectionStats,
   SectionTopCategory,
   SectionTopCourses,
   SectionTopInstructor,
   SectionBecomeInstructor,
-  Footer,
 } from "@/widgets"
 function HomePage() {
   return (
     <>
-      <Header />
       <main className={styles.main}>
         <SectionHero />
         <div className={styles.containers}>
@@ -23,7 +20,6 @@ function HomePage() {
         </div>
         <SectionBecomeInstructor />
       </main>
-      <Footer />
     </>
   );
 }

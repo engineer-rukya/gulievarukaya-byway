@@ -1,5 +1,5 @@
 import styles from './Profile.module.scss';
-import { NavMenu, Input, Select, Textarea, Header, Footer } from "@/widgets";
+import { NavMenu, Input, Select, Textarea } from "@/widgets";
 import { useAppSelector, updateUserProfile, ButtonDefualt, useAppDispatch } from "@/shared";
 import { useState, useMemo } from "react";
 import { fetchUsers, UserCard } from "@/entities";
@@ -92,7 +92,6 @@ export function Profile() {
 
     return (
         <>
-            <Header />
             <main className={styles.main}>
                 <div className={styles.titleBlock}>
                     <h1 className={styles.title}>My Profile</h1>
@@ -184,7 +183,6 @@ export function Profile() {
                 </div>
 
             </main>
-            <Footer />
         </>
     );
 }

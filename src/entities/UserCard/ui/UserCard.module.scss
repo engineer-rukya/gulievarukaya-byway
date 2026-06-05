@@ -39,8 +39,8 @@
 }
 
 .grayCircle {
-  width: 100px;
-  height: 100px;
-  background-color: #808080;
+  width: var(--layout-width-xs-2);
+  height: var(--layout-height-m);
+  background-color: var(--gray__color);
   border-radius: 50%;
 }
