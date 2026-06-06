@@ -29,10 +29,12 @@ export const authAPI = {
     return snapshot.data();
   },
 
-  async createUserDoc(user: User) {
-    await setDoc(doc(db, "users", user.uid), {
-      email: user.email,
-      uid: user.uid,
+  createUserDoc: async (uid: string) => {
+    await setDoc(doc(db, "users", uid), {
+      uid,
+      name: "",
+      profession: "",
+      userImgUrl: "",
     });
   },
 

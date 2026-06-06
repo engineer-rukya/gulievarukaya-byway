@@ -1,6 +1,6 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { courseAPI } from "@/shared/api/courseAPI";
-import { type Course } from "@/shared/store/types";
+import { courseAPI } from "@/shared";
+import { type Course } from "@/shared";
 
 export const fetchCourses = createAsyncThunk<Course[]>(
   "courses/fetchCourses",

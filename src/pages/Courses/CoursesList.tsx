@@ -15,7 +15,7 @@ function CoursesList() {
             <main className={styles.main}>
                 <h2 className={styles.title}>All courses</h2>
                 <CoursesLayout sidebar={<Menu />}>
-                <SectionTopCourses showTitle={false} />
+                    <SectionTopCourses showTitle={false} />
                 </CoursesLayout>
                 <SectionTopInstructor />
                 <SectionTopCourses />

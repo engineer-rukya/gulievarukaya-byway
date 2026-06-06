@@ -1,5 +1,5 @@
 import styles from "./CourseCard.module.scss";
-import { useAppSelector } from "@/shared/hooks/hooks";
+import { useAppSelector } from "@/shared";
 
 
 interface CourseCardProps {

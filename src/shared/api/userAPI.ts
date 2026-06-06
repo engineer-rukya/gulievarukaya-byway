@@ -1,24 +1,28 @@
 import {
   collection,
   getDocs,
-  addDoc,
   doc,
   writeBatch,
   updateDoc,
+  setDoc,
 } from "firebase/firestore";
 import { db } from "../../firebaseDb";
-import { type User } from "../store/types";
+import { type User } from "@/shared";
 import { faker } from "@faker-js/faker";
 
 export const userAPI = {
   fetchUsers: async (): Promise<User[]> => {
     const snapshot = await getDocs(collection(db, "users"));
 
-    return snapshot.docs.map((doc) => ({
-      id: doc.id,
-      ...(doc.data() as Omit<User, "id">),
-    }));
+    return snapshot.docs.map((doc) => {
+      const data = doc.data() as Omit<User, "uid">;
+      return {
+        uid: doc.id,
+        ...data,
+      };
+    });
   },
+
   removeUser: async (): Promise<void> => {
     const snapshot = await getDocs(collection(db, "users"));
     const batch = writeBatch(db);
@@ -29,38 +33,40 @@ export const userAPI = {
   },
   restoreUser: async (): Promise<void> => {
     const snapshot = await getDocs(collection(db, "users"));
+
     if (!snapshot.empty) {
       console.log("Already seeded, skipping...");
       return;
     }
-    const mockUsers = [
+    const mockUsers: User[] = [
       {
-        name: faker.person.fullName(),
-        profession: faker.person.jobTitle(),
-        userImgUrl: faker.image.avatar(),
-      },
-      {
+        uid: "user1",
         name: faker.person.fullName(),
         profession: faker.person.jobTitle(),
         userImgUrl: faker.image.avatar(),
       },
     ];
     const batch = writeBatch(db);
-    mockUsers.forEach((item) => {
-      const docRef = doc(collection(db, "users"));
-      batch.set(docRef, item);
+
+    mockUsers.forEach((user) => {
+      const ref = doc(db, "users", user.uid);
+      batch.set(ref, user);
     });
+
     await batch.commit();
   },
-  createUser: async (): Promise<void> => {
-    const user = {
+
+  createUser: async (uid: string): Promise<void> => {
+    const user: User = {
+      uid,
       name: faker.person.fullName(),
       profession: faker.person.jobTitle(),
       userImgUrl: faker.image.avatar(),
     };
 
-    await addDoc(collection(db, "users"), user);
+    await setDoc(doc(db, "users", uid), user);
   },
+
   editUser: async (): Promise<void> => {
     const snapshot = await getDocs(collection(db, "users"));
     if (snapshot.empty) return;
@@ -74,8 +80,9 @@ export const userAPI = {
       userImgUrl: faker.image.avatar(),
     };
 
-    const docRef = doc(db, "users", randomDoc.id);
-
-    await updateDoc(docRef, updatedUser);
+    await updateDoc(doc(db, "users", randomDoc.id), updatedUser);
+  },
+  updateUser: async (uid: string, data: Partial<User>) => {
+    await updateDoc(doc(db, "users", uid), data);
   },
 };

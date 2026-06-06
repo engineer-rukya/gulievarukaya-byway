@@ -1,14 +1,14 @@
 import styles from "./UserCard.module.scss";
-import { useAppSelector } from "@/shared/hooks/hooks";
-
+import { useAppSelector } from "@/shared";
+import { avatarAuthUser } from "@/assets";
 
 interface UserCardProps {
-  id: string;
+  uid: string;
 }
 
-export function UserCard({ id }: UserCardProps) {
+export function UserCard({ uid }: UserCardProps) {
   const users = useAppSelector((state) => state.users.data);
-  const user = users.find(u => u.id === id);
+  const user = users.find(u => u.uid === uid);
   const loading = useAppSelector((state) => state.users.loading);
 
   if (loading) {
@@ -26,7 +26,7 @@ export function UserCard({ id }: UserCardProps) {
   return (
     <div className={styles.userCadr}>
       <img
-        src={user.userImgUrl}
+        src={user.userImgUrl ? user.userImgUrl : avatarAuthUser}
         alt="Аватар преподавателя"
         className={styles.userImg}
       />

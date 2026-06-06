@@ -14,12 +14,14 @@ export interface Course {
 }
 
 export interface User {
-  id: string;
+  uid: string;
   name: string;
   profession: string;
   userImgUrl: string;
+  description?: string;
+  language?: string;
+  links?: string;
 }
-
 
 export interface TestUser {
   id: string;
@@ -33,4 +35,3 @@ export interface TestCourse {
   description: string;
   price: number;
 }
-

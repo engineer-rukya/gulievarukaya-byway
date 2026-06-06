@@ -14,6 +14,13 @@ export { default as girl } from "./girl.png";
 export { default as downChevron } from "./icon/down-chevron.svg";
 export { default as registerImg } from "./registerImg.png";
 export { default as loginImg } from "./loginImg.png";
+export { default as plusIcon } from "./icon/plus.svg";
+export { default as closeIcon } from "./icon/close.svg";
+export { default as searchIconBlack } from "./icon/vector.svg";
+
+
+
+
 
 
 

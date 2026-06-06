@@ -26,7 +26,7 @@ const meta: Meta<typeof UserCard> = {
   },
 
   argTypes: {
-    id: {
+    uid: {
       control: "number",
       description: "ID of the user from context",
     },
@@ -39,7 +39,7 @@ type Story = StoryObj<typeof UserCard>;
 
 export const Default: Story = {
   args: {
-    id: "1",
+    uid: "1",
   },
 };
 

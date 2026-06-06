@@ -1,14 +1,21 @@
 import styles from "./SectionTopCourses.module.scss";
 import { CourseCard } from "@/entities";
-import { ButtonDefualt } from "@/shared";
-import { useAppSelector } from "@/shared/hooks/hooks";
+import { ButtonDefualt, useAppSelector } from "@/shared";
 
 type Props = {
   showTitle?: boolean;
 };
 
 export function SectionTopCourses({ showTitle = true }: Props) {
-  const courses = useAppSelector((state) => state.courses.data);
+  const { data: courses, loading, error } = useAppSelector((state) => state.courses);
+
+  if (loading) return <p>Loading...</p>;
+
+  if (error) return <p>Error: {error}</p>;
+
+  if (!courses || courses.length === 0) {
+    return <p>Нет курсов</p>;
+  }
   return (
     <section className={styles.courseSection}>
       {showTitle && (

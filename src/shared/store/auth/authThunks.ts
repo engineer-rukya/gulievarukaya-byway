@@ -1,14 +1,17 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { authAPI } from "@/shared/api/authAPI";
+import { authAPI } from "@/shared";
 
 export const registerThunk = createAsyncThunk(
   "auth/register",
   async ({ email, password }: any) => {
     const user = await authAPI.register(email, password);
-    await authAPI.createUserDoc(user);
+
+    await authAPI.createUserDoc(user.uid);
+
     return { uid: user.uid, email: user.email };
   },
 );
+
 export const loginThunk = createAsyncThunk(
   "auth/login",
   async ({ email, password }: any) => {
