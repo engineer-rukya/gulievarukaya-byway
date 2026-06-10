@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { SectionTopCourses } from "./SectionTopCourses";
 import { MockContextProvider } from "@/context/provider";
 

@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { StatsCard } from "./StatsCard";
 
 const meta: Meta<typeof StatsCard> = {

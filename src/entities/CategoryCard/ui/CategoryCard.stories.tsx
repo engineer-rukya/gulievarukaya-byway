@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { CategoryCard } from "../components/CategoryCard";
 import { Provider } from "react-redux";
 import { store } from "@/app/store";
