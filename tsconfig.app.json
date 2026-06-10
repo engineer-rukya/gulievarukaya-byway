@@ -32,5 +32,5 @@
     "noUncheckedSideEffectImports": true
   },
   
-  "include": ["src", "src/firebaseDb.ts"]
+  "include": ["src", "src/firebaseDb.ts", "public/assets", "src/assets/index.ts"]
 }

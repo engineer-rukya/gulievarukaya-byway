@@ -1,4 +1,4 @@
-export { default as coverImg } from "./cover.png";
+// export { default as coverImg } from "./cover.png";
 export { default as studentsImg } from "./students.png";
 export { default as avatarUser } from "./avatar.png";
 export { default as avatarAuthUser } from "./avatarAuthUser.png";
