@@ -1,7 +1,7 @@
 import { seedDatabase } from "@/shared";
 import { categoryImgUrl } from "@/assets";
 
-const mockCategory = [
+export const mockCategory = [
   { title: "Astrology", count: 11, categoryImgUrl },
   { title: "Development", count: 12, categoryImgUrl },
   { title: "Marketing", count: 13, categoryImgUrl },

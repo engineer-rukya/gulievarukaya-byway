@@ -1,21 +1,11 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
+import type { Meta } from "@storybook/react-vite";
 import { CategoryCard } from "../components/CategoryCard";
-import { Provider } from "react-redux";
-import { store } from "@/app/store";
+import { categoryImgUrl } from "@/assets";
 
 const meta: Meta<typeof CategoryCard> = {
   title: "Entities/CategoryCard",
   component: CategoryCard,
   tags: ["autodocs"],
-
-  decorators: [
-    (Story) => (
-      <Provider store={store}>
-        <Story />
-      </Provider>
-    ),
-  ],
-
 
   parameters: {
     layout: "centered",
@@ -35,10 +25,12 @@ const meta: Meta<typeof CategoryCard> = {
 };
 
 export default meta;
-type Story = StoryObj<typeof CategoryCard>;
 
-export const Default: Story = {
+export const Default = {
   args: {
     id: "1",
+    title: "Development",
+    count: 12,
+    categoryImgUrl: categoryImgUrl,
   },
 };
