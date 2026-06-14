@@ -1,4 +1,3 @@
-// export { default as coverImg } from "./cover.png";
 export { default as studentsImg } from "./students.png";
 export { default as avatarUser } from "./avatar.png";
 export { default as avatarAuthUser } from "./avatarAuthUser.png";
@@ -17,10 +16,3 @@ export { default as loginImg } from "./loginImg.png";
 export { default as plusIcon } from "./icon/plus.svg";
 export { default as closeIcon } from "./icon/close.svg";
 export { default as searchIconBlack } from "./icon/vector.svg";
-
-
-
-
-
-
-
