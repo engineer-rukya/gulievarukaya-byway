@@ -13,6 +13,7 @@ install:
   stage: install
   script:
     - npm ci
+    - npx playwright install --with-deps
 
 lint_unit_int:
   stage: test
@@ -36,8 +37,6 @@ e2e:
   dependencies:
     - build
   script:
-    - npx playwright install --with-deps
-
     - npm run preview &
 
     - npx wait-on http://localhost:4173
