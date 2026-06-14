@@ -1,28 +1,45 @@
 stages:
-  - check
+  - install
+  - test
   - build
+  - e2e
   - deploy
 
+cache:
+  paths:
+    - node_modules/
+
 install:
-  stage: check
+  stage: install
   script:
     - npm ci
-    - npx playwright install --with-deps
+
+lint_unit_int:
+  stage: test
+  dependencies:
+    - install
+  script:
     - npm run lint
-    - npm run test
+    - npm run test:unit
+    - npm run test:int
 
 build:
   stage: build
+  dependencies:
+    - install
   script:
-    - npm ci
     - npm run build
 
-pages:
-  stage: deploy
+e2e:
+  stage: e2e
+  image: mcr.microsoft.com/playwright:v1.45.0-jammy
+  dependencies:
+    - build
   script:
-    - mv build public
-  artifacts:
-    paths:
-      - public
-  only:
-    - main
+    - npx playwright install --with-deps
+
+    - npm run preview &
+
+    - npx wait-on http://localhost:4173
+
+    - npx playwright test
