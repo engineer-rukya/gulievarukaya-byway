@@ -11,6 +11,7 @@ cache:
 
 install:
   stage: install
+  image: node:22
   script:
     - npm ci
     - npx playwright install --with-deps
@@ -32,15 +33,16 @@ build:
     - npm run build
   artifacts:
     paths:
-      - dist  
+      - dist
 
 e2e:
   stage: e2e
-  image: mcr.microsoft.com/playwright:v1.45.0-jammy
+  image: mcr.microsoft.com/playwright:v1.49.0-jammy
   dependencies:
     - build
   script:
-    - npm ci   
+    - node -v
+    - npm ci
     - npm run preview &
     - npx wait-on http://localhost:4173
     - npx playwright test
