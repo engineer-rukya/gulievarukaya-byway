@@ -27,6 +27,9 @@ export default defineConfig({
     },
   },
   test: {
+    globals: true,
+    setupFiles: [".storybook/vitest.setup.ts"],
+    css: true,
     projects: [
       {
         extends: true,
@@ -38,6 +41,7 @@ export default defineConfig({
           }),
         ],
         test: {
+          environment: "jsdom",
           name: "storybook",
           browser: {
             enabled: true,

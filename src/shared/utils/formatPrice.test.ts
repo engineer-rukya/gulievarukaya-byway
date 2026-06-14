@@ -1,4 +1,5 @@
 import { formatPrice } from "./formatPrice";
+import { describe, test, expect } from "vitest";
 
 describe("formatPrice", () => {
   test("formats integer price", () => {

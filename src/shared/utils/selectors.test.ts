@@ -1,4 +1,5 @@
 import { selectCourseById } from "./selectors";
+import { describe, test, expect } from "vitest";
 
 const mockState = {
   courses: {

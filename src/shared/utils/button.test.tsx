@@ -1,6 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, test, expect } from "vitest";
 import { ButtonDefualt } from "@/shared";
+import "@testing-library/jest-dom";
 
 describe("ButtonDefault", () => {
     test("renders label", () => {
