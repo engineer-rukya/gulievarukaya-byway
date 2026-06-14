@@ -3,7 +3,7 @@ export { default as avatarUser } from "./avatar.png";
 export { default as avatarAuthUser } from "./avatarAuthUser.png";
 export { default as womenImg } from "./women.png";
 export { default as menImg } from "./men.png";
-export { default as bywayIcon } from "./icon/byway.svg";
+export { default as bywayIcon } from "./icon/byway1.svg";
 export { default as cartIcon } from "./icon/cart.svg";
 export { default as chevronRightIcon } from "./icon/chevron-right.svg";
 export { default as searchIcon } from "./icon/search.svg";
