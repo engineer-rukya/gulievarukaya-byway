@@ -2,7 +2,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
-import "@testing-library/jest-dom/vitest";
 
 export default defineConfig({
   plugins: [
