@@ -30,6 +30,9 @@ build:
     - install
   script:
     - npm run build
+  artifacts:
+    paths:
+      - dist  
 
 e2e:
   stage: e2e
@@ -37,8 +40,7 @@ e2e:
   dependencies:
     - build
   script:
+    - npm ci   
     - npm run preview &
-
     - npx wait-on http://localhost:4173
-
     - npx playwright test
