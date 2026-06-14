@@ -15,4 +15,4 @@ export { default as registerImg } from "./registerImg.png";
 export { default as loginImg } from "./loginImg.png";
 export { default as plusIcon } from "./icon/plus.svg";
 export { default as closeIcon } from "./icon/close.svg";
-export { default as searchIconBlack } from "./icon/vector.svg";
+export { default as searchIconBlack } from "./icon/vector1.svg";
