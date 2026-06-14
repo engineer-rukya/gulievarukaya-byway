@@ -18,6 +18,9 @@ type Story = StoryObj<typeof Select>;
 export const Default: Story = {
     args: {
         placeholder: "Choose a coin",
+        options: [
+            { value: "btc", label: "Bitcoin" },
+            { value: "eth", label: "Ethereum" },
+        ],
     },
 };
-
