@@ -37,7 +37,7 @@ build:
 
 e2e:
   stage: e2e
-  image: mcr.microsoft.com/playwright:v1.60.0-node-22
+  image: mcr.microsoft.com/playwright:latest
   dependencies:
     - build
     - install
