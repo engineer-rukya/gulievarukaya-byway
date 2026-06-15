@@ -37,7 +37,7 @@ build:
 
 e2e:
   stage: e2e
-  image: mcr.microsoft.com/playwright:latest
+  image: mcr.microsoft.com/playwright:v1.60.0-node-22
   dependencies:
     - build
     - install
@@ -48,4 +48,5 @@ e2e:
     - apt-get install -y nodejs
     - node -v
     - npm run preview -- --host 0.0.0.0 &
+    - sleep 10
     - npx playwright test
