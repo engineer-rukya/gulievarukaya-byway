@@ -37,16 +37,11 @@ build:
 
 e2e:
   stage: e2e
-  image: mcr.microsoft.com/playwright:latest
+  image: mcr.microsoft.com/playwright:v1.60.0-jammy
   dependencies:
     - build
-    - install
   script:
-    - apt-get update
-    - apt-get install -y curl
-    - curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
-    - apt-get install -y nodejs
-    - node -v
+    - npm ci
     - npm run preview -- --host 0.0.0.0 &
-    - sleep 10
+    - npx wait-on http://localhost:4173
     - npx playwright test
