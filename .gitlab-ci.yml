@@ -47,6 +47,5 @@ e2e:
     - curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
     - apt-get install -y nodejs
     - node -v
-    - npm run preview &
-    - npx wait-on http://localhost:4173
+    - npm run preview -- --host 0.0.0.0 &
     - npx playwright test
