@@ -37,9 +37,10 @@ build:
 
 e2e:
   stage: e2e
-  image: mcr.microsoft.com/playwright:v1.49.0-jammy
+  image: mcr.microsoft.com/playwright:latest
   dependencies:
     - build
+    - install
   script:
     - node -v
     - npm run preview &
