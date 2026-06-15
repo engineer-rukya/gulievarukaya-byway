@@ -5,13 +5,14 @@ stages:
   - e2e
   - deploy
 
+image: node:22.17-bullseye
+
 cache:
   paths:
     - node_modules/
 
 install:
   stage: install
-  image: node:22.12
   script:
     - npm ci
     - npx playwright install --with-deps
