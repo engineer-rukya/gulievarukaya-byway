@@ -11,7 +11,6 @@ cache:
 
 install:
   stage: install
-  image: node:22
   script:
     - npm ci
     - npx playwright install --with-deps
