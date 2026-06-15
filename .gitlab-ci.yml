@@ -42,6 +42,10 @@ e2e:
     - build
     - install
   script:
+    - apt-get update
+    - apt-get install -y curl
+    - curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+    - apt-get install -y nodejs
     - node -v
     - npm run preview &
     - npx wait-on http://localhost:4173
