@@ -1,8 +1,7 @@
 import style from "./AuthRegister.module.scss"
 import { registerImg } from "@/assets"
-import { InputField } from "@/widgets"
 import { useState } from "react"
-import { useAppDispatch, useAppSelector, ButtonDefualt, registerThunk } from "@/shared"
+import { useAppDispatch, InputField, useAppSelector, Button, registerThunk } from "@/shared"
 import { Navigate } from "react-router-dom"
 
 export function AuthRgister() {
@@ -56,7 +55,7 @@ export function AuthRgister() {
                         onChange={(e) => setPassword(e.target.value)}
                     />
 
-                    <ButtonDefualt
+                    <Button
                         onClick={handleRegister}
                         className={style.button}
                         label="Create account"

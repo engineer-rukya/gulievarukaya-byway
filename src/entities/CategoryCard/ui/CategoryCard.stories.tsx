@@ -1,5 +1,5 @@
 import type { Meta } from "@storybook/react-vite";
-import { CategoryCard } from "../components/CategoryCard";
+import { CategoryCard } from "./CategoryCard";
 import { categoryImgUrl } from "@/assets";
 
 const meta: Meta<typeof CategoryCard> = {

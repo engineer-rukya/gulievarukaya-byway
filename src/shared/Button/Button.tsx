@@ -11,7 +11,7 @@ export type ButtonPropsDefoult = {
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
 
-export const ButtonDefualt: React.FC<ButtonPropsDefoult> = ({ label, herf, className, ...rest }) => (
+export const Button: React.FC<ButtonPropsDefoult> = ({ label, herf, className, ...rest }) => (
   <a href={herf}><button className={`${styles.button} ${className ?? ""}`} {...rest}>
     <p className={styles.label}>{label}</p>
     <img className={styles.icon} src={chevronRightIcon} alt="" />

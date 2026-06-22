@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { UserCard } from "../components/UserCard";
+import { UserCard } from "./UserCard";
 import { Provider } from "react-redux";
 import { store } from "@/app/store";
 

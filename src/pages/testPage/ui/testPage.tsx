@@ -1,7 +1,7 @@
 import { useAppDispatch } from "@/shared";
-import { loginThunk, logoutThunk, registerThunk } from "@/shared";
+import { loginThunk, logoutThunk, registerThunk, Input, Select, FileInput, SearchInput } from "@/shared";
 import style from "./testPage.module.scss";
-import { NavMenu, Input, Select, FileInput, SearchInput } from "@/widgets";
+import { NavMenu } from "@/widgets";
 import { useState } from "react";
 
 export function TestPage() {

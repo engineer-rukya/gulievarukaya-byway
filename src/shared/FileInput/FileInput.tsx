@@ -1,5 +1,5 @@
 import React, { useRef, useState } from "react";
-import { Input } from "@/widgets";
+import { Input } from "@/shared";
 import { plusIcon, closeIcon } from "@/assets";
 import styles from "./FileInput.module.scss"
 

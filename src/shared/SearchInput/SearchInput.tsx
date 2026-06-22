@@ -1,5 +1,5 @@
 import React from "react";
-import { Input } from "@/widgets";
+import { Input } from "@/shared";
 import { searchIconBlack } from "@/assets";
 import styles from "./SearchInput.module.scss"
 

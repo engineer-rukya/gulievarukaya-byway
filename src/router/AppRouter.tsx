@@ -2,8 +2,8 @@ import React from "react";
 
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
-import { TestPage } from "@/pages/testPage/ui/testPage";
-import { PageLayout } from "@/layouts/PageLayout/PageLayout";
+import { TestPage } from "@/pages/";
+import { PageLayout } from "@/layouts/";
 
 const HomePage = React.lazy(() => import('../pages/HomePage'));
 const CoursesList = React.lazy(() => import('../pages/Courses/CoursesList'));

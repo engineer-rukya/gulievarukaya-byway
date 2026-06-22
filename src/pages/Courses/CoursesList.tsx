@@ -2,9 +2,9 @@ import styles from "./CoursesList.module.scss";
 import {
     SectionTopCourses,
     SectionTopInstructor,
-    CoursesLayout,
     Menu
 } from "@/widgets"
+import { CoursesLayout } from "@/shared";
 
 function CoursesList() {
     return (

@@ -1,5 +1,5 @@
 import styles from "./SectionHero.module.scss";
-import { ButtonDefualt } from "@/shared";
+import { Button } from "@/shared";
 import { studentsImg } from "@/assets"
 
 
@@ -33,7 +33,7 @@ export function SectionHero() {
           <p className={styles.title}>{sectionHeroParams.title}</p>
           <p className={styles.text}>{sectionHeroParams.text}</p>
         </div>
-        <ButtonDefualt herf="#" label="Start your instructor journey" />
+        <Button herf="#" label="Start your instructor journey" />
       </div>
 
       {sectionHeroParams.images.map((image) => (

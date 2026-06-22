@@ -1,4 +1,4 @@
-export { ButtonDefualt } from "./Button/Button";
+export { Button } from "./Button/Button";
 export { ButtonDownChevron } from "./Button/Button";
 export { mockBecomeInstructor } from "./mocks/instructor";
 export { useAppDispatch, useAppSelector } from "./hooks/hooks";
@@ -16,3 +16,11 @@ export { initAuthListener } from "./store/auth/authThunks";
 export type { TestCourse } from "./store/types";
 export type { TestUser } from "./store/types";
 export type { MockContextType } from "./store/types";
+export { Select } from "./Select/Select";
+export { Input } from "./Input/Input";
+export { FileInput } from "./FileInput/FileInput";
+export { SearchInput } from "./SearchInput/SearchInput";
+export { Textarea } from "./Textarea/Textarea";
+export { InputField } from "./InputField/InputField";
+export { CoursesLayout } from "./SidebarLayout/SidebarLayout";
+export { authReducer } from "./store/auth/authSlice";

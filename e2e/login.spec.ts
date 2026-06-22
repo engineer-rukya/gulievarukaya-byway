@@ -1,15 +1,18 @@
 import { test, expect } from "@playwright/test";
 
 test("login works", async ({ page }) => {
-  await page.goto("http://localhost:5173/auth/login");
+  await page.goto("/auth/login");
 
-  await expect(page.locator('input[type="email"]')).toBeVisible();
-  await expect(page.locator('input[type="password"]')).toBeVisible();
+  const emailInput = page.getByLabel(/email/i);
+  const passwordInput = page.getByLabel(/password/i);
 
-  await page.locator('input[type="email"]').fill("test@test.com");
-  await page.locator('input[type="password"]').fill("123456");
+  await expect(emailInput).toBeVisible();
+  await expect(passwordInput).toBeVisible();
+
+  await emailInput.fill("test@test.com");
+  await passwordInput.fill("123456");
 
   await page.getByRole("button", { name: /sign in/i }).click();
-  await page.pause();
-  await expect(page).toHaveURL("http://localhost:5173/");
+
+  await expect(page).toHaveURL("/");
 });

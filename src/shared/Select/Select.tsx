@@ -1,6 +1,6 @@
 import styles from "./Select.module.scss";
 import { downChevron } from "@/assets";
-import { Input } from "@/widgets";
+import { Input } from "@/shared";
 
 type Option = {
     label: string;

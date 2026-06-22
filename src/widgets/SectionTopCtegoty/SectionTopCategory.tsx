@@ -1,6 +1,6 @@
 import styles from "./SectionTopCategory.module.scss"
 import { CategoryCard } from "@/entities"
-import { ButtonDefualt, useAppSelector } from "@/shared";
+import { Button, useAppSelector } from "@/shared";
 
 export function SectionTopCategory() {
   const { data: categories, loading, error } = useAppSelector(
@@ -18,7 +18,7 @@ export function SectionTopCategory() {
     <section className={styles.categorySection}>
       <div className={styles.titleBlock}>
         <h2 className={styles.label}>Top Categories</h2>
-        <ButtonDefualt herf="#" label="See all" onClick={() => console.log("See all categories clicked")} />
+        <Button herf="#" label="See all" onClick={() => console.log("See all categories clicked")} />
       </div>
       <div className={styles.categoryCadrs}>
         {categories.map((catgory) => (

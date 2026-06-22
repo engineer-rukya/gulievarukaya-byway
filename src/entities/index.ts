@@ -1,6 +1,6 @@
-export { CategoryCard } from "./CategoryCard/components/CategoryCard";
-export { UserCard } from "./UserCard/components/UserCard";
-export { CourseCard } from "./CourseCard/components/CourseCard";
+export { CategoryCard } from "./CategoryCard/ui/CategoryCard";
+export { UserCard } from "./UserCard/ui/UserCard";
+export { CourseCard } from "./CourseCard/ui/CourseCard";
 export { Search } from "../widgets/Search/Search";
 export { StatsCard } from "./StatsCard/StatsCard";
 export { fetchUsers } from "./UserCard/model/UserThunk";
@@ -12,6 +12,3 @@ export { fetchCategories } from "./CategoryCard/model/CategoryThunk";
 export { categoryAPI } from "./CategoryCard/api/categoryAPI";
 export { courseAPI } from "./CourseCard/api/courseAPI";
 export { userAPI } from "./UserCard/api/userAPI";
-
-
-

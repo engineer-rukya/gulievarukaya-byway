@@ -16,13 +16,25 @@ install:
   script:
     - npm ci
 
-lint_unit_int:
+lint:
   stage: test
   dependencies:
     - install
   script:
     - npm run lint
+
+unit:
+  stage: test
+  dependencies:
+    - install
+  script:
     - npm run test:unit
+
+integration:
+  stage: test
+  dependencies:
+    - install
+  script:
     - npm run test:int
 
 build:
@@ -42,6 +54,16 @@ e2e:
     - build
   script:
     - npm ci
-    - npm run preview -- --host 0.0.0.0 &
-    - npx wait-on http://localhost:4173
+    - npm run preview -- --host 0.0.0.0 --port 5173 &
+    - npx wait-on http://localhost:5173
     - npx playwright test
+
+pages:
+  stage: deploy
+  script:
+    - rm -rf public
+    - mkdir public
+    - cp -r dist/* public/
+  artifacts:
+    paths:
+      - public

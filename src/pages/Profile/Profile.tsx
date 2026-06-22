@@ -1,6 +1,6 @@
 import styles from './Profile.module.scss';
-import { NavMenu, Input, Select, Textarea } from "@/widgets";
-import { useAppSelector, updateUserProfile, ButtonDefualt, useAppDispatch } from "@/shared";
+import { NavMenu } from "@/widgets";
+import { useAppSelector, updateUserProfile, Button, useAppDispatch, Input, Select, Textarea } from "@/shared";
 import { useState, useMemo } from "react";
 import { fetchUsers, UserCard } from "@/entities";
 
@@ -172,7 +172,7 @@ export function Profile() {
                                 {error}
                             </p>
                         )}
-                        <ButtonDefualt
+                        <Button
                             onClick={handleSave}
                             className={styles.button}
                             label={buttonLabel}

@@ -1,8 +1,7 @@
 import style from "./AuthLogin.module.scss"
 import { loginImg } from "@/assets"
-import { InputField } from "@/widgets"
 import { useState } from "react"
-import { useAppDispatch, useAppSelector, ButtonDefualt, loginThunk } from "@/shared"
+import { useAppDispatch, useAppSelector, Button, loginThunk, InputField } from "@/shared"
 import { useNavigate } from "react-router-dom";
 import { authAPI } from "@/shared";
 
@@ -56,7 +55,7 @@ export function AuthLogin() {
                         onChange={(e) => setPassword(e.target.value)}
                     />
 
-                    <ButtonDefualt
+                    <Button
                         onClick={handleLogin}
                         className={style.button}
                         label="Sign in"

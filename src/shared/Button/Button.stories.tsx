@@ -1,9 +1,9 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { ButtonDefualt } from "./Button";
+import { Button } from "./Button";
 
-const meta: Meta<typeof ButtonDefualt> = {
+const meta: Meta<typeof Button> = {
     title: "Shared/Button",
-    component: ButtonDefualt,
+    component: Button,
     tags: ["autodocs"],
     argTypes: {
         label: { control: "text" },
@@ -14,7 +14,7 @@ const meta: Meta<typeof ButtonDefualt> = {
 };
 
 export default meta;
-type Story = StoryObj<typeof ButtonDefualt>;
+type Story = StoryObj<typeof Button>;
 
 export const Default: Story = { args: { label: "Click me" } };
 export const Disabled: Story = { args: { label: "Can't click", disabled: true } };

@@ -1,0 +1,1 @@
+import{c as o,j as r}from"./index-D8Yuj1VG.js";function s(){const t=o.c(1);let e;return t[0]===Symbol.for("react.memo_cache_sentinel")?(e=r.jsx("h1",{children:"страница не найдена"}),t[0]=e):e=t[0],e}export{s as NotFound,s as default};
