@@ -1,0 +1,33 @@
+.courseSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-l);
+  flex: 1;
+}
+
+.courseCards {
+  display: grid;
+  gap: var(--gap-l);
+  margin: 0 auto;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(auto-fit, minmax(var(--card-width-m-1), 1fr));
+}
+
+.titleBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-l);
+  flex-wrap: wrap;
+  width: 100%;
+  min-width: 0;
+}
+
+.title {
+  font-weight: var(--font__weight__medium);
+  font-size: var(--font__size__paragraph);
+  color: var(--light__neutral__primary);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}

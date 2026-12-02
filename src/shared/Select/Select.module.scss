@@ -1,0 +1,11 @@
+.select {
+  flex: 1;
+  outline: none;
+  appearance: none;
+  color: var(--flow__dark__grey);
+}
+
+.icon {
+  width: var(--icon-height-xxs-1);
+  height: var(--icon-height-xxs-1);
+}

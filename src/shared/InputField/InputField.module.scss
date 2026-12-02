@@ -1,0 +1,17 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-xs);
+}
+
+
+.textInput {
+    padding: var(--padding-s)var(--padding-m);
+    border-radius: var(--border-radius-m);
+    outline: none;
+    background-color: var(--light__overlay);
+}
+
+.textLabel {
+    font-size: var(--font__size__utility__medium);
+}

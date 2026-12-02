@@ -1,0 +1,38 @@
+.categorySection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-l);
+  min-width: 0;
+  justify-content: center;
+}
+
+.categoryCadrs {
+  margin: 0 auto;
+  display: flex;
+  gap: var(--gap-l);
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  scroll-snap-type: x mandatory;
+  width: 100%;
+}
+
+
+.label {
+  display: flex;
+  font-weight: var(--font__weight__medium);
+  font-size: var(--font__size__paragraph);
+  color: var(--light__neutral__primary);
+  flex-shrink: 0;
+}
+
+.titleBlock {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-l);
+  flex-wrap: wrap;
+  word-break: break-all;
+  justify-content: space-between;
+  margin: auto;
+  width: 100%;
+}

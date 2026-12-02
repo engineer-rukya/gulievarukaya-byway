@@ -1,0 +1,69 @@
+stages:
+  - install
+  - test
+  - build
+  - e2e
+  - deploy
+
+image: node:22.17-bullseye
+
+cache:
+  paths:
+    - node_modules/
+
+install:
+  stage: install
+  script:
+    - npm ci
+
+lint:
+  stage: test
+  dependencies:
+    - install
+  script:
+    - npm run lint
+
+unit:
+  stage: test
+  dependencies:
+    - install
+  script:
+    - npm run test:unit
+
+integration:
+  stage: test
+  dependencies:
+    - install
+  script:
+    - npm run test:int
+
+build:
+  stage: build
+  dependencies:
+    - install
+  script:
+    - npm run build
+  artifacts:
+    paths:
+      - dist
+
+e2e:
+  stage: e2e
+  image: mcr.microsoft.com/playwright:v1.60.0-jammy
+  dependencies:
+    - build
+  script:
+    - npm ci
+    - npm run preview -- --host 0.0.0.0 --port 5173 &
+    - npx wait-on http://localhost:5173
+    - npx playwright test
+
+pages:
+  stage: deploy
+  script:
+    - rm -rf public
+    - mkdir public
+    - cp -r dist/* public/
+  artifacts:
+    paths:
+      - public

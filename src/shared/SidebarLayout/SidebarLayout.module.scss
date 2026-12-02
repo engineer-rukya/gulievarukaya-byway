@@ -1,0 +1,7 @@
+.top {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: var(--gap-m);
+  width: 100%;
+  min-width: 0;
+}

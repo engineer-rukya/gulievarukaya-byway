@@ -1,0 +1,44 @@
+import { seedDatabase } from "@/shared";
+
+export const mockUserInstructors = [
+  {
+    id: "1",
+    name: "Ronald Richards",
+    userImgUrl: "/avatarUser",
+    profession: "UI/UX Designer",
+  },
+  {
+    id: "2",
+    name: "Ronald Richards",
+    userImgUrl: "/avatar.png",
+    profession: "UI/UX Designer",
+  },
+  {
+    id: "3",
+    name: "Ronald Richards",
+    userImgUrl: "/avatar.png",
+    profession: "UI/UX Designer",
+  },
+  {
+    id: "4",
+    name: "Ronald Richards",
+    userImgUrl: "/avatar.png",
+    profession: "UI/UX Designer",
+  },
+  {
+    id: "5",
+    name: "Ronald Richards",
+    userImgUrl: "/avatar.png",
+    profession: "UI/UX Designer",
+  },
+  {
+    id: "6",
+    name: "Ronald Richards",
+    userImgUrl: "/avatar.png",
+    profession: "UI/UX Designer",
+  },
+];
+
+export const dateUsers = async () => {
+  await seedDatabase("users", mockUserInstructors, "Users");
+};

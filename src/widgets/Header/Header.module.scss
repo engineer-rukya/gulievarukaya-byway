@@ -2,9 +2,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 14px 0;
-  gap: 40px;
-  background-color: #18191B;
+  padding: var(--padding-s-2) 0;
+  gap: var(--gap-l);
+  background-color: var(--dark__surface);
   width: 100%;
 }
 
@@ -12,37 +12,38 @@
 .right {
   display: flex;
   align-items: center;
+  justify-content: start;
 }
 
 .signButton,
 .loginButton {
-  font-size: 14px;
-  border-radius: 24px;
-  max-width: 200px;
-  min-width: 64px;
-  padding: 10px 18px;
+  font-size: var(--font__size__utility__small);
+  border-radius: var(--border-radius-m);
+  max-width: var(--button-width-m);
+  min-width: var(--button-width-xs);
+  padding: var(--padding-xs-2) var(--padding-s-3);
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: rgba(33, 34, 37, 1);
+  background-color: var(--light__neutral__primary);
 }
 
 .links {
-  color: rgba(237, 238, 240, 0.96);
+  color: var(--dark__neutral__primary);
 }
 
 .signButton {
-  border: 2px solid rgba(76, 204, 230, 0.72);
+  border: 2px solid var(--dark__salt__tertiary);
 }
 
 .loginButton {
-  border: 2px solid rgba(158, 177, 255, 0.72);
+  border: 2px solid var(--dark__vista__tertiary);
 }
 
 .left {
-  gap: 40px;
+  gap: var(--gap-l);
 }
 
 .right {
-  gap: 24px;
+  gap: var(--gap-m);
 }

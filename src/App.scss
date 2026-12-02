@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700&display=swap");
 
 *,
 *::before,
@@ -14,4 +15,159 @@
   border: none;
   list-style: none;
   text-decoration: none;
+}
+
+:root {
+  --dark__kelp__primary: rgba(11, 216, 182, 0.98);
+  --dark__kelp__secondary: rgba(11, 216, 182, 0.84);
+  --dark__kelp__tertiary: rgba(11, 216, 182, 0.72);
+  --dark__salt__primary: rgba(76, 204, 230, 0.96);
+  --dark__salt__secondary: rgba(76, 204, 230, 0.84);
+  --dark__salt__tertiary: rgba(76, 204, 230, 0.72);
+  --dark__vista__primary: rgba(158, 177, 255, 0.96);
+  --dark__vista__secondary: rgba(158, 177, 255, 0.84);
+  --dark__vista__tertiary: rgba(158, 177, 255, 0.72);
+  --dark__neutral__primary: rgba(237, 238, 240, 0.96);
+  --dark__neutral__secondary: rgba(237, 238, 240, 0.82);
+  --dark__neutral__tertiary: rgba(237, 238, 240, 0.68);
+  --dark__background: #111113;
+  --dark__surface: #18191b;
+  --dark__overlay: #212225;
+  --gray__color: #808080;
+  --light__kelp__primary: rgba(0, 124, 101, 0.98);
+  --light__kelp__secondary: rgba(0, 124, 101, 0.8);
+  --light__kelp__tertiary: rgba(0, 124, 101, 0.64);
+  --light__salt__primary: rgba(0, 127, 152, 0.96);
+  --light__salt__secondary: rgba(0, 127, 152, 0.8);
+  --light__salt__tertiary: rgba(0, 127, 152, 0.64);
+  --light__neutral__primary: rgba(28, 32, 36, 0.92);
+  --light__neutral__secondary: rgba(28, 32, 36, 0.72);
+  --light__neutral__tertiary: rgba(28, 32, 36, 0.54);
+  --light__vista__primary: rgba(73, 88, 198, 0.96);
+  --light__vista__secondary: rgba(73, 88, 198, 0.8);
+  --light__vista__tertiary: rgba(73, 88, 198, 0.64);
+  --light__background: #f0f0f3;
+  --light__surface: #f9f9fb;
+  --light__overlay: #fcfcfd;
+  --flow__dark__grey: rgba(28, 32, 36, 0.54);
+  --flow__red: #fca5a5;
+  --flow__green: #86efac;
+  --flow__yellow: #86efac;
+  --flow__grey: #cbd5e1;
+  --flow__blue: #93c5fd;
+  --flow__pink: #f5c0ef;
+  --flow__text: rgba(0, 0, 0, 0.82);
+  --font__heading: "Fira Sans Condensed", system-ui, -apple-system, sans-serif;
+  --font__paragraph: "Fira Sans", system-ui, -apple-system, sans-serif;
+  --font__code: "Fira Code", monospace;
+  --font__weight__regular: 400;
+  --font__weight__medium: 500;
+  --font__weight__semibold: 600;
+  --font__weight__bold: 700;
+  --font__size__paragraph: 40px;
+  --font__size__paragraph__large: 32px;
+  --font__size__utility__large: 24px;
+  --font__size__utility__medium: 20px;
+  --font__size__utility__small: 14px;
+  --font__size__code: 13px;
+  --font__line__tight: 1.2;
+  --font__line__normal: 1.5;
+  --gap-xs: 8px;
+  --gap-s: 12px;
+  --gap-s-2: 22px;
+  --gap-m-1: 20px;
+  --gap-m: 24px;
+  --gap-m-2: 26px;
+  --gap-l: 40px;
+  --gap-l-2: 44px;
+  --gap-xl: 80px;
+  --gap-xxl: 122px;
+  --margin-xs: 8px;
+  --margin-s: 12px;
+  --margin-s-2: 16px;
+  --margin-m: 24px;
+  --margin-m-2: 20px;
+  --margin-l: 40px;
+  --margin-xl: 80px;
+  --padding-xs-0: 5px;
+  --padding-xs: 8px;
+  --padding-xs-2: 10px;
+  --padding-s: 12px;
+  --padding-s-1: 16px;
+  --padding-s-2: 14px;
+  --padding-s-3: 18px;
+  --padding-s-4: 20px;
+  --padding-m: 24px;
+  --padding-m-2: 26px;
+  --padding-l: 40px;
+  --padding-l-1: 44px;
+  --padding-l-2: 60px;
+  --padding-xl: 80px;
+
+  --layout-width-xxs: 24px;
+  --layout-width-xs: 64px;
+  --layout-width-xs-2: 100px;
+  --layout-width-s: 146px;
+  --layout-width-m: 200px;
+  --layout-width-m-2: 290px;
+  --layout-width-l: 300px;
+  --layout-width-l-2: 320px;
+  --layout-width-l-3: 384px;
+  --layout-width-xl: 620px;
+  --layout-width-xl-2: 640px;
+  --layout-width-xxl: 820px;
+  --layout-width-xxxl: 1200px;
+  --layout-width-max: 1300px;
+
+  --layout-height-xxs: 24px;
+  --layout-height-s: 48px;
+  --layout-height-m: 100px;
+
+  --card-width-xxs: 24px;
+  --card-width-xs: 64px;
+  --card-width-s: 146px;
+  --card-width-m: 200px;
+  --card-width-m-1: 240px;
+  --card-width-m-2: 290px;
+  --card-width-l: 300px;
+  --card-width-l-2: 320px;
+  --card-width-l-3: 400px;
+  --card-width-xl: 620px;
+  --card-width-xl-2: 640px;
+  --card-width-xxl: 820px;
+  --card-width-xx-2: 900px;
+  --card-width-xxxl: 1200px;
+  --card-width-max: 1300px;
+  --card-height-xxs: 24px;
+  --card-height-s: 48px;
+
+  --label-width-xxs: 24px;
+  --label-width-xs: 64px;
+  --label-width-s: 146px;
+  --label-width-m: 200px;
+  --label-width-m-2: 290px;
+  --label-width-l: 300px;
+  --label-width-l-2: 320px;
+  --label-width-xl: 620px;
+  --label-width-xl-2: 640px;
+  --label-width-xxl: 820px;
+  --label-width-xxxl: 1200px;
+  --label-width-max: 1300px;
+  --label-height-xxs: 24px;
+  --label-height-s: 48px;
+  --icon-height-xxs-1: 16px;
+  --icon-height-xxs: 24px;
+  --icon-width-xxs: 24px;
+  --icon-width-m: 200px;
+
+  --button-height-xxs: 24px;
+  --button-width-xxs: 24px;
+  --button-width-xs: 64px;
+  --button-width-m: 200px;
+
+  --border-radius-s: 16px;
+  --border-radius-m: 24px;
+
+  --bp-xl: 1200px;
+  --bp-l: 900px;
 }

@@ -1,0 +1,22 @@
+.main {
+    display: grid;
+    justify-content: center;
+    gap: var(--gap-l);
+    padding: var(--padding-s-4) 0;
+    background-color: var(--light__background);
+}
+
+
+.title {
+    display: flex;
+    font-weight: var(--font__weight__medium);
+    font-size: var(--font__size__paragraph);
+    color: var(--light__neutral__primary);
+    flex-shrink: 0;
+}
+
+// .top {
+//     display: flex;
+//     gap: var(--gap-m);
+//     align-items: flex-start;
+// }

@@ -1,0 +1,24 @@
+.search {
+  background: var(--dark__overlay);
+  border-radius: var(--border-radius-m);
+  height: var(--label-height-s);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--padding-m-2);
+  justify-content: space-between;
+  flex: 1;
+  min-width: var(--label-width-xxl);
+
+  input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--dark__neutral__tertiary);
+    padding-right: var(--padding-xs-0);
+  }
+}
+
+.icon {
+  margin-right: var(--margin-xs);
+}

@@ -1,0 +1,50 @@
+.loginSection {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: var(--gap-l);
+    background-color: var(--light__background);
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: var(--gap-m);
+    padding: var(--padding-xl) 0 var(--padding-xl) var(--padding-xl);
+}
+
+.loginImg {
+    width: 50%;
+    height: auto;
+}
+
+.title {
+    font-size: var(--font__size__paragraph);
+    font-weight: var(--font__weight__semibold);
+    color: var(--flow__text);
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-xs);
+}
+
+
+.textInput {
+    padding: var(--padding-s)var(--padding-m);
+    border-radius: var(--border-radius-m);
+    outline: none;
+    background-color: var(--light__overlay);
+}
+
+.textLabel {
+    font-size: var(--font__size__utility__medium);
+}
+
+.button {
+    width: 100%;
+}

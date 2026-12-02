@@ -22,8 +22,9 @@ export const Footer = () => {
                 </ul>
             </div>
             <div className={styles.contentBlock}>
+                <p className={styles.title}>Programs</p>
+
                 <ul>
-                    <p className={styles.title}>Programs</p>
                     <li><a className={styles.links} href="#">Art & Design</a></li>
                     <li><a className={styles.links} href="#">Business</a></li>
                     <li><a className={styles.links} href="#">IT & Software</a></li>
@@ -32,8 +33,8 @@ export const Footer = () => {
                 </ul>
             </div>
             <div className={styles.contentBlock}>
+                <p className={styles.title}>Contact Us</p>
                 <ul>
-                    <p className={styles.title}>Contact Us</p>
                     <li><a className={styles.links}>Address: Saint-Petersburg, Kronverkskaya st., building 7</a></li>
                     <li><a className={styles.links}>Tel: 8(800) 555-35-35</a></li>
                     <li><a className={styles.links}>Mail: bywayedu@webkul.in</a></li>

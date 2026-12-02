@@ -1,0 +1,10 @@
+.statsList {
+  margin: 0 auto;
+  display: flex;
+  gap: var(--gap-l);
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  scroll-snap-type: x mandatory;
+  width: 100%;
+}

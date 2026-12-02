@@ -1,0 +1,35 @@
+.banner {
+  background-color: var(--light__surface);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--padding-l-2) 0;
+}
+
+.title {
+  color: var(--light__neutral__primary);
+  font-family: var(--font__heading);
+  font-weight: var(--font__weight__medium);
+  font-size: var(--font__size__paragraph);
+}
+
+.textblock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-s-2);
+  text-align: left;
+  max-width: var(--card-width-xl);
+}
+
+.left {
+  display: flex;
+  font-size: var(--font__size__utility__medium);
+  flex-direction: column;
+  gap: var(--gap-m);
+  align-items: flex-start;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+}

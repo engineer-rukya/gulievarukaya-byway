@@ -1,0 +1,12 @@
+.search {
+    border-radius: var(--border-radius-m);
+    height: var(--label-height-s);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.searchButton {
+    background: none;
+}

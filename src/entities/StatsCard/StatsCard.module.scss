@@ -1,0 +1,24 @@
+.statsCard {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  min-width: var(--card-width-l-2);
+  flex: 0 0 var(--card-width-l-2);
+  border-radius: var(--border-radius-m);
+  gap: var(--gap-xs);
+  background-color: var(--light__surface);
+  padding: var(--padding-m) var(--padding-l);
+  scroll-snap-align: start;
+}
+
+.value {
+  color: var(--light__neutral__primary);
+  font-family: var(--font__code);
+  font-weight: var(--font__weight__semibold);
+  font-size: var(--font__size__utility__large);
+}
+
+.description {
+  color: var(--light__neutral__primary);
+  font-size: var(--font__size__utility__small);
+}

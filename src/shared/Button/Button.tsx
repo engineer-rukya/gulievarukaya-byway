@@ -1,27 +1,26 @@
+import React from "react";
 import styles from "./Button.module.scss";
-import { chevronRightIcon } from "@/assets"
+import { chevronRightIcon } from "@/assets";
+import { downChevron } from "@/assets";
 
-type ButtonProps = {
-  onClick?: React.ButtonHTMLAttributes<HTMLButtonElement>["onClick"];
-  title?: string;
-  type?: React.ButtonHTMLAttributes<HTMLButtonElement>["type"];
-  isDisabled?: boolean;
-};
 
-export function Button({
-  onClick,
-  title = "",
-  type = "button",
-  isDisabled = false,
-}: ButtonProps) {
-  return (
-    <button
-      className={styles.button}
-      onClick={onClick}
-      type={type}
-      disabled={isDisabled}
-    >
-      <p className={styles.title}>{title}</p>
-      <img className={styles.icon} src={chevronRightIcon} alt="" /></button>
-  );
-}
+
+export type ButtonPropsDefoult = {
+  herf?: string;
+  label?: string;
+} & React.ButtonHTMLAttributes<HTMLButtonElement>;
+
+
+export const Button: React.FC<ButtonPropsDefoult> = ({ label, herf, className, ...rest }) => (
+  <a href={herf}><button className={`${styles.button} ${className ?? ""}`} {...rest}>
+    <p className={styles.label}>{label}</p>
+    <img className={styles.icon} src={chevronRightIcon} alt="" />
+  </button></a>
+);
+
+export const ButtonDownChevron: React.FC<ButtonPropsDefoult> = ({ herf, className, ...rest }) => (
+  <a href={herf}><button className={`${styles.buttonDownChevron} ${className ?? ""}`} {...rest}>
+    <img src={downChevron} alt="arrow" />
+  </button>
+  </a>
+);

@@ -1,0 +1,29 @@
+.wrapper {
+  max-width: var(--layout-width-l-3);
+  padding: var(--padding-s-1);
+  border-radius: var(--border-radius-m);
+  background: var(--light__surface);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-xs);
+}
+
+.item {
+  border: none;
+  background: transparent;
+  text-align: left;
+  padding: var(--padding-s-1);
+  border-radius: var(--border-radius-m);
+  font-size: var(--font__size__utility__small);
+  color: var(--flow__text);
+  cursor: pointer;
+}
+
+
+.active {
+  background: var(--dark__background);
+  color: var(--light__background);
+}
