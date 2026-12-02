@@ -10,3 +10,4 @@ export { Counter } from "./Counter/Counter";
 export { Menu } from "./Menu/Menu";
 export { Filter } from "./Filter/Filter";
 export { NavMenu } from "./NavMenu/NavMenu";
+export { Input } from "./Input/Input";

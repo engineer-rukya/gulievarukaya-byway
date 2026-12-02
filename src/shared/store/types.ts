@@ -41,4 +41,3 @@ export interface TestCourse {
   description: string;
   price: number;
 }
-
